@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\coordinate(A)at(-2.5,0);\coordinate(B)at(2.5,0);\coordinate(C)at(58:2.5);
+\draw[Guide](0,0)circle(2.5);
+\draw[guide](0,0)--(C);
+\draw[alt](A)node[left]{$A$}--(B)node[right]{$B$};
+\node[below]at(0,0){$O$};
+\draw[track,->](A)--node[above]{$\mathbf p'_1$}(C)node[above]{$C$};
+\draw[vec](C)--node[below left]{$\mathbf p'_2$}(B);
+\draw[ang](.57,0)arc(0:58:.57);\node[AngleInk]at(29:.92){$\chi$};
+\draw[ang](-1.87,0)arc(0:29:.63);\node[AngleInk]at(-1.39,.24){$\theta_1$};
+\draw[ang](1.97,0)arc(180:119:.53);\node[AngleInk]at(1.6,.34){$\theta_2$};
+\end{tikzpicture}

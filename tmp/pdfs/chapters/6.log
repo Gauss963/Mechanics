@@ -1,0 +1,13 @@
+note: Running TeX ...
+note: downloading ueuf.fd
+note: downloading eufm10.tfm
+note: downloading mt-euf.cfg
+note: downloading eufm7.tfm
+note: downloading eufm5.tfm
+note: Rerunning TeX because "main.toc" changed ...
+note: Rerunning TeX because "main.toc" changed ...
+note: Running xdvipdfmx ...
+note: downloading eufm10.pfb
+note: Writing `main.pdf` (782.0654296875 KiB)
+note: Writing `main.log` (43.2333984375 KiB)
+note: Skipped writing 4 intermediate files (use --keep-intermediates to keep them)

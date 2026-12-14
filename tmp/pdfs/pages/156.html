@@ -1,0 +1,54 @@
+<div data-bbox="140 60 178 78" data-label="Page-Header">§39</div>
+<div data-bbox="301 60 696 79" data-label="Page-Header">Motion in a non-inertial frame of reference</div>
+<div data-bbox="817 60 859 77" data-label="Page-Header">127</div>
+<div data-bbox="138 95 860 166" data-label="Text">
+<p>This transformation is done in two steps. Let us first consider a frame of reference <math>K'</math> which moves with a translational velocity <math>\mathbf{V}(t)</math> relative to the inertial frame <math>K_0</math>. The velocities <math>\mathbf{v}_0</math> and <math>\mathbf{v}'</math> of a particle in the frames <math>K_0</math> and <math>K'</math> respectively are related by</p>
+</div>
+<div data-bbox="425 180 859 198" data-label="Equation-Block">
+<math display="block">\mathbf{v}_0 = \mathbf{v}' + \mathbf{V}(t). \quad (39.3)</math>
+</div>
+<div data-bbox="140 210 689 229" data-label="Text">
+<p>Substitution of this in (39.1) gives the Lagrangian in <math>K'</math>:</p>
+</div>
+<div data-bbox="342 238 651 258" data-label="Equation-Block">
+<math display="block">L' = \frac{1}{2}m\mathbf{v}'^2 + m\mathbf{v}' \cdot \mathbf{V} + \frac{1}{2}m\mathbf{V}^2 - U.</math>
+</div>
+<div data-bbox="138 268 859 338" data-label="Text">
+<p>Now <math>\mathbf{V}^2(t)</math> is a given function of time, and can be written as the total derivative with respect to <math>t</math> of some other function; the third term in <math>L'</math> can therefore be omitted. Next, <math>\mathbf{v}' = d\mathbf{r}'/dt</math>, where <math>\mathbf{r}'</math> is the radius vector of the particle in the frame <math>K'</math>. Hence</p>
+</div>
+<div data-bbox="253 351 740 370" data-label="Equation-Block">
+<math display="block">m\mathbf{V}(t) \cdot \mathbf{v}' = m\mathbf{V} \cdot d\mathbf{r}'/dt = d(m\mathbf{V} \cdot \mathbf{r}')/dt - m\mathbf{r}' \cdot d\mathbf{V}/dt.</math>
+</div>
+<div data-bbox="138 382 858 417" data-label="Text">
+<p>Substituting in the Lagrangian and again omitting the total time derivative, we have finally</p>
+</div>
+<div data-bbox="365 427 860 446" data-label="Equation-Block">
+<math display="block">L' = \frac{1}{2}m\mathbf{v}'^2 - m\mathbf{W}(t) \cdot \mathbf{r}' - U, \quad (39.4)</math>
+</div>
+<div data-bbox="138 457 784 476" data-label="Text">
+<p>where <math>\mathbf{W} = d\mathbf{V}/dt</math> is the translational acceleration of the frame <math>K'</math>.</p>
+</div>
+<div data-bbox="161 476 608 494" data-label="Text">
+<p>The Lagrange's equation derived from (39.4) is</p>
+</div>
+<div data-bbox="376 503 859 542" data-label="Equation-Block">
+<math display="block">\frac{d\mathbf{v}'}{dt} = -\frac{\partial U}{\partial \mathbf{r}'} - m\mathbf{W}(t). \quad (39.5)</math>
+</div>
+<div data-bbox="138 554 859 624" data-label="Text">
+<p>Thus an accelerated translational motion of a frame of reference is equivalent, as regards its effect on the equations of motion of a particle, to the application of a uniform field of force equal to the mass of the particle multiplied by the acceleration <math>\mathbf{W}</math>, in the direction opposite to this acceleration.</p>
+</div>
+<div data-bbox="138 623 859 693" data-label="Text">
+<p>Let us now bring in a further frame of reference <math>K</math>, whose origin coincides with that of <math>K'</math>, but which rotates relative to <math>K'</math> with angular velocity <math>\Omega(t)</math>. Thus <math>K</math> executes both a translational and a rotational motion relative to the inertial frame <math>K_0</math>.</p>
+</div>
+<div data-bbox="138 693 859 764" data-label="Text">
+<p>The velocity <math>\mathbf{v}'</math> of the particle relative to <math>K'</math> is composed of its velocity <math>\mathbf{v}</math> relative to <math>K</math> and the velocity <math>\Omega \times \mathbf{r}</math> of its rotation with <math>K</math>: <math>\mathbf{v}' = \mathbf{v} + \Omega \times \mathbf{r}</math> (since the radius vectors <math>\mathbf{r}</math> and <math>\mathbf{r}'</math> in the frames <math>K</math> and <math>K'</math> coincide). Substituting this in the Lagrangian (39.4), we obtain</p>
+</div>
+<div data-bbox="270 775 860 795" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2}m\mathbf{v}^2 + m\mathbf{v} \cdot \Omega \times \mathbf{r} + \frac{1}{2}m(\Omega \times \mathbf{r})^2 - m\mathbf{W} \cdot \mathbf{r} - U. \quad (39.6)</math>
+</div>
+<div data-bbox="138 807 860 860" data-label="Text">
+<p>This is the general form of the Lagrangian of a particle in an arbitrary, not necessarily inertial, frame of reference. The rotation of the frame leads to the appearance in the Lagrangian of a term linear in the velocity of the particle.</p>
+</div>
+<div data-bbox="161 858 860 878" data-label="Text">
+<p>To calculate the derivatives appearing in Lagrange's equation, we write</p>
+</div>

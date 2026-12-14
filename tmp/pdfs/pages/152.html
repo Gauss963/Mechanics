@@ -1,0 +1,36 @@
+<div data-bbox="145 60 183 78" data-label="Page-Header">§38</div>
+<div data-bbox="397 60 609 79" data-label="Page-Header">Rigid bodies in contact</div>
+<div data-bbox="822 60 863 78" data-label="Page-Header">123</div>
+<div data-bbox="142 95 863 148" data-label="Text">
+<p>problems, we have taken this reduction into account by using co-ordinates which correspond directly to the actual number of degrees of freedom. In rolling, however, such a choice of co-ordinates may be impossible.</p>
+</div>
+<div data-bbox="142 147 863 220" data-label="Text">
+<p>The condition imposed on the motion of rolling bodies is that the velocities of the points in contact should be equal; for example, when a body rolls on a fixed surface, the velocity of the point of contact must be zero. In the general case, this condition is expressed by the <i>equations of constraint</i>, of the form</p>
+</div>
+<div data-bbox="438 225 863 256" data-label="Equation-Block">
+<math display="block">\sum_i c_{\alpha i} \dot{q}_i = 0, \quad (38.2)</math>
+</div>
+<div data-bbox="140 262 862 402" data-label="Text">
+<p>where the <math>c_{\alpha i}</math> are functions of the co-ordinates only, and the suffix <math>\alpha</math> denominates the equations. If the left-hand sides of these equations are not the total time derivatives of some functions of the co-ordinates, the equations cannot be integrated. In other words, they cannot be reduced to relations between the co-ordinates only, which could be used to express the position of the bodies in terms of fewer co-ordinates, corresponding to the actual number of degrees of freedom. Such constraints are said to be <i>non-holonomic</i>, as opposed to <i>holonomic</i> constraints, which impose relations between the co-ordinates only.</p>
+</div>
+<div data-bbox="140 401 860 525" data-label="Text">
+<p>Let us consider, for example, the rolling of a sphere on a plane. As usual, we denote by <math>\mathbf{V}</math> the translational velocity (the velocity of the centre of the sphere), and by <math>\Omega</math> the angular velocity of rotation. The velocity of the point of contact with the plane is found by putting <math>\mathbf{r} = -a\mathbf{n}</math> in the general formula <math>\mathbf{v} = \mathbf{V} + \Omega \times \mathbf{r}</math>; <math>a</math> is the radius of the sphere and <math>\mathbf{n}</math> a unit vector along the normal to the plane. The required condition is that there should be no sliding at the point of contact, i.e.</p>
+</div>
+<div data-bbox="417 529 860 549" data-label="Equation-Block">
+<math display="block">\mathbf{V} - a\Omega \times \mathbf{n} = 0. \quad (38.3)</math>
+</div>
+<div data-bbox="139 556 859 626" data-label="Text">
+<p>This cannot be integrated: although the velocity <math>\mathbf{V}</math> is the total time derivative of the radius vector of the centre of the sphere, the angular velocity is not in general the total time derivative of any co-ordinate. The constraint (38.3) is therefore non-holonomic.†</p>
+</div>
+<div data-bbox="139 626 858 697" data-label="Text">
+<p>Since the equations of non-holonomic constraints cannot be used to reduce the number of co-ordinates, when such constraints are present it is necessary to use co-ordinates which are not all independent. To derive the corresponding Lagrange's equations, we return to the principle of least action.</p>
+</div>
+<div data-bbox="138 696 858 767" data-label="Text">
+<p>The existence of the constraints (38.2) places certain restrictions on the possible values of the variations of the co-ordinates: multiplying equations (38.2) by <math>\delta t</math>, we find that the variations <math>\delta q_i</math> are not independent, but are related by</p>
+</div>
+<div data-bbox="423 769 860 799" data-label="Equation-Block">
+<math display="block">\sum_i c_{\alpha i} \delta q_i = 0. \quad (38.4)</math>
+</div>
+<div data-bbox="136 812 858 880" data-label="Footnote">
+<p>† It may be noted that the similar constraint in the rolling of a cylinder is holonomic. In that case the axis of rotation has a fixed direction in space, and hence <math>\Omega = d\phi/dt</math> is the total derivative of the angle <math>\phi</math> of rotation of the cylinder about its axis. The condition (38.3) can therefore be integrated, and gives a relation between the angle <math>\phi</math> and the co-ordinate of the centre of mass.</p>
+</div>

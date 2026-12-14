@@ -1,0 +1,27 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\a/\sub/\case in {0/-1.36/a/<,6.89/-3.42/b/>}{
+\begin{scope}[xshift=\x cm]
+ \coordinate(A)at(\a,0);\coordinate(C)at(52:2.15);
+ \draw[Guide](0,0)circle(2.15);
+ \draw[guide](0,0)--(2.15,0);
+ \draw[alt](A)node[below left]{$A$}--node[below]{$\mathbf V$}(0,0);
+ \draw[vec](0,0)--node[below right]{$\mathbf v_0$}(C);
+ \draw[track,->](A)--node[above=2pt]{$\mathbf v$}(C);
+ \draw[ang](.62,0)arc(0:52:.62);
+ \node[AngleInk]at(24:.94){$\theta_0$};
+ \pgfmathsetmacro{\an}{atan2(2.15*sin(52),2.15*cos(52)-\a)}
+ \draw[ang]($(A)+(.64,0)$)arc(0:\an:.64);
+ \node[AngleInk]at($(A)+(\an/2:1.04)$){$\theta$};
+ \ifdim\a pt<-2pt
+  \pgfmathsetmacro{\ta}{asin(-2.15/\a)}
+  \draw[guide](A)--(90+\ta:2.15)--(0,0);
+  \draw[ang]($(A)+(1.52,0)$)arc(0:\ta:1.52);
+  \node[above left,AngleInk]at($(A)+(\ta:1.45)$){$\theta_{\max}$};
+  \node[above]at(C){$C$};
+  % The product of the two secants from A is AO^2 - R^2.
+  \pgfmathsetmacro{\ab}{(\a*\a-2.15*2.15)/veclen(2.15*cos(52)-\a,2.15*sin(52))}
+  \node[above left,inner sep=1pt] at ($(A)+(\an:\ab)$){$B$};
+ \fi
+ \node at(0,-2.59){(\sub) $V\case v_0$};
+\end{scope}}
+\end{tikzpicture}

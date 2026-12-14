@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+% Level curves of a quadratic form on the angular momentum sphere.
+\begin{scope}[yscale=.7,rotate=12]
+\draw[track,fill=BodyBlue!3](0,0)circle(3.62);
+\foreach \z in {.18,.43,.69,.9}{
+\foreach \j in {1,-1}{
+\pgfmathsetmacro{\rad}{sqrt(1-\z*\z)}
+\draw[BodyBlue,domain=0:360,samples=64,smooth,variable=\t,thin]plot({3.62*(.8*\rad*cos(\t)-.6*\j*sqrt(1-\rad*\rad*(cos(\t)^2+.5*sin(\t)^2)))},{3.62*(.18*\rad*cos(\t)+.6745*\rad*sin(\t)+.24*\j*sqrt(1-\rad*\rad*(cos(\t)^2+.5*sin(\t)^2)))});
+\draw[FieldTeal,domain=0:360,samples=64,smooth,variable=\t,thin,densely dashed]plot({3.62*(.566*\rad*cos(\t)-.6*\rad*sin(\t))},{3.62*(.1273*\rad*cos(\t)+.24*\rad*sin(\t)+.954*\j*sqrt(1-\rad*\rad*(.5*cos(\t)^2+sin(\t)^2)))});
+}}
+\draw[Guide,thin](-4.34,0)node[left]{$x_3$}--(4.4,0) (-3.26,3.16)--(3.3,-3.23)node[right]{$x_2$} (0,-4.2)--(0,4.23)node[above]{$x_1$};
+\end{scope}
+\end{tikzpicture}

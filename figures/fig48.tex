@@ -1,0 +1,15 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](0,0)--(0,4.88)node[right]{$Z$};
+\draw[axisline](0,0)--(4.12,0)node[right]{$Y$};
+\draw[axisline](0,0)--(-2.54,-1.79)node[left]{$X$};
+\draw[track,fill=BodyBlue!9](0,0)..controls(-3.3,1.44)and(-3.03,3.32)..(-2.12,3.36)..controls(-.9,3.46)and(-.09,1.46)..cycle;
+\draw[alt](0,0)--(122.25:5)node[above]{$x_3$};
+\draw[alt](0,0)--(52:4.67)node[right]{$x_2$};
+\draw[alt](0,0)--(-23:3.98)node[right]{$x_1$};
+\draw[Guide](0,0)--(-72:3.22)node[below]{$N$};
+\node[above right]at(0,0){$O$};
+\draw[vec](122.25:2.12)node[pt,label=right:$l$]{}--++(0,-1.42)node[below]{$\mu\mathbf g$};
+\foreach \a/\b/\s/\r in {90/122.25/\theta/1.33,215/288/\phi/.71,288/337/\psi/1.05}{
+ \draw[ang](\a:\r)arc(\a:\b:\r);
+ \node[AngleInk]at({(\a+\b)/2}:{\r+.27}){$\s$};}
+\end{tikzpicture}

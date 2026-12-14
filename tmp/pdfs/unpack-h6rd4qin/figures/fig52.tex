@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\draw[section hatch](-.22,0)rectangle(0,4.8) (0,-.22)rectangle(3.87,0);
+\draw[track,double,double distance=1.8pt](-.99,6.19)--(3.42,0)node[below right=5pt]{$B$};
+\node[below left]at(0,0){$A$};
+\draw[vec,dashed](0,4.8)node[above left,xshift=-5pt]{$C$}--++(35.46:1.57)node[right]{$R_C$};
+\draw[vec,dashed](3.42,0)--++(0,1.25)node[right]{$R_B$};
+\draw[vec,dashed](1.215,3.095)--++(0,-1.48)node[below]{$P$};
+\draw[alt](3.42,0)--node[above]{$T$}(.19,0);
+\draw[dim](-.87,0)--node[fill=white]{$h$}(-.87,4.8);
+\draw[guide](-1.1,4.8)--(0,4.8) (-1.1,0)--(0,0);
+\draw[ang](0,4.02)arc(270:305.46:.78);
+\node[AngleInk]at(.32,3.72){$\alpha$};
+\end{tikzpicture}

@@ -1,0 +1,51 @@
+<div data-bbox="137 60 166 77" data-label="Page-Header">86</div>
+<div data-bbox="411 60 581 77" data-label="Page-Header">Small Oscillations</div>
+<div data-bbox="816 60 857 79" data-label="Page-Header">§28</div>
+<div data-bbox="136 95 857 219" data-label="Text">
+<p>In the third approximation, the combination frequencies include some which coincide with the original frequencies <math>\omega_\alpha (= \omega_\alpha + \omega_\beta - \omega_\beta)</math>. When the method described above is used, the right-hand sides of the equations of motion therefore include resonance terms, which lead to terms in the solution whose amplitude increases with time. It is physically evident, however, that the magnitude of the oscillations cannot increase of itself in a closed system with no external source of energy.</p>
+</div>
+<div data-bbox="136 219 857 289" data-label="Text">
+<p>In reality, the fundamental frequencies <math>\omega_\alpha</math> in higher approximations are not equal to their ‘unperturbed’ values <math>\omega_\alpha^{(0)}</math> which appear in the quadratic expression for the potential energy. The increasing terms in the solution arise from an expansion of the type</p>
+</div>
+<div data-bbox="282 294 714 313" data-label="Equation-Block">
+<math display="block">\cos(\omega_\alpha^{(0)} + \Delta\omega_\alpha)t \approx \cos\omega_\alpha^{(0)}t - t\Delta\omega_\alpha \sin\omega_\alpha^{(0)}t,</math>
+</div>
+<div data-bbox="136 320 708 339" data-label="Text">
+<p>which is obviously not legitimate when <math>t</math> is sufficiently large.</p>
+</div>
+<div data-bbox="136 338 857 426" data-label="Text">
+<p>In going to higher approximations, therefore, the method of successive approximations must be modified so that the periodic factors in the solution shall contain the exact and not approximate values of the frequencies. The necessary changes in the frequencies are found by solving the equations and requiring that resonance terms should not in fact appear.</p>
+</div>
+<div data-bbox="136 425 857 461" data-label="Text">
+<p>We may illustrate this method by taking the example of anharmonic oscillations in one dimension, and writing the Lagrangian in the form</p>
+</div>
+<div data-bbox="313 468 859 487" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2}m\dot{x}^2 - \frac{1}{2}m\omega_0^2x^2 - \frac{1}{3}m\alpha x^3 - \frac{1}{4}m\beta x^4. \quad (28.8)</math>
+</div>
+<div data-bbox="136 495 529 513" data-label="Text">
+<p>The corresponding equation of motion is</p>
+</div>
+<div data-bbox="381 518 859 536" data-label="Equation-Block">
+<math display="block">\ddot{x} + \omega_0^2x = -\alpha x^2 - \beta x^3. \quad (28.9)</math>
+</div>
+<div data-bbox="136 544 859 580" data-label="Text">
+<p>We shall seek the solution as a series of successive approximations: <math>x = x^{(1)} + x^{(2)} + x^{(3)}</math>, where</p>
+</div>
+<div data-bbox="422 582 859 600" data-label="Equation-Block">
+<math display="block">x^{(1)} = a \cos \omega t, \quad (28.10)</math>
+</div>
+<div data-bbox="136 607 859 696" data-label="Text">
+<p>with the exact value of <math>\omega</math>, which in turn we express as <math>\omega = \omega_0 + \omega^{(1)} + \omega^{(2)} + \dots</math> (The initial phase in <math>x^{(1)}</math> can always be made zero by a suitable choice of the origin of time.) The form (28.9) of the equation of motion is not the most convenient, since, when (28.10) is substituted in (28.9), the left-hand side is not exactly zero. We therefore rewrite it as</p>
+</div>
+<div data-bbox="291 702 859 740" data-label="Equation-Block">
+<math display="block">\frac{\omega_0^2}{\omega^2}\ddot{x} + \omega_0^2x = -\alpha x^2 - \beta x^3 - \left(1 - \frac{\omega_0^2}{\omega^2}\right)\ddot{x}. \quad (28.11)</math>
+</div>
+<div data-bbox="136 747 859 784" data-label="Text">
+<p>Putting <math>x = x^{(1)} + x^{(2)}</math>, <math>\omega = \omega_0 + \omega^{(1)}</math> and omitting terms of above the second order of smallness, we obtain for <math>x^{(2)}</math> the equation</p>
+</div>
+<div data-bbox="243 791 744 834" data-label="Equation-Block">
+<math display="block">\begin{aligned} \ddot{x}^{(2)} + \omega_0^2x^{(2)} &amp;= -\alpha a^2 \cos^2\omega t + 2\omega_0\omega^{(1)}a \cos\omega t \\ &amp;= -\frac{1}{2}\alpha a^2 - \frac{1}{2}\alpha a^2 \cos 2\omega t + 2\omega_0\omega^{(1)}a \cos\omega t. \end{aligned}</math>
+</div>
+<div data-bbox="136 841 859 877" data-label="Text">
+<p>The condition for the resonance term to be absent from the right-hand side is simply <math>\omega^{(1)} = 0</math>, in agreement with the second approximation discussed</p>
+</div>

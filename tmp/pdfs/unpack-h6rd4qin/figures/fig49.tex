@@ -1,0 +1,17 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\t/\sub in {0/.61/a,4.29/2.51/b,8.58/1/c}{
+\begin{scope}[xshift=\x cm]
+ \draw[Guide](0,-2.45)--(0,2.36);
+ \draw[track,fill=white](0,0)circle(1.59);
+ \draw[guide](0,.98)ellipse(1.25 and .32) (0,.25)ellipse(1.57 and .38);
+ \draw[FieldTeal,thick,domain=-90:90,samples=175,variable=\u,smooth]plot({(1.41-.16*cos(8*\u))*sin(\u-\t*7.162*sin(8*\u))},{.615+.365*cos(8*\u)-.34*cos(\u)});
+ \node[font=\scriptsize,right]at(1.18,1.05){$\theta_2$};
+ \node[font=\scriptsize,right]at(1.6,.21){$\theta_1$};
+ \ifdim\t pt>2pt
+ \draw[direction](-.67,-.33)--(-.04,-.38);
+ \draw[direction](.03,-.38)--(.67,-.33);
+ \draw[direction](.33,1.47)--(-.33,1.47);
+ \fi
+ \node at(0,-2.79){(\sub)};
+\end{scope}}
+\end{tikzpicture}

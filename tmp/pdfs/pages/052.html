@@ -1,0 +1,45 @@
+<div data-bbox="138 61 177 80" data-label="Page-Header">§10</div>
+<div data-bbox="395 61 596 80" data-label="Page-Header">Mechanical similarity</div>
+<div data-bbox="825 61 857 78" data-label="Page-Header">23</div>
+<div data-bbox="137 96 857 166" data-label="Text">
+<p>In a uniform field of force, the potential energy is a linear function of the co-ordinates (see (5.8)), i.e. <math>k = 1</math>. From (10.2) we have <math>t'/t = \sqrt{(l'/l)}</math>. Hence, for example, it follows that, in fall under gravity, the time of fall is as the square root of the initial altitude.</p>
+</div>
+<div data-bbox="137 166 857 255" data-label="Text">
+<p>In the Newtonian attraction of two masses or the Coulomb interaction of two charges, the potential energy is inversely proportional to the distance apart, i.e. it is a homogeneous function of degree <math>k = -1</math>. Then <math>t'/t = (l'/l)^{3/2}</math>, and we can state, for instance, that the square of the time of revolution in the orbit is as the cube of the size of the orbit (<i>Kepler's third law</i>).</p>
+</div>
+<div data-bbox="137 254 857 323" data-label="Text">
+<p>If the potential energy is a homogeneous function of the co-ordinates and the motion takes place in a finite region of space, there is a very simple relation between the time average values of the kinetic and potential energies, known as the <i>virial theorem</i>.</p>
+</div>
+<div data-bbox="137 323 857 378" data-label="Text">
+<p>Since the kinetic energy <math>T</math> is a quadratic function of the velocities, we have by Euler's theorem on homogeneous functions <math>\sum \mathbf{v}_a \cdot \partial T / \partial \mathbf{v}_a = 2T</math>, or, putting <math>\partial T / \partial \mathbf{v}_a = \mathbf{p}_a</math>, the momentum,</p>
+</div>
+<div data-bbox="287 383 857 422" data-label="Equation-Block">
+<math display="block">2T = \sum_a \mathbf{p}_a \cdot \mathbf{v}_a = \frac{d}{dt} \left( \sum_a \mathbf{p}_a \cdot \mathbf{r}_a \right) - \sum_a \mathbf{r}_a \cdot \dot{\mathbf{p}}_a. \quad (10.4)</math>
+</div>
+<div data-bbox="137 431 857 467" data-label="Text">
+<p>Let us average this equation with respect to time. The average value of any function of time <math>f(t)</math> is defined as</p>
+</div>
+<div data-bbox="388 474 583 526" data-label="Equation-Block">
+<math display="block">f = \lim_{\tau \rightarrow \infty} \frac{1}{\tau} \int_0^\tau f(t) dt.</math>
+</div>
+<div data-bbox="137 536 857 573" data-label="Text">
+<p>It is easy to see that, if <math>f(t)</math> is the time derivative <math>dF(t)/dt</math> of a bounded function <math>F(t)</math>, its mean value is zero. For</p>
+</div>
+<div data-bbox="266 579 673 632" data-label="Equation-Block">
+<math display="block">f = \lim_{\tau \rightarrow \infty} \frac{1}{\tau} \int_0^\tau \frac{dF}{dt} dt = \lim_{\tau \rightarrow \infty} \frac{F(\tau) - F(0)}{\tau} = 0.</math>
+</div>
+<div data-bbox="137 644 859 733" data-label="Text">
+<p>Let us assume that the system executes a motion in a finite region of space and with finite velocities. Then <math>\sum \mathbf{p}_a \cdot \mathbf{r}_a</math> is bounded, and the mean value of the first term on the right-hand side of (10.4) is zero. In the second term we replace <math>\dot{\mathbf{p}}_a</math> by <math>-\partial U / \partial \mathbf{r}_a</math> in accordance with Newton's equations (5.3), obtaining</p>
+</div>
+<div data-bbox="405 740 861 773" data-label="Equation-Block">
+<math display="block">2T = \overline{\sum_a \mathbf{r}_a \cdot \partial U / \partial \mathbf{r}_a}. \quad (10.5)</math>
+</div>
+<div data-bbox="137 779 860 831" data-label="Text">
+<p>If the potential energy is a homogeneous function of degree <math>k</math> in the radius vectors <math>\mathbf{r}_a</math>, then by Euler's theorem equation (10.5) becomes the required relation:</p>
+</div>
+<div data-bbox="448 832 861 851" data-label="Equation-Block">
+<math display="block">2T = kU. \quad (10.6)</math>
+</div>
+<div data-bbox="160 862 823 879" data-label="Footnote">
+<p>† The expression on the right of (10.5) is sometimes called the <i>virial</i> of the system.</p>
+</div>

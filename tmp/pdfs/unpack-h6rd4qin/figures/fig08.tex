@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\coordinate(A)at(4,0);\coordinate(B)at(17:4);
+\draw[track](2.55,2.3)..controls(3.21,1.91)and(3.64,1.61)..(B)..controls(3.98,.73)and(3.83,.36)..(A)..controls(4.17,-.36)and(4.51,-.56)..(4.9,-.75);
+\draw[alt](0,0)node[left]{$O$}--node[above]{$r$}(B);
+\draw[Guide](0,0)--(A);
+\draw[guide](B)--(B|-A);
+\draw[vec](A)--node[right=4pt]{$r\,\dd\phi$}(B);
+\draw[ang](1.25,0)arc(0:17:1.25);
+\node[AngleInk]at(8:2.04){$\dd\phi$};
+\end{tikzpicture}

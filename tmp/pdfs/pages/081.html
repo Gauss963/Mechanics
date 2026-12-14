@@ -1,0 +1,60 @@
+<div data-bbox="137 60 166 77" data-label="Page-Header">52</div>
+<div data-bbox="367 60 624 78" data-label="Page-Header">Collisions Between Particles</div>
+<div data-bbox="817 60 858 79" data-label="Page-Header">§18</div>
+<div data-bbox="136 95 857 124" data-label="Text">
+<p>When <math>v_\infty \rightarrow \infty</math> the effective cross-section tends, of course, to the geometrical cross-section of the sphere.</p>
+</div>
+<div data-bbox="136 130 857 173" data-label="Text">
+<p><b>PROBLEM 7.</b> Deduce the form of a scattering field <math>U(r)</math>, given the effective cross-section as a function of the angle of scattering for a given energy <math>E</math>. It is assumed that <math>U(r)</math> decreases monotonically with <math>r</math> (a repulsive field), with <math>U(0) &gt; E</math> and <math>U(\infty) = 0</math> (O. B. Firsov 1953).</p>
+</div>
+<div data-bbox="136 179 857 207" data-label="Text">
+<p><b>SOLUTION.</b> Integration of <math>d\sigma</math> with respect to the scattering angle gives, according to the formula</p>
+</div>
+<div data-bbox="412 221 857 257" data-label="Equation-Block">
+<math display="block">\int_x^\pi (d\sigma/d\chi) d\chi = \pi \rho^2, \quad (1)</math>
+</div>
+<div data-bbox="136 267 748 283" data-label="Text">
+<p>the square of the impact parameter, so that <math>\rho(\chi)</math> (and therefore <math>\chi(\rho)</math>) is known.</p>
+</div>
+<div data-bbox="155 280 219 295" data-label="Text">
+<p>We put</p>
+</div>
+<div data-bbox="330 299 857 316" data-label="Equation-Block">
+<math display="block">s = 1/r, \quad x = 1/\rho^2, \quad w = \sqrt{1 - (U/E)}. \quad (2)</math>
+</div>
+<div data-bbox="136 321 427 338" data-label="Text">
+<p>Then formulae (18.1), (18.2) become</p>
+</div>
+<div data-bbox="374 346 857 390" data-label="Equation-Block">
+<math display="block">\frac{1}{2}[\pi - \chi(x)] = \int_0^{s_0} \frac{ds}{\sqrt{(xw^2 - s^2)}}, \quad (3)</math>
+</div>
+<div data-bbox="136 397 574 414" data-label="Text">
+<p>where <math>s_0(x)</math> is the root of the equation <math>xw^2(s_0) - s_0^2 = 0</math>.</p>
+</div>
+<div data-bbox="136 411 857 453" data-label="Text">
+<p>Equation (3) is an integral equation for the function <math>w(s)</math>, and may be solved by a method similar to that used in §12. Dividing both sides of (3) by <math>\sqrt{(\alpha - x)}</math> and integrating with respect to <math>x</math> from zero to <math>\alpha</math>, we find</p>
+</div>
+<div data-bbox="292 460 730 609" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_0^\alpha \frac{\pi - \chi(x)}{2} \cdot \frac{dx}{\sqrt{(\alpha - x)}} &amp;= \int_0^\alpha \int_0^\alpha \frac{ds}{\sqrt{[(xw^2 - s^2)(\alpha - x)]}} \\ &amp;= \int_0^{s_0(\alpha)} \int_{x(s_0)}^\alpha \frac{dx ds}{\sqrt{[(xw^2 - s^2)(\alpha - x)]}} \\ &amp;= \pi \int_0^{s_0(\alpha)} \frac{ds}{w}, \end{aligned}</math>
+</div>
+<div data-bbox="136 619 493 635" data-label="Text">
+<p>or, integrating by parts on the left-hand side,</p>
+</div>
+<div data-bbox="332 640 644 685" data-label="Equation-Block">
+<math display="block">\pi \sqrt{\alpha} - \int_0^\alpha \sqrt{(\alpha - x)} \frac{dx}{dx} dx = \pi \int_0^{s_0(\alpha)} \frac{ds}{w}.</math>
+</div>
+<div data-bbox="136 695 859 726" data-label="Text">
+<p>This relation is differentiated with respect to <math>\alpha</math>, and then <math>s_0(\alpha)</math> is replaced by <math>s</math> simply; accordingly <math>\alpha</math> is replaced by <math>s^2/w^2</math>, and the result is, in differential form,</p>
+</div>
+<div data-bbox="292 729 693 774" data-label="Equation-Block">
+<math display="block">\pi d(s/w) - \frac{1}{2} d(s^2/w^2) \int_0^{s^2/w^2} \frac{\chi'(x) dx}{\sqrt{[(s^2/w^2) - x]}} = (\pi/w) ds</math>
+</div>
+<div data-bbox="136 777 158 790" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="279 795 609 839" data-label="Equation-Block">
+<math display="block">-\pi d \log w = d(s/w) \int_0^{s^2/w^2} \frac{\chi'(x) dx}{\sqrt{[(s^2/w^2) - x]}}.</math>
+</div>
+<div data-bbox="136 848 859 878" data-label="Text">
+<p>This equation can be integrated immediately if the order of integration on the right-hand side is inverted. Since for <math>s = 0</math> (i.e. <math>r \rightarrow \infty</math>) we must have <math>w = 1</math> (i.e. <math>U = 0</math>), we have,</p>
+</div>

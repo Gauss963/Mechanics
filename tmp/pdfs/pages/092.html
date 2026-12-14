@@ -1,0 +1,54 @@
+<div data-bbox="142 61 180 79" data-label="Page-Header">§22</div>
+<div data-bbox="413 61 583 78" data-label="Page-Header">Forced oscillations</div>
+<div data-bbox="828 61 859 78" data-label="Page-Header">63</div>
+<div data-bbox="140 96 858 132" data-label="Text">
+<p>Thus the amplitude varies periodically with frequency <math>\epsilon</math> between the limits <math>|a-b| \leq C \leq a+b</math>. This phenomenon is called <i>beats</i>.</p>
+</div>
+<div data-bbox="139 131 858 183" data-label="Text">
+<p>The equation of motion (22.2) can be integrated in a general form for an arbitrary external force <math>F(t)</math>. This is easily done by rewriting the equation as</p>
+</div>
+<div data-bbox="325 191 650 229" data-label="Equation-Block">
+<math display="block">\frac{d}{dt}(\dot{x} + i\omega x) - i\omega(\dot{x} + i\omega x) = \frac{1}{m}F(t)</math>
+</div>
+<div data-bbox="139 231 164 245" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="392 247 858 266" data-label="Equation-Block">
+<math display="block">d\xi/dt - i\omega\xi = F(t)/m, \quad (22.8)</math>
+</div>
+<div data-bbox="136 274 200 290" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="439 297 859 314" data-label="Equation-Block">
+<math display="block">\xi = \dot{x} + i\omega x \quad (22.9)</math>
+</div>
+<div data-bbox="138 322 858 411" data-label="Text">
+<p>is a complex quantity. Equation (22.8) is of the first order. Its solution when the right-hand side is replaced by zero is <math>\xi = A \exp(i\omega t)</math> with constant <math>A</math>. As before, we seek a solution of the inhomogeneous equation in the form <math>\xi = A(t) \exp(i\omega t)</math>, obtaining for the function <math>A(t)</math> the equation <math>\dot{A}(t) = F(t) \exp(-i\omega t)/m</math>. Integration gives the solution of (22.9):</p>
+</div>
+<div data-bbox="293 422 859 479" data-label="Equation-Block">
+<math display="block">\xi = \exp(i\omega t) \left\{ \int_0^t \frac{1}{m} F(t) \exp(-i\omega t) dt + \xi_0 \right\}, \quad (22.10)</math>
+</div>
+<div data-bbox="138 494 858 548" data-label="Text">
+<p>where the constant of integration <math>\xi_0</math> is the value of <math>\xi</math> at the instant <math>t = 0</math>. This is the required general solution; the function <math>x(t)</math> is given by the imaginary part of (22.10), divided by <math>\omega</math>.†</p>
+</div>
+<div data-bbox="138 547 858 651" data-label="Text">
+<p>The energy of a system executing forced oscillations is naturally not conserved, since the system gains energy from the source of the external field. Let us determine the total energy transmitted to the system during all time, assuming its initial energy to be zero. According to formula (22.10), with the lower limit of integration <math>-\infty</math> instead of zero and with <math>\xi(-\infty) = 0</math>, we have for <math>t \rightarrow \infty</math></p>
+</div>
+<div data-bbox="312 656 674 712" data-label="Equation-Block">
+<math display="block">|\xi(\infty)|^2 = \frac{1}{m^2} \left| \int_{-\infty}^{\infty} F(t) \exp(-i\omega t) dt \right|^2.</math>
+</div>
+<div data-bbox="139 716 406 734" data-label="Text">
+<p>The energy of the system is</p>
+</div>
+<div data-bbox="360 738 861 758" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2}m(\dot{x}^2 + \omega^2 x^2) = \frac{1}{2}m|\xi|^2. \quad (22.11)</math>
+</div>
+<div data-bbox="139 762 670 781" data-label="Text">
+<p>Substituting <math>|\xi(\infty)|^2</math>, we obtain the energy transferred:</p>
+</div>
+<div data-bbox="330 798 861 851" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2m} \left| \int_{-\infty}^{\infty} F(t) \exp(-i\omega t) dt \right|^2; \quad (22.12)</math>
+</div>
+<div data-bbox="158 861 606 877" data-label="Footnote">
+<p>† The force <math>F(t)</math> must, of course, be written in real form.</p>
+</div>

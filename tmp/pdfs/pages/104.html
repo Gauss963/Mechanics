@@ -1,0 +1,51 @@
+<div data-bbox="140 61 177 79" data-label="Page-Header">§25</div>
+<div data-bbox="405 61 590 79" data-label="Page-Header">Damped oscillations</div>
+<div data-bbox="828 61 860 78" data-label="Page-Header">75</div>
+<div data-bbox="137 96 860 184" data-label="Text">
+<p>mechanical equations of motion. Such cases include oscillations with frequencies small compared with those of the dissipative processes in the medium. When this condition is fulfilled we may regard the body as being acted on by a force of <i>friction</i> which depends (for a given homogeneous medium) only on its velocity.</p>
+</div>
+<div data-bbox="137 184 860 342" data-label="Text">
+<p>If, in addition, this velocity is sufficiently small, then the frictional force can be expanded in powers of the velocity. The zero-order term in the expansion is zero, since no friction acts on a body at rest, and so the first non-vanishing term is proportional to the velocity. Thus the generalised frictional force <math>f_{tr}</math> acting on a system executing small oscillations in one dimension (co-ordinate <math>x</math>) may be written <math>f_{tr} = -\alpha \dot{x}</math>, where <math>\alpha</math> is a positive coefficient and the minus sign indicates that the force acts in the direction opposite to that of the velocity. Adding this force on the right-hand side of the equation of motion, we obtain (see (21.4))</p>
+</div>
+<div data-bbox="415 347 862 365" data-label="Equation-Block">
+<math display="block">m\ddot{x} = -kx - \alpha \dot{x}. \quad (25.1)</math>
+</div>
+<div data-bbox="137 370 415 389" data-label="Text">
+<p>We divide this by <math>m</math> and put</p>
+</div>
+<div data-bbox="371 396 862 415" data-label="Equation-Block">
+<math display="block">k/m = \omega_0^2, \quad \alpha/m = 2\lambda; \quad (25.2)</math>
+</div>
+<div data-bbox="137 419 860 455" data-label="Text">
+<p><math>\omega_0</math> is the frequency of free oscillations of the system in the absence of friction, and <math>\lambda</math> is called the <i>damping coefficient</i> or <i>damping decrement</i>.†</p>
+</div>
+<div data-bbox="160 455 363 473" data-label="Text">
+<p>Thus the equation is</p>
+</div>
+<div data-bbox="405 470 862 487" data-label="Equation-Block">
+<math display="block">\ddot{x} + 2\lambda\dot{x} + \omega_0^2 x = 0. \quad (25.3)</math>
+</div>
+<div data-bbox="137 495 862 549" data-label="Text">
+<p>We again seek a solution <math>x = \exp(rt)</math> and obtain <math>r</math> for the characteristic equation <math>r^2 + 2\lambda r + \omega_0^2 = 0</math>, whence <math>r_{1,2} = -\lambda \pm \sqrt{(\lambda^2 - \omega_0^2)}</math>. The general solution of equation (25.3) is</p>
+</div>
+<div data-bbox="365 555 630 572" data-label="Equation-Block">
+<math display="block">x = c_1 \exp(r_1 t) + c_2 \exp(r_2 t).</math>
+</div>
+<div data-bbox="137 579 862 631" data-label="Text">
+<p>Two cases must be distinguished. If <math>\lambda &lt; \omega_0</math>, we have two complex conjugate values of <math>r</math>. The general solution of the equation of motion can then be written as</p>
+</div>
+<div data-bbox="323 629 670 647" data-label="Equation-Block">
+<math display="block">x = \text{re} \{A \exp[-\lambda t + i\sqrt{(\omega_0^2 - \lambda^2)t}]\},</math>
+</div>
+<div data-bbox="139 655 594 673" data-label="Text">
+<p>where <math>A</math> is an arbitrary complex constant, or as</p>
+</div>
+<div data-bbox="365 679 862 697" data-label="Equation-Block">
+<math display="block">x = a \exp(-\lambda t) \cos(\omega t + \alpha), \quad (25.4)</math>
+</div>
+<div data-bbox="139 703 862 843" data-label="Text">
+<p>with <math>\omega = \sqrt{(\omega_0^2 - \lambda^2)}</math> and <math>a</math> and <math>\alpha</math> real constants. The motion described by these formulae consists of <i>damped oscillations</i>. It may be regarded as being harmonic oscillations of exponentially decreasing amplitude. The rate of decrease of the amplitude is given by the exponent <math>\lambda</math>, and the "frequency" <math>\omega</math> is less than that of free oscillations in the absence of friction. For <math>\lambda \ll \omega_0</math>, the difference between <math>\omega</math> and <math>\omega_0</math> is of the second order of smallness. The decrease in frequency as a result of friction is to be expected, since friction retards motion.</p>
+</div>
+<div data-bbox="139 850 862 879" data-label="Footnote">
+<p>† The dimensionless product <math>\lambda T</math> (where <math>T = 2\pi/\omega</math> is the period) is called the <i>logarithmic damping decrement</i>.</p>
+</div>

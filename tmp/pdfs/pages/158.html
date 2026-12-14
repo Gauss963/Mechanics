@@ -1,0 +1,54 @@
+<div data-bbox="138 60 176 78" data-label="Page-Header">
+<p>§39</p>
+</div>
+<div data-bbox="300 60 692 79" data-label="Page-Header">
+<p>Motion in a non-inertial frame of reference</p>
+</div>
+<div data-bbox="816 60 857 77" data-label="Page-Header">
+<p>129</p>
+</div>
+<div data-bbox="136 95 857 219" data-label="Text">
+<p>The momentum <math>\mathbf{p}</math> (39.10) of the particle in the frame <math>K</math> is therefore the same as its momentum <math>\mathbf{p}_0 = m\mathbf{v}_0</math> in the frame <math>K_0</math>. The angular momenta <math>\mathbf{M}_0 = \mathbf{r} \times \mathbf{p}_0</math> and <math>\mathbf{M} = \mathbf{r} \times \mathbf{p}</math> are likewise equal. The energies of the particle in the two frames are not the same, however. Substituting <math>\mathbf{v}</math> from (39.12) in (39.11), we obtain <math>E = \frac{1}{2}m\mathbf{v}_0^2 - m\mathbf{v}_0 \cdot \Omega \times \mathbf{r} + U = \frac{1}{2}m\mathbf{v}_0^2 + U - m\mathbf{r} \times \mathbf{v}_0 \cdot \Omega</math>. The first two terms are the energy <math>E_0</math> in the frame <math>K_0</math>. Using the angular momentum <math>\mathbf{M}</math>, we have</p>
+</div>
+<div data-bbox="417 229 857 247" data-label="Equation-Block">
+<math display="block">E = E_0 - \mathbf{M} \cdot \Omega. \quad (39.13)</math>
+</div>
+<div data-bbox="136 256 857 326" data-label="Text">
+<p>This formula gives the law of transformation of energy when we change to a uniformly rotating frame. Although it has been derived for a single particle, the derivation can evidently be generalised immediately to any system of particles, and the same formula (39.13) is obtained.</p>
+</div>
+<div data-bbox="434 364 558 378" data-label="Section-Header">
+<p>PROBLEMS</p>
+</div>
+<div data-bbox="136 387 857 415" data-label="Text">
+<p>PROBLEM 1. Find the deflection of a freely falling body from the vertical caused by the Earth's rotation, assuming the angular velocity of this rotation to be small.</p>
+</div>
+<div data-bbox="136 426 857 467" data-label="Text">
+<p>SOLUTION. In a gravitational field <math>U = -m\mathbf{g} \cdot \mathbf{r}</math>, where <math>\mathbf{g}</math> is the gravity acceleration vector; neglecting the centrifugal force in equation (39.9) as containing the square of <math>\Omega</math>, we have the equation of motion</p>
+</div>
+<div data-bbox="431 476 857 491" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{v}} = 2\mathbf{v} \times \Omega + \mathbf{g}. \quad (1)</math>
+</div>
+<div data-bbox="136 500 857 554" data-label="Text">
+<p>This equation may be solved by successive approximations. To do so, we put <math>\mathbf{v} = \mathbf{v}_1 + \mathbf{v}_2</math>, where <math>\mathbf{v}_1</math> is the solution of the equation <math>\dot{\mathbf{v}}_1 = \mathbf{g}</math>, i.e. <math>\mathbf{v}_1 = \mathbf{g}t + \mathbf{v}_0</math> (<math>\mathbf{v}_0</math> being the initial velocity). Substituting <math>\mathbf{v} = \mathbf{v}_1 + \mathbf{v}_2</math> in (1) and retaining only <math>\mathbf{v}_1</math> on the right, we have for <math>\mathbf{v}_2</math> the equation <math>\dot{\mathbf{v}}_2 = 2\mathbf{v}_1 \times \Omega = 2t\mathbf{g} \times \Omega + 2\mathbf{v}_0 \times \Omega</math>. Integration gives</p>
+</div>
+<div data-bbox="339 562 857 578" data-label="Equation-Block">
+<math display="block">\mathbf{r} = \mathbf{h} + \mathbf{v}_0 t + \frac{1}{2}\mathbf{g}t^2 + \frac{1}{3}t^3\mathbf{g} \times \Omega + t^2\mathbf{v}_0 \times \Omega, \quad (2)</math>
+</div>
+<div data-bbox="136 587 530 602" data-label="Text">
+<p>where <math>\mathbf{h}</math> is the initial radius vector of the particle.</p>
+</div>
+<div data-bbox="136 601 857 667" data-label="Text">
+<p>Let the <math>x</math>-axis be vertically upwards, and the <math>x</math>-axis towards the pole; then <math>g_x = g_y = 0</math>, <math>g_z = -g</math>; <math>\Omega_x = \Omega \cos \lambda</math>, <math>\Omega_y = 0</math>, <math>\Omega_z = \Omega \sin \lambda</math>, where <math>\lambda</math> is the latitude (which for definiteness we take to be north). Putting <math>\mathbf{v}_0 = 0</math> in (2), we find <math>x = 0</math>, <math>y = -\frac{1}{2}t^3g\Omega \cos \lambda</math>. Substitution of the time of fall <math>t \approx \sqrt{(2h/g)}</math> gives finally <math>x = 0</math>, <math>y = -\frac{1}{2}(2h/g)^{3/2}g\Omega \cos \lambda</math>, the negative value indicating an eastward deflection.</p>
+</div>
+<div data-bbox="136 679 857 707" data-label="Text">
+<p>PROBLEM 2. Determine the deflection from coplanarity of the path of a particle thrown from the Earth's surface with velocity <math>\mathbf{v}_0</math>.</p>
+</div>
+<div data-bbox="136 718 857 759" data-label="Text">
+<p>SOLUTION. Let the <math>xz</math>-plane be such as to contain the velocity <math>\mathbf{v}_0</math>. The initial altitude <math>h = 0</math>. The lateral deviation is given by (2), Problem 1: <math>y = -\frac{1}{2}t^3g\Omega_x + t^2(\Omega_x v_{0z} - \Omega_x v_{0z})</math> or, substituting the time of flight <math>t \approx 2v_{0z}/g</math>, <math>y = 4v_{0z}^2(\frac{1}{2}v_{0z}\Omega_x - v_{0z}\Omega_z)/g^2</math>.</p>
+</div>
+<div data-bbox="136 770 857 798" data-label="Text">
+<p>PROBLEM 3. Determine the effect of the Earth's rotation on small oscillations of a pendulum (the problem of <i>Foucault's pendulum</i>).</p>
+</div>
+<div data-bbox="136 809 857 876" data-label="Text">
+<p>SOLUTION. Neglecting the vertical displacement of the pendulum, as being a quantity of the second order of smallness, we can regard the motion as taking place in the horizontal <math>xy</math>-plane. Omitting terms in <math>\Omega^2</math>, we have the equations of motion <math>\ddot{x} + \omega^2x = 2\Omega_z \dot{y}</math>, <math>\ddot{y} + \omega^2y = -2\Omega_z \dot{x}</math>, where <math>\omega</math> is the frequency of oscillation of the pendulum if the Earth's rotation is neglected. Multiplying the second equation by <math>i</math> and adding, we obtain a single equation</p>
+</div>

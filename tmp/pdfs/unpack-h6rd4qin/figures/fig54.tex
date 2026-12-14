@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide](-2.98,0)--(2.98,0);
+\draw[track,double,double distance=1.9pt](-2,0)node[below]{$A$}--(0,4.8)node[above right]{$C$}--(2,0)node[below]{$B$};
+\draw[vec,dashed](-2,0)--++(0,1.35)node[left]{$R_A$};
+\draw[vec,dashed](2,0)--++(0,1.35)node[right]{$R_B$};
+\draw[vec,dashed](-1,2.4)--++(0,-1.29)node[right]{$F$};
+\draw[vec,dashed](0,4.8)--++(-.57,1.37)node[right]{$R_C$};
+\draw[alt](-2,0)--node[above]{$T$}(-.65,0);
+\draw[alt](2,0)--node[above]{$T$}(.65,0);
+\end{tikzpicture}

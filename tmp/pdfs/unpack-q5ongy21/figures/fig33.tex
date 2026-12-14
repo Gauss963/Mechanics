@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](-3.2,0)--(3.5,0)node[right]{$\epsilon$};
+\draw[axisline](0,0)--(0,3.5)node[right]{$b$};
+\draw[track](-3,0)node[below]{$A$}--(-1.21,0)node[below]{$B$}..controls(-.56,1.62)and(.35,2.13)..(2.61,2.49)node[right]{$E$};
+\draw[guide](-1.21,0)--(1.17,0);
+\draw[FieldTeal,dashed](1.17,0)node[below]{$C$}..controls(1.37,.6)and(2.17,.62)..(2.65,.73)node[right]{$F$};
+\draw[track](1.17,0)--(3,0);
+\node[below]at(2.06,0){$D$};
+\end{tikzpicture}

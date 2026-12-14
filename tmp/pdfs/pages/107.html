@@ -1,0 +1,57 @@
+<div data-bbox="139 60 168 77" data-label="Page-Header">78</div>
+<div data-bbox="408 60 580 77" data-label="Page-Header">Small Oscillations</div>
+<div data-bbox="818 60 860 79" data-label="Page-Header">§26</div>
+<div data-bbox="139 95 860 131" data-label="Text">
+<p>Adding to the right-hand side of equation (25.1) an external force <math>f \cos \gamma t</math> and dividing by <math>m</math>, we obtain the equation of motion:</p>
+</div>
+<div data-bbox="355 139 859 157" data-label="Equation-Block">
+<math display="block">\ddot{x} + 2\lambda\dot{x} + \omega_0^2 x = (f/m) \cos \gamma t. \quad (26.1)</math>
+</div>
+<div data-bbox="139 165 858 202" data-label="Text">
+<p>The solution of this equation is more conveniently found in complex form, and so we replace <math>\cos \gamma t</math> on the right by <math>\exp(i\gamma t)</math>:</p>
+</div>
+<div data-bbox="348 210 647 228" data-label="Equation-Block">
+<math display="block">\ddot{x} + 2\lambda\dot{x} + \omega_0^2 x = (f/m) \exp(i\gamma t).</math>
+</div>
+<div data-bbox="139 236 859 270" data-label="Text">
+<p>We seek a particular integral in the form <math>x = B \exp(i\gamma t)</math>, obtaining for <math>B</math> the value</p>
+</div>
+<div data-bbox="375 270 859 290" data-label="Equation-Block">
+<math display="block">B = f/m(\omega_0^2 - \gamma^2 + 2i\lambda\gamma). \quad (26.2)</math>
+</div>
+<div data-bbox="139 297 443 316" data-label="Text">
+<p>Writing <math>B = b \exp(i\delta)</math>, we have</p>
+</div>
+<div data-bbox="228 322 859 343" data-label="Equation-Block">
+<math display="block">b = f/m\sqrt{[(\omega_0^2 - \gamma^2)^2 + 4\lambda^2\gamma^2]}, \quad \tan \delta = 2\lambda\gamma/(\gamma^2 - \omega_0^2). \quad (26.3)</math>
+</div>
+<div data-bbox="137 349 859 421" data-label="Text">
+<p>Finally, taking the real part of the expression <math>B \exp(i\gamma t) = b \exp[i(\gamma t + \delta)]</math>, we find the particular integral of equation (26.1); adding to this the general solution of that equation with zero on the right-hand side (and taking for definiteness the case <math>\omega_0 &gt; \lambda</math>), we have</p>
+</div>
+<div data-bbox="298 428 859 447" data-label="Equation-Block">
+<math display="block">x = a \exp(-\lambda t) \cos(\omega t + \alpha) + b \cos(\gamma t + \delta). \quad (26.4)</math>
+</div>
+<div data-bbox="137 455 859 491" data-label="Text">
+<p>The first term decreases exponentially with time, so that, after a sufficient time, only the second term remains:</p>
+</div>
+<div data-bbox="407 500 859 518" data-label="Equation-Block">
+<math display="block">x = b \cos(\gamma t + \delta). \quad (26.5)</math>
+</div>
+<div data-bbox="137 524 858 613" data-label="Text">
+<p>The expression (26.3) for the amplitude <math>b</math> of the forced oscillation increases as <math>\gamma</math> approaches <math>\omega_0</math>, but does not become infinite as it does in resonance without friction. For a given amplitude <math>f</math> of the force, the amplitude of the oscillations is greatest when <math>\gamma = \sqrt{(\omega_0^2 - 2\lambda^2)}</math>; for <math>\lambda \ll \omega_0</math>, this differs from <math>\omega_0</math> only by a quantity of the second order of smallness.</p>
+</div>
+<div data-bbox="135 612 856 667" data-label="Text">
+<p>Let us consider the range near resonance, putting <math>\gamma = \omega_0 + \epsilon</math> with <math>\epsilon</math> small, and suppose also that <math>\lambda \ll \omega_0</math>. Then we can approximately put, in (26.2), <math>\gamma^2 - \omega_0^2 = (\gamma + \omega_0)(\gamma - \omega_0) \approx 2\omega_0\epsilon, 2i\lambda\gamma \approx 2i\lambda\omega_0</math>, so that</p>
+</div>
+<div data-bbox="388 673 857 692" data-label="Equation-Block">
+<math display="block">B = -f/2m(\epsilon - i\lambda)\omega_0 \quad (26.6)</math>
+</div>
+<div data-bbox="137 693 162 708" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="309 708 857 727" data-label="Equation-Block">
+<math display="block">b = f/2m\omega_0\sqrt{(\epsilon^2 + \lambda^2)}, \quad \tan \delta = \lambda/\epsilon. \quad (26.7)</math>
+</div>
+<div data-bbox="135 734 857 874" data-label="Text">
+<p>A property of the phase difference <math>\delta</math> between the oscillation and the external force is that it is always negative, i.e. the oscillation "lags behind" the force. Far from resonance on the side <math>\gamma &lt; \omega_0, \delta \rightarrow 0</math>; on the side <math>\gamma &gt; \omega_0, \delta \rightarrow -\pi</math>. The change of <math>\delta</math> from zero to <math>-\pi</math> takes place in a frequency range near <math>\omega_0</math> which is narrow (of the order of <math>\lambda</math> in width); <math>\delta</math> passes through <math>-\frac{1}{2}\pi</math> when <math>\gamma = \omega_0</math>. In the absence of friction, the phase of the forced oscillation changes discontinuously by <math>\pi</math> at <math>\gamma = \omega_0</math> (the second term in (22.4) changes sign); when friction is allowed for, this discontinuity is smoothed out.</p>
+</div>

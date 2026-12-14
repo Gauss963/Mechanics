@@ -1,0 +1,45 @@
+<div data-bbox="139 60 168 77" data-label="Page-Header">14</div>
+<div data-bbox="407 60 584 78" data-label="Page-Header">Conservation Laws</div>
+<div data-bbox="829 60 859 79" data-label="Page-Header">§6</div>
+<div data-bbox="138 94 859 150" data-label="Text">
+<p>If <math>L</math> depended explicitly on time, a term <math>\partial L / \partial t</math> would have to be added on the right-hand side. Replacing <math>\partial L / \partial q_i</math>, in accordance with Lagrange's equations, by <math>(d/dt) \partial L / \partial \dot{q}_i</math>, we obtain</p>
+</div>
+<div data-bbox="347 159 667 265" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{dL}{dt} &amp;= \sum_i \dot{q}_i \frac{d}{dt} \left( \frac{\partial L}{\partial \dot{q}_i} \right) + \sum_i \frac{\partial L}{\partial \dot{q}_i} \ddot{q}_i \\ &amp;= \sum_i \frac{d}{dt} \left( \dot{q}_i \frac{\partial L}{\partial \dot{q}_i} \right) \end{aligned}</math>
+</div>
+<div data-bbox="137 281 164 296" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="379 307 605 353" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \sum_i \dot{q}_i \frac{\partial L}{\partial \dot{q}_i} - L \right) = 0.</math>
+</div>
+<div data-bbox="137 367 447 387" data-label="Text">
+<p>Hence we see that the quantity</p>
+</div>
+<div data-bbox="399 396 858 441" data-label="Equation-Block">
+<math display="block">E \equiv \sum_i \dot{q}_i \frac{\partial L}{\partial \dot{q}_i} - L \quad (6.1)</math>
+</div>
+<div data-bbox="135 456 857 527" data-label="Text">
+<p>remains constant during the motion of a closed system, i.e. it is an integral of the motion; it is called the <i>energy</i> of the system. The additivity of the energy follows immediately from that of the Lagrangian, since (6.1) shows that it is a linear function of the latter.</p>
+</div>
+<div data-bbox="135 525 857 615" data-label="Text">
+<p>The law of conservation of energy is valid not only for closed systems, but also for those in a constant external field (i.e. one independent of time): the only property of the Lagrangian used in the above derivation, namely that it does not involve the time explicitly, is still valid. Mechanical systems whose energy is conserved are sometimes called <i>conservative</i> systems.</p>
+</div>
+<div data-bbox="135 612 857 683" data-label="Text">
+<p>As we have seen in §5, the Lagrangian of a closed system (or one in a constant field) is of the form <math>L = T(q, \dot{q}) - U(q)</math>, where <math>T</math> is a quadratic function of the velocities. Using Euler's theorem on homogeneous functions, we have</p>
+</div>
+<div data-bbox="354 691 634 738" data-label="Equation-Block">
+<math display="block">\sum_i \dot{q}_i \frac{\partial L}{\partial \dot{q}_i} = \sum_i \dot{q}_i \frac{\partial T}{\partial \dot{q}_i} = 2T.</math>
+</div>
+<div data-bbox="135 753 427 772" data-label="Text">
+<p>Substituting this in (6.1) gives</p>
+</div>
+<div data-bbox="399 778 857 799" data-label="Equation-Block">
+<math display="block">E = T(q, \dot{q}) + U(q); \quad (6.2)</math>
+</div>
+<div data-bbox="135 807 382 825" data-label="Text">
+<p>in Cartesian co-ordinates,</p>
+</div>
+<div data-bbox="355 833 858 862" data-label="Equation-Block">
+<math display="block">E = \sum_a \frac{1}{2} m_a v_a^2 + U(\mathbf{r}_1, \mathbf{r}_2, \dots). \quad (6.3)</math>
+</div>

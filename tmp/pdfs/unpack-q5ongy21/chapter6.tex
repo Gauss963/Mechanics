@@ -1,0 +1,756 @@
+% Source PDF 125
+\chapter{Motion of a Rigid Body}
+\origpage{96}%
+\section{Angular velocity}
+
+\lead{A} \emph{rigid body} may be defined in mechanics as a system of particles such that the distances between the particles do not vary. This condition can, of course, be satisfied only approximately by systems which actually exist in nature. The majority of solid bodies, however, change so little in shape and size under ordinary conditions that these changes may be entirely neglected in considering the laws of motion of the body as a whole.
+
+In what follows, we shall often simplify the derivations by regarding a rigid body as a discrete set of particles, but this in no way invalidates the assertion that solid bodies may usually be regarded in mechanics as continuous, and their internal structure disregarded. The passage from the formulae which involve a summation over discrete particles to those for a continuous body is effected by simply replacing the mass of each particle by the mass $\rho \dd V$ contained in a volume element $\dd V$ ($\rho$ being the density) and the summation by an integration over the volume of the body.
+
+To describe the motion of a rigid body, we use two systems of co-ordinates: a ``fixed'' (i.e.~inertial) system $XYZ$, and a moving system $x_1 = x$, $x_2 = y$, $x_3 = z$ which is supposed to be rigidly fixed in the body and to participate in its motion. The origin of the moving system may conveniently be taken to coincide with the centre of mass of the body.
+
+The position of the body with respect to the fixed system of co-ordinates is completely determined if the position of the moving system is specified. Let the origin $O$ of the moving system have the radius vector $\mathbf{R}$ (Fig.~35). The orientation of the axes of that system relative to the fixed system is given by three independent angles, which together with the three components of the vector $\mathbf{R}$ make six co-ordinates. Thus a rigid body is a mechanical system with six degrees of freedom.
+
+Let us consider an arbitrary infinitesimal displacement of a rigid body. It can be represented as the sum of two parts. One of these is an infinitesimal translation of the body, whereby the centre of mass moves to its final position, but the orientation of the axes of the moving system of co-ordinates is unchanged. The other is an infinitesimal rotation about the centre of mass, whereby the remainder of the body moves to its final position.
+
+Let $\mathbf{r}$ be the radius vector of an arbitrary point $P$ in a rigid body in the moving system, and $\mathfrak r$ the radius vector of the same point in the fixed system (Fig.~35). Then the infinitesimal displacement $\dd \mathfrak r$ of $P$ consists of a displacement $\dd \mathbf{R}$, equal to that of the centre of mass, and a displacement $\dd \bm{\phi} \times \mathbf{r}$
+% Source PDF 126
+\origpage{97}%
+relative to the centre of mass resulting from a rotation through an infinitesimal angle $\dd\bm{\phi}$ (see (9.1)): $\dd\mathfrak r=\dd\mathbf R+\dd\bm{\phi}\times\mathbf r$. Dividing this equation by the time $\dd t$ during which the displacement occurs, and putting\fn{To avoid any misunderstanding, it should be noted that this way of expressing the angular velocity is somewhat arbitrary: the vector $\delta\bm{\phi}$ exists only for an infinitesimal rotation, and not for all finite rotations.}
+\[\dd\mathfrak r/\dd t=\mathbf v,\qquad \dd\mathbf R/\dd t=\mathbf V,\qquad \dd\bm{\phi}/\dd t=\bm{\Omega},\tag{31.1}\]
+we obtain the relation
+\[\mathbf v=\mathbf V+\bm{\Omega}\times\mathbf r.\tag{31.2}\]
+
+\begin{figure}[H]
+  \centering\input{figures/fig35}
+  \caption{}\label{fig:35}
+\end{figure}
+
+The vector $\mathbf V$ is the velocity of the centre of mass of the body, and is also the \emph{translational velocity} of the body. The vector $\bm{\Omega}$ is called the \emph{angular velocity} of the rotation of the body; its direction, like that of $\dd\bm{\phi}$, is along the axis of rotation. Thus the velocity $\mathbf v$ of any point in the body relative to the fixed system of co-ordinates can be expressed in terms of the translational velocity of the body and its angular velocity of rotation.
+
+It should be emphasised that, in deriving formula (31.2), no use has been made of the fact that the origin is located at the centre of mass. The advantages of this choice of origin will become evident when we come to calculate the energy of the moving body.
+
+Let us now assume that the system of co-ordinates fixed in the body is such that its origin is not at the centre of mass $O$, but at some point $O'$ at a distance $\mathbf a$ from $O$. Let the velocity of $O'$ be $\mathbf V'$, and the angular velocity of the new system of co-ordinates be $\bm{\Omega}'$. We again consider some point $P$ in the body, and denote by $\mathbf r'$ its radius vector with respect to $O'$. Then $\mathbf r=\mathbf r'+\mathbf a$, and substitution in (31.2) gives $\mathbf v=\mathbf V+\bm{\Omega}\times\mathbf a+\bm{\Omega}\times\mathbf r'$. The definition of $\mathbf V'$ and $\bm{\Omega}'$ shows that $\mathbf v=\mathbf V'+\bm{\Omega}'\times\mathbf r'$. Hence it follows that
+\[\mathbf V'=\mathbf V+\bm{\Omega}\times\mathbf a,\qquad \bm{\Omega}'=\bm{\Omega}.\tag{31.3}\]
+The second of these equations is very important. We see that the angular velocity of rotation, at any instant, of a system of co-ordinates fixed in the body is independent of the particular system chosen. All such systems
+% Source PDF 127
+\origpage{98}%
+rotate with angular velocities $\bm{\Omega}$ which are equal in magnitude and parallel in direction. This enables us to call $\bm{\Omega}$ the \emph{angular velocity of the body}. The velocity of the translational motion, however, does not have this ``absolute'' property.
+
+It is seen from the first formula (31.3) that, if $\mathbf{V}$ and $\bm{\Omega}$ are, at any given instant, perpendicular for some choice of the origin $O$, then $\mathbf{V}'$ and $\bm{\Omega}'$ are perpendicular for any other origin $O'$. Formula (31.2) shows that in this case the velocities $\mathbf{v}$ of all points in the body are perpendicular to $\bm{\Omega}$. It is then always possible\fn{$O'$ may, of course, lie outside the body.} to choose an origin $O'$ whose velocity $\mathbf{V}'$ is zero, so that the motion of the body at the instant considered is a pure rotation about an axis through $O'$. This axis is called the \emph{instantaneous axis of rotation}.\fn{In the general case where $\mathbf{V}$ and $\bm{\Omega}$ are not perpendicular, the origin may be chosen so as to make $\mathbf{V}$ and $\bm{\Omega}$ parallel, i.e.~so that the motion consists (at the instant in question) of a rotation about some axis together with a translation along that axis.}
+
+In what follows we shall always suppose that the origin of the moving system is taken to be at the centre of mass of the body, and so the axis of rotation passes through the centre of mass. In general both the magnitude and the direction of $\bm{\Omega}$ vary during the motion.
+
+\section{The inertia tensor}
+
+To calculate the kinetic energy of a rigid body, we may consider it as a discrete system of particles and put $T = \sum \frac{1}{2}mv^2$, where the summation is taken over all the particles in the body. Here, and in what follows, we simplify the notation by omitting the suffix which denumerates the particles.
+
+Substitution of (31.2) gives
+\[T = \sum \frac{1}{2}m(\mathbf{V} + \bm{\Omega} \times \mathbf{r})^2 = \sum \frac{1}{2}mV^2 + \sum m\mathbf{V} \cdot \bm{\Omega} \times \mathbf{r} + \sum \frac{1}{2}m(\bm{\Omega} \times \mathbf{r})^2.\]
+The velocities $\mathbf{V}$ and $\bm{\Omega}$ are the same for every point in the body. In the first term, therefore, $\frac{1}{2}V^2$ can be taken outside the summation sign, and $\sum m$ is just the mass of the body, which we denote by $\mu$. In the second term we put $\sum m\mathbf{V} \cdot \bm{\Omega} \times \mathbf{r} = \sum m\mathbf{r} \cdot \mathbf{V} \times \bm{\Omega} = \mathbf{V} \times \bm{\Omega} \cdot \sum m\mathbf{r}$. Since we take the origin of the moving system to be at the centre of mass, this term is zero, because $\sum m\mathbf{r} = 0$. Finally, in the third term we expand the squared vector product. The result is
+\[T = \frac{1}{2}\mu V^2 + \frac{1}{2} \sum m[\Omega^2 \mathbf{r}^2 - (\bm{\Omega} \cdot \mathbf{r})^2].\tag{32.1}\]
+Thus the kinetic energy of a rigid body can be written as the sum of two parts. The first term in (32.1) is the kinetic energy of the translational motion, and is of the same form as if the whole mass of the body were concentrated at the centre of mass. The second term is the kinetic energy of the rotation with angular velocity $\bm{\Omega}$ about an axis passing through the centre of mass. It should be emphasised that this division of the kinetic energy into two parts is possible only because the origin of the co-ordinate system fixed in the body has been taken to be at its centre of mass.
+
+% Source PDF 128
+\origpage{99}%
+We may rewrite the kinetic energy of rotation in tensor form, i.e.~in terms of the components\fn{In this chapter, the letters $i$, $k$, $l$ are tensor suffixes and take the values 1, 2, 3. The summation rule will always be used, i.e.~summation signs are omitted, but summation over the values 1, 2, 3 is implied whenever a suffix occurs twice in any expression. Such a suffix is called a \emph{dummy suffix}. For example, $A_i B_i = \mathbf{A} \cdot \mathbf{B}$, $A_i^2 = A_i A_i = \mathbf{A}^2$, etc. It is obvious that dummy suffixes can be replaced by any other like suffixes, except ones which already appear elsewhere in the expression concerned.} $x_i$ and $\Omega_i$ of the vectors $\mathbf{r}$ and $\bm{\Omega}$. We have
+\[\begin{aligned} T_{\mathrm{rot}} &= \frac{1}{2} \sum m(\Omega_i^2 x_l^2 - \Omega_i x_i \Omega_k x_k) \\ &= \frac{1}{2} \sum m(\Omega_i \Omega_k \delta_{ik} x_l^2 - \Omega_i \Omega_k x_i x_k) \\ &= \frac{1}{2} \Omega_i \Omega_k \sum m(x_l^2 \delta_{ik} - x_i x_k). \end{aligned}\]
+Here we have used the identity $\Omega_i = \delta_{ik} \Omega_k$, where $\delta_{ik}$ is the unit tensor, whose components are unity for $i = k$ and zero for $i \neq k$. In terms of the tensor
+\[I_{ik} = \sum m(x_l^2 \delta_{ik} - x_i x_k)\tag{32.2}\]
+we have finally the following expression for the kinetic energy of a rigid body:
+\[T = \frac{1}{2} \mu V^2 + \frac{1}{2} I_{ik} \Omega_i \Omega_k.\tag{32.3}\]
+The Lagrangian for a rigid body is obtained from (32.3) by subtracting the potential energy:
+\[L = \frac{1}{2} \mu V^2 + \frac{1}{2} I_{ik} \Omega_i \Omega_k - U.\tag{32.4}\]
+The potential energy is in general a function of the six variables which define the position of the rigid body, e.g.~the three co-ordinates $X$, $Y$, $Z$ of the centre of mass and the three angles which specify the relative orientation of the moving and fixed co-ordinate axes.
+
+The tensor $I_{ik}$ is called the \emph{inertia tensor} of the body. It is symmetrical, i.e.
+\[I_{ik} = I_{ki},\tag{32.5}\]
+as is evident from the definition (32.2). For clarity, we may give its components explicitly:
+\[I_{ik} = \begin{bmatrix} \sum m(y^2 + z^2) & -\sum mxy & -\sum mxz \\ -\sum myx & \sum m(x^2 + z^2) & -\sum myz \\ -\sum mzx & -\sum mzy & \sum m(x^2 + y^2) \end{bmatrix}\tag{32.6}\]
+The components $I_{xx}$, $I_{yy}$, $I_{zz}$ are called the \emph{moments of inertia} about the corresponding axes.
+
+The inertia tensor is evidently additive: the moments of inertia of a body are the sums of those of its parts.
+
+% Source PDF 129
+\origpage{100}%
+If the body is regarded as continuous, the sum in the definition (32.2) becomes an integral over the volume of the body:
+\[I_{ik} = \int \rho(x_l^2 \delta_{ik} - x_i x_k) \dd V.\tag{32.7}\]
+Like any symmetrical tensor of rank two, the inertia tensor can be reduced to diagonal form by an appropriate choice of the directions of the axes $x_1, x_2, x_3$. These directions are called the \emph{principal axes of inertia}, and the corresponding values of the diagonal components of the tensor are called the \emph{principal moments of inertia}; we shall denote them by $I_1, I_2, I_3$. When the axes $x_1, x_2, x_3$ are so chosen, the kinetic energy of rotation takes the very simple form
+\[T_{\mathrm{rot}} = \frac{1}{2}(I_1 \Omega_1^2 + I_2 \Omega_2^2 + I_3 \Omega_3^2).\tag{32.8}\]
+None of the three principal moments of inertia can exceed the sum of the other two. For instance,
+\[I_1 + I_2 = \sum m(x_1^2 + x_2^2 + 2x_3^2) \geq \sum m(x_1^2 + x_2^2) = I_3.\tag{32.9}\]
+A body whose three principal moments of inertia are all different is called an \emph{asymmetrical top}. If two are equal ($I_1 = I_2 \neq I_3$), we have a \emph{symmetrical top}. In this case the direction of one of the principal axes in the $x_1x_2$-plane may be chosen arbitrarily. If all three principal moments of inertia are equal, the body is called a \emph{spherical top}, and the three axes of inertia may be chosen arbitrarily as any three mutually perpendicular axes.
+
+The determination of the principal axes of inertia is much simplified if the body is symmetrical, for it is clear that the position of the centre of mass and the directions of the principal axes must have the same symmetry as the body. For example, if the body has a plane of symmetry, the centre of mass must lie in that plane, which also contains two of the principal axes of inertia, while the third is perpendicular to the plane. An obvious case of this kind is a coplanar system of particles. Here there is a simple relation between the three principal moments of inertia. If the plane of the system is taken as the $x_1x_2$-plane, then $x_3 = 0$ for every particle, and so $I_1 = \sum mx_2^2, I_2 = \sum mx_1^2, I_3 = \sum m(x_1^2 + x_2^2)$, whence
+\[I_3 = I_1 + I_2.\tag{32.10}\]
+If a body has an axis of symmetry of any order, the centre of mass must lie on that axis, which is also one of the principal axes of inertia, while the other two are perpendicular to it. If the axis is of order higher than the second, the body is a symmetrical top. For any principal axis perpendicular to the axis of symmetry can be turned through an angle different from $180^\circ$ about the latter, i.e.~the choice of the perpendicular axes is not unique, and this can happen only if the body is a symmetrical top.
+
+A particular case here is a collinear system of particles. If the line of the system is taken as the $x_3$-axis, then $x_1 = x_2 = 0$ for every particle, and so
+% Source PDF 130
+\origpage{101}%
+two of the principal moments of inertia are equal and the third is zero:
+\[I_1 = I_2 = \sum mx_3^2, \quad I_3 = 0.\tag{32.11}\]
+Such a system is called a \emph{rotator}. The characteristic property which distinguishes a rotator from other bodies is that it has only two, not three, rotational degrees of freedom, corresponding to rotations about the $x_1$ and $x_2$ axes: it is clearly meaningless to speak of the rotation of a straight line about itself.
+
+Finally, we may note one further result concerning the calculation of the inertia tensor. Although this tensor has been defined with respect to a system of co-ordinates whose origin is at the centre of mass (as is necessary if the fundamental formula (32.3) is to be valid), it may sometimes be more conveniently found by first calculating a similar tensor $I'_{ik} = \sum m(x'_l{}^2 \delta_{ik} - x'_i x'_k)$, defined with respect to some other origin $O'$. If the distance $OO'$ is represented by a vector $\mathbf{a}$, then $\mathbf{r} = \mathbf{r}' + \mathbf{a}$, $x_i = x'_i + a_i$; since, by the definition of $O$, $\sum m\mathbf{r} = 0$, we have
+\[I'_{ik} = I_{ik} + \mu(a^2 \delta_{ik} - a_i a_k).\tag{32.12}\]
+Using this formula, we can easily calculate $I_{ik}$ if $I'_{ik}$ is known.
+
+\problems
+
+\problem Determine the principal moments of inertia for the following types of molecule, regarded as systems of particles at fixed distances apart: (a) a molecule of collinear atoms, (b) a triatomic molecule which is an isosceles triangle (Fig.~36), (c) a tetratomic molecule which is an equilateral-based tetrahedron (Fig.~37).
+
+\begin{figure}[H]\centering\begin{minipage}[b]{.48\linewidth}
+  \centering\input{figures/fig36}
+  \caption{}\label{fig:36}
+\end{minipage}\hfill\begin{minipage}[b]{.48\linewidth}
+
+
+  \centering\input{figures/fig37}
+  \caption{}\label{fig:37}
+\end{minipage}\end{figure}
+
+\solution (a)
+\[I_1 = I_2 = \frac{1}{\mu} \sum_{a \neq b} m_a m_b l_{ab}^2, \quad I_3 = 0,\]
+where $m_a$ is the mass of the $a$th atom, $l_{ab}$ the distance between the $a$th and $b$th atoms, and the summation includes one term for every pair of atoms in the molecule.
+
+For a diatomic molecule there is only one term in the sum, and the result is obvious: it is the product of the reduced mass of the two atoms and the square of the distance between them: $I_1 = I_2 = m_1 m_2 l^2 / (m_1 + m_2)$.
+
+(b) The centre of mass is on the axis of symmetry of the triangle, at a distance $X_2 = m_2 h / \mu$ from its base ($h$ being the height of the triangle). The moments of inertia are $I_1 = 2m_1 m_2 h^2 / \mu$, $I_2 = \frac{1}{2} m_1 a^2$, $I_3 = I_1 + I_2$.
+
+(c) The centre of mass is on the axis of symmetry of the tetrahedron, at a distance $X_3 = m_2 h / \mu$ from its base ($h$ being the height of the tetrahedron). The moments of inertia
+% Source PDF 131
+\origpage{102}%
+are $I_1 = I_2 = 3m_1m_2h^2/\mu + \frac{1}{2}m_1a^2$, $I_3 = m_1a^2$. If $m_1 = m_2$, $h = \sqrt{2/3}a$, the molecule is a regular tetrahedron and $I_1 = I_2 = I_3 = m_1a^2$.
+
+\problem Determine the principal moments of inertia for the following homogeneous bodies: (a) a thin rod of length $l$, (b) a sphere of radius $R$, (c) a circular cylinder of radius $R$ and height $h$, (d) a rectangular parallelepiped of sides $a$, $b$, and $c$, (e) a circular cone of height $h$ and base radius $R$, (f) an ellipsoid of semiaxes $a$, $b$, $c$.
+
+\solution (a) $I_1 = I_2 = \frac{1}{12}\mu l^2$, $I_3 = 0$ (we neglect the thickness of the rod).
+
+(b) $I_1 = I_2 = I_3 = \frac{2}{5}\mu R^2$ (found by calculating the sum $I_1 + I_2 + I_3 = 2\rho \int r^2 \dd V$).
+
+(c) $I_1 = I_2 = \frac{1}{4}\mu(R^2 + \frac{1}{3}h^2)$, $I_3 = \frac{1}{2}\mu R^2$ (where the $x_3$-axis is along the axis of the cylinder).
+
+(d) $I_1 = \frac{1}{12}\mu(b^2 + c^2)$, $I_2 = \frac{1}{12}\mu(a^2 + c^2)$, $I_3 = \frac{1}{12}\mu(a^2 + b^2)$ (where the axes $x_1$, $x_2$, $x_3$ are along the sides $a$, $b$, $c$ respectively).
+
+(e) We first calculate the tensor $I'_{ik}$ with respect to axes whose origin is at the vertex of the cone (Fig.~38). The calculation is simple if cylindrical co-ordinates are used, and the result is $I'_1 = I'_2 = \frac{3}{5}\mu(\frac{1}{4}R^2 + h^2)$, $I'_3 = \frac{3}{10}\mu R^2$. The centre of mass is easily shown to be on the axis of the cone and at a distance $a = \frac{3}{4}h$ from the vertex. Formula (32.12) therefore gives $I_1 = I_2 = I'_1 - \mu a^2 = \frac{3}{20}\mu(R^2 + \frac{1}{4}h^2)$, $I_3 = I'_3 = \frac{3}{10}\mu R^2$.
+
+\begin{figure}[H]
+  \centering\input{figures/fig38}
+  \caption{}\label{fig:38}
+\end{figure}
+
+(f) The centre of mass is at the centre of the ellipsoid, and the principal axes of inertia are along the axes of the ellipsoid. The integration over the volume of the ellipsoid can be reduced to one over a sphere by the transformation $x = a\xi$, $y = b\eta$, $z = c\zeta$, which converts the equation of the surface of the ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ into that of the unit sphere $\xi^2 + \eta^2 + \zeta^2 = 1$.
+
+For example, the moment of inertia about the $x$-axis is
+\[\begin{aligned} I_1 &= \rho \iiint (y^2 + z^2) \dd x \dd y \dd z \\ &= \rho abc \iiint (b^2\eta^2 + c^2\zeta^2) \dd \xi \dd \eta \dd \zeta \\ &= \frac{1}{2}abcI'(b^2 + c^2), \end{aligned}\]
+where $I'$ is the moment of inertia of a sphere of unit radius. Since the volume of the ellipsoid is $4\pi abc/3$, we find the moments of inertia $I_1 = \frac{1}{5}\mu(b^2 + c^2)$, $I_2 = \frac{1}{5}\mu(a^2 + c^2)$, $I_3 = \frac{1}{5}\mu(a^2 + b^2)$.
+
+\problem Determine the frequency of small oscillations of a compound pendulum (a rigid body swinging about a fixed horizontal axis in a gravitational field).
+
+\solution Let $l$ be the distance between the centre of mass of the pendulum and the axis about which it rotates, and $\alpha$, $\beta$, $\gamma$ the angles between the principal axes of inertia and the axis of rotation. We take as the variable co-ordinate the angle $\phi$ between the vertical and a line through the centre of mass perpendicular to the axis of rotation. The velocity of the centre of mass is $V = l\dot{\phi}$, and the components of the angular velocity along the principal
+% Source PDF 132
+\origpage{103}%
+axes of inertia are $\dot{\phi}\cos \alpha$, $\dot{\phi}\cos \beta$, $\dot{\phi}\cos \gamma$. Assuming the angle $\phi$ to be small, we find the potential energy $U = \mu gl(1 - \cos \phi) \approx \frac{1}{2}\mu gl\phi^2$. The Lagrangian is therefore
+\[L = \frac{1}{2}\mu l^2 \dot{\phi}^2 + \frac{1}{2}(I_1 \cos^2 \alpha + I_2 \cos^2 \beta + I_3 \cos^2 \gamma) \dot{\phi}^2 - \frac{1}{2}\mu gl\phi^2.\]
+The frequency of the oscillations is consequently
+\[\omega^2 = \mu gl/(\mu l^2 + I_1 \cos^2 \alpha + I_2 \cos^2 \beta + I_3 \cos^2 \gamma).\]
+\problem Find the kinetic energy of the system shown in Fig.~39: $OA$ and $AB$ are thin uniform rods of length $l$ hinged together at $A$. The rod $OA$ rotates (in the plane of the diagram) about $O$, while the end $B$ of the rod $AB$ slides along $Ox$.
+
+\begin{figure}[H]
+  \centering\input{figures/fig39}
+  \caption{}\label{fig:39}
+\end{figure}
+
+\solution The velocity of the centre of mass of the rod $OA$ (which is at the middle of the rod) is $\frac{1}{2}l\dot{\phi}$, where $\phi$ is the angle $AOB$. The kinetic energy of the rod $OA$ is therefore $T_1 = \frac{1}{8}\mu l^2 \dot{\phi}^2 + \frac{1}{2}I\dot{\phi}^2$, where $\mu$ is the mass of each rod.
+
+The Cartesian co-ordinates of the centre of mass of the rod $AB$ are $X = \frac{3}{2}l \cdot \cos \phi$, $Y = \frac{1}{2}l \sin \phi$. Since the angular velocity of rotation of this rod is also $\dot{\phi}$, its kinetic energy is $T_2 = \frac{1}{2}\mu(\dot{X}^2 + \dot{Y}^2) + \frac{1}{2}I\dot{\phi}^2 = \frac{1}{8}\mu l^2 (1 + 8 \sin^2 \phi) \dot{\phi}^2 + \frac{1}{2}I\dot{\phi}^2$. The total kinetic energy of this system is therefore $T = \frac{1}{3}\mu l^2 (1 + 3 \sin^2 \phi) \dot{\phi}^2$, since $I = \frac{1}{12}\mu l^2$ (see Problem 2(a)).
+
+\problem Find the kinetic energy of a cylinder of radius $R$ rolling on a plane, if the mass of the cylinder is so distributed that one of the principal axes of inertia is parallel to the axis of the cylinder and at a distance $a$ from it, and the moment of inertia about that principal axis is $I$.
+
+\solution Let $\phi$ be the angle between the vertical and a line from the centre of mass perpendicular to the axis of the cylinder (Fig.~40). The motion of the cylinder at any instant
+
+\begin{figure}[H]
+  \centering\input{figures/fig40}
+  \caption{}\label{fig:40}
+\end{figure}
+
+may be regarded as a pure rotation about an instantaneous axis which coincides with the line where the cylinder touches the plane. The angular velocity of this rotation is $\dot{\phi}$, since the angular velocity of rotation about all parallel axes is the same. The centre of mass is at a distance $\sqrt{(a^2 + R^2 - 2aR \cos \phi)}$ from the instantaneous axis, and its velocity is therefore $V = \dot{\phi} \sqrt{(a^2 + R^2 - 2aR \cos \phi)}$. The total kinetic energy is
+\[T = \frac{1}{2}\mu(a^2 + R^2 - 2aR \cos \phi) \dot{\phi}^2 + \frac{1}{2}I\dot{\phi}^2.\]
+
+% Source PDF 133
+\origpage{104}%
+\problem Find the kinetic energy of a homogeneous cylinder of radius $a$ rolling inside a cylindrical surface of radius $R$ (Fig.~41).
+
+\begin{figure}[H]
+  \centering\input{figures/fig41}
+  \caption{}\label{fig:41}
+\end{figure}
+
+\solution We use the angle $\phi$ between the vertical and the line joining the centres of the cylinders. The centre of mass of the rolling cylinder is on the axis, and its velocity is $V = \dot{\phi}(R-a)$. We can calculate the angular velocity as that of a pure rotation about an instantaneous axis which coincides with the line of contact of the cylinders; it is $\Omega = V/a = \dot{\phi}(R-a)/a$. If $I_3$ is the moment of inertia about the axis of the cylinder, then
+\[T = \frac{1}{2}\mu(R-a)^2\dot{\phi}^2 + \frac{1}{2}I_3(R-a)^2\dot{\phi}^2/a^2 = \frac{3}{4}\mu(R-a)^2\dot{\phi}^2,\]
+$I_3$ being given by Problem 2(c).
+
+\problem Find the kinetic energy of a homogeneous cone rolling on a plane.
+
+\solution We denote by $\theta$ the angle between the line $OA$ in which the cone touches the plane and some fixed direction in the plane (Fig.~42). The centre of mass is on the axis of the cone, and its velocity $V = a\dot{\theta} \cos \alpha$, where $2\alpha$ is the vertical angle of the cone and $a$ the
+
+\begin{figure}[H]
+  \centering\input{figures/fig42}
+  \caption{}\label{fig:42}
+\end{figure}
+
+distance of the centre of mass from the vertex. The angular velocity can be calculated as that of a pure rotation about the instantaneous axis $OA$: $\bm{\Omega} = V/a \sin \alpha = \dot{\theta} \cot \alpha$. One of the principal axes of inertia ($x_3$) is along the axis of the cone, and we take another ($x_2$) perpendicular to the axis of the cone and to the line $OA$. Then the components of the vector $\bm{\Omega}$ (which is parallel to $OA$) along the principal axes of inertia are $\bm{\Omega} \sin \alpha$, $0$, $\bm{\Omega} \cos \alpha$. The kinetic energy is thus
+\[\begin{aligned} T &= \frac{1}{2}\mu a^2 \dot{\theta}^2 \cos^2 \alpha + \frac{1}{2}I_1 \dot{\theta}^2 \cos^2 \alpha + \frac{1}{2}I_3 \dot{\theta}^2 \frac{\cos^4 \alpha}{\sin^2 \alpha} \\ &= 3\mu h^2 \dot{\theta}^2 (1 + 5 \cos^2 \alpha)/40, \end{aligned}\]
+where $h$ is the height of the cone, and $I_1$, $I_3$ and $a$ have been given in Problem 2(e).
+
+\problem Find the kinetic energy of a homogeneous cone whose base rolls on a plane and whose vertex is fixed at a height above the plane equal to the radius of the base, so that the axis of the cone is parallel to the plane.
+
+\solution We use the angle $\theta$ between a fixed direction in the plane and the projection of the axis of the cone on the plane (Fig.~43). Then the velocity of the centre of mass is $V = a\dot{\theta}$,
+% Source PDF 134
+\origpage{105}%
+the notation being as in Problem 7. The instantaneous axis of rotation is the generator $OA$ which passes through the point where the cone touches the plane. The centre of mass is at a distance $a \sin \alpha$ from this axis, and so $\bm{\Omega} = V/a \sin \alpha = \dot{\theta}/\sin \alpha$. The components of the vector $\bm{\Omega}$ along the principal axes of inertia are, if the $x_2$-axis is taken perpendicular to the axis of the cone and to the line $OA$, $\bm{\Omega} \sin \alpha = \dot{\theta}$, $\bm{\Omega} \cos \alpha = \dot{\theta} \cot \alpha$. The kinetic energy is therefore
+\[\begin{aligned} T &= \frac{1}{2}\mu a^2 \dot{\theta}^2 + \frac{1}{2}I_1 \dot{\theta}^2 + \frac{1}{2}I_3 \dot{\theta}^2 \cot^2 \alpha \\ &= 3\mu h^2 \dot{\theta}^2 (\sec^2 \alpha + 5)/40. \end{aligned}\]
+\begin{figure}[H]
+  \centering\input{figures/fig43}
+  \caption{}\label{fig:43}
+\end{figure}
+
+\problem Find the kinetic energy of a homogeneous ellipsoid which rotates about one of its axes ($AB$ in Fig.~44) while that axis itself rotates about a line $CD$ perpendicular to it and passing through the centre of the ellipsoid.
+
+\solution Let the angle of rotation about $CD$ be $\theta$, and that about $AB$ (i.e.~the angle between $CD$ and the $x_1$-axis of inertia, which is perpendicular to $AB$) be $\phi$. Then the components of $\bm{\Omega}$ along the axes of inertia are $\dot{\theta} \cos \phi$, $\dot{\theta} \sin \phi$, $\dot{\phi}$, if the $x_3$-axis is $AB$. Since the centre of mass, at the centre of the ellipsoid, is at rest, the kinetic energy is
+\[T = \frac{1}{2}(I_1 \cos^2 \phi + I_2 \sin^2 \phi) \dot{\theta}^2 + \frac{1}{2}I_3 \dot{\phi}^2.\]
+\begin{figure}[H]\centering\begin{minipage}[b]{.48\linewidth}
+  \centering\input{figures/fig44}
+  \caption{}\label{fig:44}
+\end{minipage}\hfill\begin{minipage}[b]{.48\linewidth}
+
+
+  \centering\input{figures/fig45}
+  \caption{}\label{fig:45}
+\end{minipage}\end{figure}
+
+\problem The same as Problem 9, but for the case where the axis $AB$ is not perpendicular to $CD$ and is an axis of symmetry of the ellipsoid (Fig.~45).
+
+\solution The components of $\bm{\Omega}$ along the axis $AB$ and the other two principal axes of inertia, which are perpendicular to $AB$ but otherwise arbitrary, are $\dot{\theta} \cos \alpha \cos \phi$, $\dot{\theta} \cos \alpha \sin \phi$, $\dot{\phi} + \dot{\theta} \sin \alpha$. The kinetic energy is $T = \frac{1}{2}I_1 \dot{\theta}^2 \cos^2 \alpha + \frac{1}{2}I_3 (\dot{\phi} + \dot{\theta} \sin \alpha)^2$.
+
+\section{Angular momentum of a rigid body}
+
+The value of the angular momentum of a system depends, as we know, on the point with respect to which it is defined. In the mechanics of a rigid body,
+% Source PDF 135
+\origpage{106}%
+the most appropriate point to choose for this purpose is the origin of the moving system of co-ordinates, i.e.~the centre of mass of the body, and in what follows we shall denote by $\mathbf{M}$ the angular momentum so defined.
+
+According to formula (9.6), when the origin is taken at the centre of mass of the body, the angular momentum $\mathbf{M}$ is equal to the ``intrinsic'' angular momentum resulting from the motion relative to the centre of mass. In the definition $\mathbf{M} = \sum m\mathbf{r} \times \mathbf{v}$ we therefore replace $\mathbf{v}$ by $\bm{\Omega} \times \mathbf{r}$:
+\[\mathbf{M} = \sum m\mathbf{r} \times (\bm{\Omega} \times \mathbf{r}) = \sum m[r^2\bm{\Omega} - \mathbf{r}(\mathbf{r} \cdot \bm{\Omega})],\]
+or, in tensor notation,
+\[M_i = \sum m(x_l^2\Omega_i - x_i x_k \Omega_k) = \Omega_k \sum m(x_l^2 \delta_{ik} - x_i x_k).\]
+Finally, using the definition (32.2) of the inertia tensor, we have
+\[M_i = I_{ik} \Omega_k.\tag{33.1}\]
+If the axes $x_1, x_2, x_3$ are the same as the principal axes of inertia, formula (33.1) gives
+\[M_1 = I_1 \Omega_1, \quad M_2 = I_2 \Omega_2, \quad M_3 = I_3 \Omega_3.\tag{33.2}\]
+In particular, for a spherical top, where all three principal moments of inertia are equal, we have simply
+\[\mathbf{M} = I\bm{\Omega},\tag{33.3}\]
+i.e.~the angular momentum vector is proportional to, and in the same direction as, the angular velocity vector. For an arbitrary body, however, the vector $\mathbf{M}$ is not in general in the same direction as $\Omega$; this happens only when the body is rotating about one of its principal axes of inertia.
+
+Let us consider a rigid body moving freely, i.e.~not subject to any external forces. We suppose that any uniform translational motion, which is of no interest, is removed, leaving a free rotation of the body.
+
+As in any closed system, the angular momentum of the freely rotating body is constant. For a spherical top the condition $\mathbf{M} = \text{constant}$ gives $\bm{\Omega} = \text{constant}$; that is, the most general free rotation of a spherical top is a uniform rotation about an axis fixed in space.
+
+The case of a rotator is equally simple. Here also $\mathbf{M} = I\bm{\Omega}$, and the vector $\bm{\Omega}$ is perpendicular to the axis of the rotator. Hence a free rotation of a rotator is a uniform rotation in one plane about an axis perpendicular to that plane.
+
+The law of conservation of angular momentum also suffices to determine the more complex free rotation of a symmetrical top. Using the fact that the principal axes of inertia $x_1, x_2$ (perpendicular to the axis of symmetry $(x_3)$ of the top) may be chosen arbitrarily, we take the $x_2$-axis perpendicular to the plane containing the constant vector $\mathbf{M}$ and the instantaneous position of the $x_3$-axis. Then $M_2 = 0$, and formulae (33.2) show that $\Omega_2 = 0$. This means that the directions of $\mathbf{M}, \bm{\Omega}$ and the axis of the top are at every instant in one plane (Fig.~46). Hence, in turn, it follows that the velocity $\mathbf{v} = \bm{\Omega} \times \mathbf{r}$ of every point on the axis of the top is at every instant perpendicular to that
+% Source PDF 136
+\origpage{107}%
+plane. That is, the axis of the top rotates uniformly (see below) about the direction of $\mathbf{M}$, describing a circular cone. This is called \emph{regular precession} of the top. At the same time the top rotates uniformly about its own axis.
+
+\begin{figure}[H]
+  \centering\input{figures/fig46}
+  \caption{}\label{fig:46}
+\end{figure}
+
+The angular velocities of these two rotations can easily be expressed in terms of the given angular momentum $\mathbf{M}$ and the angle $\theta$ between the axis of the top and the direction of $\mathbf{M}$. The angular velocity of the top about its own axis is just the component $\Omega_3$ of the vector $\Omega$ along the axis:
+\[\Omega_3 = M_3/I_3 = (M/I_3) \cos \theta.\tag{33.4}\]
+To determine the rate of precession $\Omega_{pr}$, the vector $\bm{\Omega}$ must be resolved into components along $x_3$ and along $\mathbf{M}$. The first of these gives no displacement of the axis of the top, and the second component is therefore the required angular velocity of precession. Fig.~46 shows that $\Omega_{pr} \sin \theta = \Omega_1$, and, since $\Omega_1 = M_1/I_1 = (M/I_1) \sin \theta$, we have
+\[\Omega_{pr} = M/I_1.\tag{33.5}\]
+\section{The equations of motion of a rigid body}
+
+Since a rigid body has, in general, six degrees of freedom, the general equations of motion must be six in number. They can be put in a form which gives the time derivatives of two vectors, the momentum and the angular momentum of the body.
+
+The first equation is obtained by simply summing the equations $\dot{\mathbf{p}} = \mathbf{f}$ for each particle in the body, $\mathbf{p}$ being the momentum of the particle and $\mathbf{f}$ the
+% Source PDF 137
+\origpage{108}%
+force acting on it. In terms of the total momentum of the body $\mathbf{P} = \sum \mathbf{p} = \mu \mathbf{V}$ and total force acting on it $\mathbf{F} = \sum \mathbf{f}$, we have
+\[\dd \mathbf{P}/\dd t = \mathbf{F}.\tag{34.1}\]
+Although $\mathbf{F}$ has been defined as the sum of all the forces $\mathbf{f}$ acting on the various particles, including the forces due to other particles, $\mathbf{F}$ actually includes only external forces: the forces of interaction between the particles composing the body must cancel out, since if there are no external forces the momentum of the body, like that of any closed system, must be conserved, i.e.~we must have $\mathbf{F} = 0$.
+
+If $U$ is the potential energy of a rigid body in an external field, the force $\mathbf{F}$ is obtained by differentiating $U$ with respect to the co-ordinates of the centre of mass of the body:
+\[\mathbf{F} = -\partial U / \partial \mathbf{R}.\tag{34.2}\]
+For, when the body undergoes a translation through a distance $\delta \mathbf{R}$, the radius vector $\mathbf{r}$ of every point in the body changes by $\delta \mathbf{R}$, and so the change in the potential energy is
+\[\delta U = \sum (\partial U / \partial \mathbf{r}) \cdot \delta \mathbf{r} = \delta \mathbf{R} \cdot \sum \partial U / \partial \mathbf{r} = -\delta \mathbf{R} \cdot \sum \mathbf{f} = -\mathbf{F} \cdot \delta \mathbf{R}.\]
+It may be noted that equation (34.1) can also be obtained as Lagrange's equation for the co-ordinates of the centre of mass, $(\dd/\dd t)\partial L / \partial \mathbf{V} = \partial L / \partial \mathbf{R}$, with the Lagrangian (32.4), for which
+\[\partial L / \partial \mathbf{V} = \mu \mathbf{V} = \mathbf{P}, \quad \partial L / \partial \mathbf{R} = -\partial U / \partial \mathbf{R} = \mathbf{F}.\]
+Let us now derive the second equation of motion, which gives the time derivative of the angular momentum $\mathbf{M}$. To simplify the derivation, it is convenient to choose the ``fixed'' (inertial) frame of reference in such a way that the centre of mass is at rest in that frame at the instant considered.
+
+We have $\dot{\mathbf{M}} = (\dd/\dd t)\sum \mathbf{r} \times \mathbf{p} = \sum \dot{\mathbf{r}} \times \mathbf{p} + \sum \mathbf{r} \times \dot{\mathbf{p}}$. Our choice of the frame of reference (with $\mathbf{V} = 0$) means that the value of $\dot{\mathbf{r}}$ at the instant considered is the same as $\mathbf{v} = \dot{\mathfrak r}$. Since the vectors $\mathbf{v}$ and $\mathbf{p} = m\mathbf{v}$ are parallel, $\dot{\mathbf{r}} \times \mathbf{p} = 0$. Replacing $\dot{\mathbf{p}}$ by the force $\mathbf{f}$, we have finally
+\[\dd \mathbf{M}/\dd t = \mathbf{K},\tag{34.3}\]
+where
+\[\mathbf{K} = \sum \mathbf{r} \times \mathbf{f}.\tag{34.4}\]
+Since $\mathbf{M}$ has been defined as the angular momentum about the centre of mass (see the beginning of \S{}33), it is unchanged when we go from one inertial frame to another. This is seen from formula (9.5) with $\mathbf{R} = 0$. We can therefore deduce that the equation of motion (34.3), though derived for a particular frame of reference, is valid in any other inertial frame, by Galileo's relativity principle.
+
+The vector $\mathbf{r} \times \mathbf{f}$ is called the \emph{moment} of the force $\mathbf{f}$, and so $\mathbf{K}$ is the total \emph{torque}, i.e.~the sum of the moments of all the forces acting on the body. Like
+% Source PDF 138
+\origpage{109}%
+the total force $\mathbf{F}$, the sum (34.4) need include only the external forces: by the law of conservation of angular momentum, the sum of the moments of the internal forces in a closed system must be zero.
+
+The moment of a force, like the angular momentum, in general depends on the choice of the origin about which it is defined. In (34.3) and (34.4) the moments are defined with respect to the centre of mass of the body.
+
+When the origin is moved a distance $\mathbf{a}$, the new radius vector $\mathbf{r}'$ of each point in the body is equal to $\mathbf{r} - \mathbf{a}$. Hence $\mathbf{K} = \sum \mathbf{r} \times \mathbf{f} = \sum \mathbf{r}' \times \mathbf{f} + \sum \mathbf{a} \times \mathbf{f}$ or
+\[\mathbf{K} = \mathbf{K}' + \mathbf{a} \times \mathbf{F}.\tag{34.5}\]
+Hence we see, in particular, that the value of the torque is independent of the choice of origin if the total force $\mathbf{F} = 0$. In this case the body is said to be acted on by a \emph{couple}.
+
+Equation (34.3) may be regarded as Lagrange's equation ($\dd/\dd t$) $\partial L / \partial \bm{\Omega} = \partial L / \partial \bm{\phi}$ for the ``rotational co-ordinates''. Differentiating the Lagrangian (32.4) with respect to the components of the vector $\bm{\Omega}$, we obtain $\partial L / \partial \Omega_i = I_{ik} \Omega_k = M_i$. The change in the potential energy resulting from an infinitesimal rotation $\delta \bm{\phi}$ of the body is $\delta U = - \sum \mathbf{f} \cdot \delta \mathbf{r} = - \sum \mathbf{f} \cdot \delta \bm{\phi} \times \mathbf{r} = - \delta \bm{\phi} \cdot \sum \mathbf{r} \times \mathbf{f} = - \mathbf{K} \cdot \delta \bm{\phi}$, whence
+\[\mathbf{K} = - \partial U / \partial \bm{\phi},\tag{34.6}\]
+so that $\partial L / \partial \bm{\phi} = - \partial U / \partial \bm{\phi} = \mathbf{K}$.
+
+Let us assume that the vectors $\mathbf{F}$ and $\mathbf{K}$ are perpendicular. Then a vector $\mathbf{a}$ can always be found such that $\mathbf{K}'$ given by formula (34.5) is zero and
+\[\mathbf{K} = \mathbf{a} \times \mathbf{F}.\tag{34.7}\]
+The choice of $\mathbf{a}$ is not unique, since the addition to $\mathbf{a}$ of any vector parallel to $\mathbf{F}$ does not affect equation (34.7). The condition $\mathbf{K}' = 0$ thus gives a straight line, not a point, in the moving system of co-ordinates. When $\mathbf{K}$ is perpendicular to $\mathbf{F}$, the effect of all the applied forces can therefore be reduced to that of a single force $\mathbf{F}$ acting along this line.
+
+Such a case is that of a uniform field of force, in which the force on a particle is $\mathbf{f} = e\mathbf{E}$, with $\mathbf{E}$ a constant vector characterising the field and $e$ characterising the properties of a particle with respect to the field.\fn{For example, in a uniform electric field $\mathbf{E}$ is the field strength and $e$ the charge; in a uniform gravitational field $\mathbf{E}$ is the acceleration $\mathbf{g}$ due to gravity and $e$ is the mass $m$.} Then $\mathbf{F} = \mathbf{E} \sum e$, $\mathbf{K} = \sum e \mathbf{r} \times \mathbf{E}$. Assuming that $\sum e \neq 0$, we define a radius vector $\mathbf{r}_0$ such that
+\[\mathbf{r}_0 = \sum e \mathbf{r} / \sum e.\tag{34.8}\]
+Then the total torque is simply
+\[\mathbf{K} = \mathbf{r}_0 \times \mathbf{F}.\tag{34.9}\]
+Thus, when a rigid body moves in a uniform field, the effect of the field reduces to the action of a single force $\mathbf{F}$ applied at the point whose radius vector is (34.8). The position of this point is entirely determined by the
+% Source PDF 139
+\origpage{110}%
+properties of the body itself. In a gravitational field, for example, it is the centre of mass.
+
+\section{Eulerian angles}
+
+As has already been mentioned, the motion of a rigid body can be described by means of the three co-ordinates of its centre of mass and any three angles which determine the orientation of the axes $x_1, x_2, x_3$ in the moving system of co-ordinates relative to the fixed system $X, Y, Z$. These angles may often be conveniently taken as what are called \emph{Eulerian angles}.
+
+\begin{figure}[H]
+  \centering\input{figures/fig47}
+  \caption{}\label{fig:47}
+\end{figure}
+
+Since we are here interested only in the angles between the co-ordinate axes, we may take the origins of the two systems to coincide (Fig.~47). The moving $x_1x_2$-plane intersects the fixed $XY$-plane in some line $ON$, called the \emph{line of nodes}. This line is evidently perpendicular to both the $Z$-axis and the $x_3$-axis; we take its positive direction as that of the vector product $\mathbf{z} \times \mathbf{x}_3$ (where $\mathbf{z}$ and $\mathbf{x}_3$ are unit vectors along the $Z$ and $x_3$ axes).
+
+We take, as the quantities defining the position of the axes $x_1, x_2, x_3$ relative to the axes $X, Y, Z$ the angle $\theta$ between the $Z$ and $x_3$ axes, the angle $\phi$ between the $X$-axis and $ON$, and the angle $\psi$ between the $x_1$-axis and $ON$. The angles $\phi$ and $\psi$ are measured round the $Z$ and $x_3$ axes respectively in the direction given by the corkscrew rule. The angle $\theta$ takes values from $0$ to $\pi$, and $\phi$ and $\psi$ from $0$ to $2\pi$. \fn{The angles $\theta$ and $\phi - \frac{1}{2}\pi$ are respectively the polar angle and azimuth of the direction $x_3$ with respect to the axes $X, Y, Z$. The angles $\theta$ and $\frac{1}{2}\pi - \psi$ are respectively the polar angle and azimuth of the direction $Z$ with respect to the axes $x_1, x_3, x_3$.}
+
+% Source PDF 140
+\origpage{111}%
+Let us now express the components of the angular velocity vector $\bm{\Omega}$ along the moving axes $x_1, x_2, x_3$ in terms of the Eulerian angles and their derivatives. To do this, we must find the components along those axes of the angular velocities $\dot{\theta}, \dot{\phi}, \dot{\psi}$. The angular velocity $\dot{\theta}$ is along the line of nodes $ON$, and its components are $\dot{\theta}_1 = \dot{\theta} \cos \psi, \dot{\theta}_2 = -\dot{\theta} \sin \psi, \dot{\theta}_3 = 0$. The angular velocity $\dot{\phi}$ is along the $Z$-axis; its component along the $x_3$-axis is $\dot{\phi}_3 = \dot{\phi} \cos \theta$, and in the $x_1x_2$-plane $\dot{\phi} \sin \theta$. Resolving the latter along the $x_1$ and $x_2$ axes, we have $\dot{\phi}_1 = \dot{\phi} \sin \theta \sin \psi, \dot{\phi}_2 = \dot{\phi} \sin \theta \cos \psi$. Finally, the angular velocity $\dot{\psi}$ is along the $x_3$-axis.
+
+Collecting the components along each axis, we have
+\[\left. \begin{aligned} \Omega_1 &= \dot{\phi} \sin \theta \sin \psi + \dot{\theta} \cos \psi, \\ \Omega_2 &= \dot{\phi} \sin \theta \cos \psi - \dot{\theta} \sin \psi, \\ \Omega_3 &= \dot{\phi} \cos \theta + \dot{\psi}. \end{aligned} \right\}\tag{35.1}\]
+If the axes $x_1, x_2, x_3$ are taken to be the principal axes of inertia of the body, the rotational kinetic energy in terms of the Eulerian angles is obtained by substituting (35.1) in (32.8).
+
+For a symmetrical top ($I_1 = I_2 \neq I_3$), a simple reduction gives
+\[T_{\mathrm{rot}} = \frac{1}{2} I_1 (\dot{\phi}^2 \sin^2 \theta + \dot{\theta}^2) + \frac{1}{2} I_3 (\dot{\phi} \cos \theta + \dot{\psi})^2.\tag{35.2}\]
+This expression can also be more simply obtained by using the fact that the choice of directions of the principal axes $x_1, x_2$ is arbitrary for a symmetrical top. If the $x_1$ axis is taken along the line of nodes $ON$, i.e.~$\psi = 0$, the components of the angular velocity are simply
+\[\Omega_1 = \dot{\theta}, \quad \Omega_2 = \dot{\phi} \sin \theta, \quad \Omega_3 = \dot{\phi} \cos \theta + \dot{\psi}.\tag{35.3}\]
+As a simple example of the use of the Eulerian angles, we shall use them to determine the free motion of a symmetrical top, already found in \S{}33. We take the $Z$-axis of the fixed system of co-ordinates in the direction of the constant angular momentum $\mathbf{M}$ of the top. The $x_3$-axis of the moving system is along the axis of the top; let the $x_1$-axis coincide with the line of nodes at the instant considered. Then the components of the vector $\mathbf{M}$ are, by formulae (35.3), $M_1 = I_1 \Omega_1 = I_1 \dot{\theta}$, $M_2 = I_1 \Omega_2 = I_1 \dot{\phi} \sin \theta$, $M_3 = I_3 \Omega_3 = I_3 (\dot{\phi} \cos \theta + \dot{\psi})$. Since the $x_1$-axis is perpendicular to the $Z$-axis, we have $M_1 = 0$, $M_2 = M \sin \theta$, $M_3 = M \cos \theta$. Comparison gives
+\[\dot{\theta} = 0, \quad I_1 \dot{\phi} = M, \quad I_3 (\dot{\phi} \cos \theta + \dot{\psi}) = M \cos \theta.\tag{35.4}\]
+The first of these equations gives $\theta = \text{constant}$, i.e.~the angle between the axis of the top and the direction of $\mathbf{M}$ is constant. The second equation gives the angular velocity of precession $\dot{\phi} = M/I_1$, in agreement with (33.5). Finally, the third equation gives the angular velocity with which the top rotates about its own axis: $\Omega_3 = (M/I_3) \cos \theta$.
+
+% Source PDF 141
+\origpage{112}%
+\problems
+
+\problem Reduce to quadratures the problem of the motion of a heavy symmetrical top whose lowest point is fixed (Fig.~48).
+
+\solution We take the common origin of the moving and fixed systems of co-ordinates at the fixed point $O$ of the top, and the $Z$-axis vertical. The Lagrangian of the top in a gravitational field is $L = \frac{1}{2}(I_1 + \mu l^2)(\dot{\theta}^2 + \dot{\phi}^2 \sin^2 \theta) + \frac{1}{2}I_3(\dot{\psi} + \dot{\phi} \cos \theta)^2 - \mu g l \cos \theta$, where $\mu$ is the mass of the top and $l$ the distance from its fixed point to the centre of mass.
+
+\begin{figure}[H]
+  \centering\input{figures/fig48}
+  \caption{}\label{fig:48}
+\end{figure}
+
+The co-ordinates $\psi$ and $\phi$ are cyclic. Hence we have two integrals of the motion:
+\[p_\psi = \partial L / \partial \dot{\psi} = I_3(\dot{\psi} + \dot{\phi} \cos \theta) = \text{constant} \equiv M_3\tag{1}\]
+\[p_\phi = \partial L / \partial \dot{\phi} = (I'_1 \sin^2 \theta + I_3 \cos^2 \theta) \dot{\phi} + I_3 \dot{\psi} \cos \theta = \text{constant} \equiv M_z,\tag{2}\]
+where $I'_1 = I_1 + \mu l^2$; the quantities $p_\psi$ and $p_\phi$ are the components of the rotational angular momentum about $O$ along the $x_3$ and $Z$ axes respectively. The energy
+\[E = \frac{1}{2} I'_1 (\dot{\theta}^2 + \dot{\phi}^2 \sin^2 \theta) + \frac{1}{2} I_3 (\dot{\psi} + \dot{\phi} \cos \theta)^2 + \mu g l \cos \theta\tag{3}\]
+is also conserved.
+
+From equations (1) and (2) we find
+\[\dot{\phi} = (M_z - M_3 \cos \theta) / I'_1 \sin^2 \theta,\tag{4}\]
+\[\dot{\psi} = \frac{M_3}{I_3} - \cos \theta \frac{M_z - M_3 \cos \theta}{I'_1 \sin^2 \theta}.\tag{5}\]
+Eliminating $\dot{\phi}$ and $\dot{\psi}$ from the energy (3) by means of equations (4) and (5), we obtain
+\[E' = \frac{1}{2} I'_1 \dot{\theta}^2 + U_{\text{eff}}(\theta),\]
+where
+\[E' = E - \frac{M_3^2}{2I_3} - \mu g l,\tag{6}\]
+\[U_{\text{eff}} = \frac{(M_z - M_3 \cos \theta)^2}{2I'_1 \sin^2 \theta} - \mu g l (1 - \cos \theta).\]
+
+% Source PDF 142
+\origpage{113}%
+Thus we have
+\[t = \int \frac{\dd \theta}{\sqrt{2[E' - U_{\text{eff}}(\theta)]/I'_1}};\tag{7}\]
+this is an elliptic integral. The angles $\psi$ and $\phi$ are then expressed in terms of $\theta$ by means of integrals obtained from equations (4) and (5).
+
+The range of variation of $\theta$ during the motion is determined by the condition $E' \geq U_{\text{eff}}(\theta)$. The function $U_{\text{eff}}(\theta)$ tends to infinity (if $M_3 \neq M_z$) when $\theta$ tends to 0 or $\pi$, and has a minimum between these values. Hence the equation $E' = U_{\text{eff}}(\theta)$ has two roots, which determine the limiting values $\theta_1$ and $\theta_2$ of the inclination of the axis of the top to the vertical.
+
+When $\theta$ varies from $\theta_1$ to $\theta_2$, the derivative $\phi$ changes sign if and only if the difference $M_2 - M_3 \cos \theta$ changes sign in that range of $\theta$. If it does not change sign, the axis of the top precesses monotonically about the vertical, at the same time oscillating up and down. The latter oscillation is called \emph{nutation}; see Fig.~49a, where the curve shows the track of the axis on the surface of a sphere whose centre is at the fixed point of the top. If $\phi$ does change sign, the direction of precession is opposite on the two limiting circles, and so the axis of the top describes loops as it moves round the vertical (Fig.~49b). Finally, if one of $\theta_1, \theta_2$ is a zero of $M_2 - M_3 \cos \theta, \phi$ and $\theta$ vanish together on the corresponding limiting circle, and the path of the axis is of the kind shown in Fig.~49c.
+
+\begin{figure}[H]
+  \centering\input{figures/fig49}
+  \caption{}\label{fig:49}
+\end{figure}
+
+\problem Find the condition for the rotation of a top about a vertical axis to be stable.
+
+\solution For $\theta = 0$, the $x_3$ and $Z$ axes coincide, so that $M_3 = M_z$, $E' = 0$. Rotation about this axis is stable if $\theta = 0$ is a minimum of the function $U_{\text{eff}}(\theta)$. For small $\theta$ we have $U_{\text{eff}} \approx (M_3^2/8I'_1 - \frac{1}{2}\mu gl)\theta^2$, whence the condition for stability is $M_3^2 > 4I'_1\mu gl$ or $\Omega_3^2 > 4I'_1\mu gl/I_3^2$.
+
+\problem Determine the motion of a top when the kinetic energy of its rotation about its axis is large compared with its energy in the gravitational field (called a "\emph{fast}" top).
+
+\solution In a first approximation, neglecting gravity, there is a free precession of the axis of the top about the direction of the angular momentum $\mathbf{M}$, corresponding in this case to the nutation of the top; according to (33.5), the angular velocity of this precession is
+\[\bm{\Omega}_{\text{nu}} = \mathbf{M}/I'_1.\tag{1}\]
+In the next approximation, there is a slow precession of the angular momentum $\mathbf{M}$ about the vertical (Fig.~50). To determine the rate of this precession, we average the exact equation of motion (34.3) $\dd \mathbf{M}/\dd t = \mathbf{K}$ over the nutation period. The moment of the force of gravity on the top is $\mathbf{K} = \mu l \mathbf{n}_3 \times \mathbf{g}$, where $\mathbf{n}_3$ is a unit vector along the axis of the top. It is evident from symmetry that the result of averaging $\mathbf{K}$ over the ``nutation cone'' is to replace $\mathbf{n}_3$ by its component $(\mathbf{M}/M) \cos \alpha$ in the direction of $\mathbf{M}$, where $\alpha$ is the angle between $\mathbf{M}$ and the axis of the top. Thus we have $\dd \mathbf{M}/\dd t = -(\mu l/M)\mathbf{g} \times \mathbf{M} \cos \alpha$. This shows that the vector $\mathbf{M}$
+% Source PDF 143
+\origpage{114}%
+precesses about the direction of $\mathbf{g}$ (i.e.~the vertical) with a mean angular velocity
+\[\bm{\Omega}_{\text{pr}} = -(\mu l/M)\mathbf{g} \cos \alpha\tag{2}\]
+which is small compared with $\Omega_{\text{nu}}$.
+
+\begin{figure}[H]
+  \centering\input{figures/fig50}
+  \caption{}\label{fig:50}
+\end{figure}
+
+In this approximation the quantities $M$ and $\cos \alpha$ in formulae (1) and (2) are constants, although they are not exact integrals of the motion. To the same accuracy they are related to the strictly conserved quantities $E$ and $M_3$ by $M_3 = M \cos \alpha$,
+\[E \approx \frac{1}{2} M^2 \left( \frac{\cos^2 \alpha}{I_3} + \frac{\sin^2 \alpha}{I'_1} \right).\]
+\section{Euler's equations}
+
+The equations of motion given in \S{}34 relate to the fixed system of co-ordinates: the derivatives $\dd \mathbf{P}/\dd t$ and $\dd \mathbf{M}/\dd t$ in equations (34.1) and (34.3) are the rates of change of the vectors $\mathbf{P}$ and $\mathbf{M}$ with respect to that system. The simplest relation between the components of the rotational angular momentum $\mathbf{M}$ of a rigid body and the components of the angular velocity occurs, however, in the moving system of co-ordinates whose axes are the principal axes of inertia. In order to use this relation, we must first transform the equations of motion to the moving co-ordinates $x_1, x_2, x_3$.
+
+Let $\dd \mathbf{A}/\dd t$ be the rate of change of any vector $\mathbf{A}$ with respect to the fixed system of co-ordinates. If the vector $\mathbf{A}$ does not change in the moving system, its rate of change in the fixed system is due only to the rotation, so that $\dd \mathbf{A}/\dd t = \bm{\Omega} \times \mathbf{A}$; see \S{}9, where it has been pointed out that formulae such as (9.1) and (9.2) are valid for any vector. In the general case, the right-hand side includes also the rate of change of the vector $\mathbf{A}$ with respect to the moving system. Denoting this rate of change by $d'\mathbf{A}/\dd t$, we obtain
+\[\frac{\dd \mathbf{A}}{\dd t} = \frac{d'\mathbf{A}}{\dd t} + \bm{\Omega} \times \mathbf{A}.\tag{36.1}\]
+% Source PDF 144
+\origpage{115}%
+Using this general formula, we can immediately write equations (34.1) and (34.3) in the form
+\[\frac{d'\mathbf{P}}{\dd t} + \bm{\Omega} \times \mathbf{P} = \mathbf{F}, \quad \frac{d'\mathbf{M}}{\dd t} + \bm{\Omega} \times \mathbf{M} = \mathbf{K}.\tag{36.2}\]
+Since the differentiation with respect to time is here performed in the moving system of co-ordinates, we can take the components of equations (36.2) along the axes of that system, putting $(d'\mathbf{P}/\dd t)_1 = \dd P_1/\dd t, \dots, (d'\mathbf{M}/\dd t)_1 = \dd M_1/\dd t, \dots$, where the suffixes 1, 2, 3 denote the components along the axes $x_1, x_2, x_3$. In the first equation we replace $\mathbf{P}$ by $\mu\mathbf{V}$, obtaining
+\[\left. \begin{aligned} \mu \left( \frac{\dd V_1}{\dd t} + \Omega_2 V_3 - \Omega_3 V_2 \right) &= F_1, \\ \mu \left( \frac{\dd V_2}{\dd t} + \Omega_3 V_1 - \Omega_1 V_3 \right) &= F_2, \\ \mu \left( \frac{\dd V_3}{\dd t} + \Omega_1 V_2 - \Omega_2 V_1 \right) &= F_3. \end{aligned} \right\}\tag{36.3}\]
+If the axes $x_1, x_2, x_3$ are the principal axes of inertia, we can put $M_1 = I_1 \Omega_1$, etc., in the second equation (36.2), obtaining
+\[\left. \begin{aligned} I_1 \dd \Omega_1/\dd t + (I_3 - I_2)\Omega_2\Omega_3 &= K_1, \\ I_2 \dd \Omega_2/\dd t + (I_1 - I_3)\Omega_3\Omega_1 &= K_2, \\ I_3 \dd \Omega_3/\dd t + (I_2 - I_1)\Omega_1\Omega_2 &= K_3. \end{aligned} \right\}\tag{36.4}\]
+These are \emph{Euler's equations}.
+
+In free rotation, $\mathbf{K} = 0$, so that Euler's equations become
+\[\left. \begin{aligned} \dd \Omega_1/\dd t + (I_3 - I_2)\Omega_2\Omega_3/I_1 &= 0, \\ \dd \Omega_2/\dd t + (I_1 - I_3)\Omega_3\Omega_1/I_2 &= 0, \\ \dd \Omega_3/\dd t + (I_2 - I_1)\Omega_1\Omega_2/I_3 &= 0. \end{aligned} \right\}\tag{36.5}\]
+As an example, let us apply these equations to the free rotation of a symmetrical top, which has already been discussed. Putting $I_1 = I_2$, we find from the third equation $\dot{\Omega}_3 = 0$, i.e.~$\Omega_3 = \text{constant}$. We then write the first two equations as $\dot{\Omega}_1 = -\omega\Omega_2, \dot{\Omega}_2 = \omega\Omega_1$, where
+\[\omega = \Omega_3(I_3 - I_1)/I_1\tag{36.6}\]
+is a constant. Multiplying the second equation by $\ii $ and adding, we have $\dd (\Omega_1 + \ii \Omega_2)/\dd t = \ii \omega(\Omega_1 + \ii \Omega_2)$, so that $\Omega_1 + \ii \Omega_2 = A \exp(\ii \omega t)$, where $A$ is a constant, which may be made real by a suitable choice of the origin of time. Thus
+\[\Omega_1 = A \cos \omega t \quad \Omega_2 = A \sin \omega t.\tag{36.7}\]
+% Source PDF 145
+\origpage{116}%
+This result shows that the component of the angular velocity perpendicular to the axis of the top rotates with an angular velocity $\omega$, remaining of constant magnitude $A = \sqrt{(\Omega_1^2 + \Omega_2^2)}$. Since the component $\Omega_3$ along the axis of the top is also constant, we conclude that the vector $\bm{\Omega}$ rotates uniformly with angular velocity $\omega$ about the axis of the top, remaining unchanged in magnitude. On account of the relations $M_1 = I_1\Omega_1$, $M_2 = I_2\Omega_2$, $M_3 = I_3\Omega_3$ between the components of $\bm{\Omega}$ and $\mathbf{M}$, the angular momentum vector $\mathbf{M}$ evidently executes a similar motion with respect to the axis of the top.
+
+This description is naturally only a different view of the motion already discussed in \S{}33 and \S{}35, where it was referred to the fixed system of coordinates. In particular, the angular velocity of the vector $\mathbf{M}$ (the Z-axis in Fig.~48, \S{}35) about the $x_3$-axis is, in terms of Eulerian angles, the same as the angular velocity $-\dot{\psi}$. Using equations (35.4), we have
+\[\dot{\psi} = \frac{M \cos \theta}{I_3} - \dot{\phi} \cos \theta = M \cos \theta \left( \frac{1}{I_3} - \frac{1}{I_1} \right),\]
+or $-\dot{\psi} = \Omega_3(I_3 - I_1)/I_1$, in agreement with (36.6).
+
+\section{The asymmetrical top}
+
+We shall now apply Euler's equations to the still more complex problem of the free rotation of an asymmetrical top, for which all three moments of inertia are different. We assume for definiteness that
+\[I_3 > I_2 > I_1. \tag{37.1}\]
+Two integrals of Euler's equations are known already from the laws of conservation of energy and angular momentum:
+\[\begin{aligned} I_1\Omega_1^2 + I_2\Omega_2^2 + I_3\Omega_3^2 &= 2E, \\ I_1^2\Omega_1^2 + I_2^2\Omega_2^2 + I_3^2\Omega_3^2 &= M^2, \end{aligned} \tag{37.2}\]
+where the energy $E$ and the magnitude $M$ of the angular momentum are given constants. These two equations, written in terms of the components of the vector $\mathbf{M}$, are
+\[\frac{M_1^2}{I_1} + \frac{M_2^2}{I_2} + \frac{M_3^2}{I_3} = 2E, \tag{37.3}\]
+\[M_1^2 + M_2^2 + M_3^2 = M^2. \tag{37.4}\]
+From these equations we can already draw some conclusions concerning the nature of the motion. To do so, we notice that equations (37.3) and (37.4), regarded as involving co-ordinates $M_1$, $M_2$, $M_3$, are respectively the equation of an ellipsoid with semiaxes $\sqrt{(2EI_1)}$, $\sqrt{(2EI_2)}$, $\sqrt{(2EI_3)}$ and that of a sphere of radius $M$. When the vector $\mathbf{M}$ moves relative to the axes of inertia of the top, its terminus moves along the line of intersection of these two surfaces. Fig.~51 shows a number of such lines of intersection of an ellipsoid with
+% Source PDF 146
+\origpage{117}%
+spheres of various radii. The existence of an intersection is ensured by the obviously valid inequalities
+\[2EI_1 < M^2 < 2EI_3,\tag{37.5}\]
+which signify that the radius of the sphere (37.4) lies between the least and greatest semiaxes of the ellipsoid (37.3).
+
+\begin{figure}[H]
+  \centering\input{figures/fig51}
+  \caption{}\label{fig:51}
+\end{figure}
+
+Let us examine the way in which these `paths'\fn{The corresponding curves described by the terminus of the vector $\bm{\Omega}$ are called \emph{polhodes}.} of the terminus of the vector $\mathbf{M}$ change as $M$ varies (for a given value of $E$). When $M^2$ is only slightly greater than $2EI_1$, the sphere intersects the ellipsoid in two small closed curves round the $x_1$-axis near the corresponding poles of the ellipsoid; as $M^2 \rightarrow 2EI_1$, these curves shrink to points at the poles. When $M^2$ increases, the curves become larger, and for $M^2 = 2EI_2$ they become two plane curves (ellipses) which intersect at the poles of the ellipsoid on the $x_2$-axis. When $M^2$ increases further, two separate closed paths again appear, but now round the poles on the $x_3$-axis; as $M^2 \rightarrow 2EI_3$ they shrink to points at these poles.
+
+First of all, we may note that, since the paths are closed, the motion of the vector $\mathbf{M}$ relative to the top must be periodic; during one period the vector $\mathbf{M}$ describes some conical surface and returns to its original position.
+
+Next, an essential difference in the nature of the paths near the various poles of the ellipsoid should be noted. Near the $x_1$ and $x_3$ axes, the paths lie entirely in the neighbourhood of the corresponding poles, but the paths which pass near the poles on the $x_2$-axis go elsewhere to great distances from those poles. This difference corresponds to a difference in the stability of the rotation of the top about its three axes of inertia. Rotation about the $x_1$ and $x_3$ axes (corresponding to the least and greatest of the three moments of inertia)
+% Source PDF 147
+\origpage{118}%
+is stable, in the sense that, if the top is made to deviate slightly from such a state, the resulting motion is close to the original one. A rotation about the $x_2$-axis, however, is unstable: a small deviation is sufficient to give rise to a motion which takes the top to positions far from its original one.
+
+To determine the time dependence of the components of $\bm{\Omega}$ (or of the components of $\mathbf{M}$, which are proportional to those of $\bm{\Omega}$) we use Euler's equations (36.5). We express $\Omega_1$ and $\Omega_3$ in terms of $\Omega_2$ by means of equations (37.2) and (37.3):
+\[\begin{aligned} \Omega_1^2 &= [(2EI_3 - M^2) - I_2(I_3 - I_2)\Omega_2^2]/I_1(I_3 - I_1), \\ \Omega_3^2 &= [(M^2 - 2EI_1) - I_2(I_2 - I_1)\Omega_2^2]/I_3(I_3 - I_1), \end{aligned}\tag{37.6}\]
+and substitute in the second equation (36.5), obtaining
+\[\begin{aligned}
+\dd\Omega_2/\dd t &=(I_3-I_1)\Omega_1\Omega_3/I_2\\
+&=\frac{\sqrt{(2EI_3-M^2)-I_2(I_3-I_2)\Omega_2^2}\,
+\sqrt{(M^2-2EI_1)-I_2(I_2-I_1)\Omega_2^2}}{I_2\sqrt{I_1I_3}}.
+\end{aligned}\tag{37.7}\]
+Integration of this equation gives the function $t(\Omega_2)$ as an elliptic integral. In reducing it to a standard form we shall suppose for definiteness that $M^2 > 2EI_2$; if this inequality is reversed, the suffixes 1 and 3 are interchanged in the following formulae. Using instead of $t$ and $\Omega_2$ the new variables
+\[\begin{aligned} \tau &= t\sqrt{(I_3 - I_2)(M^2 - 2EI_1)/I_1I_2I_3}, \\ s &= \Omega_2\sqrt{[I_2(I_3 - I_2)/(2EI_3 - M^2)]}, \end{aligned}\tag{37.8}\]
+and defining a positive parameter $k^2 < 1$ by
+\[k^2 = (I_2 - I_1)(2EI_3 - M^2)/(I_3 - I_2)(M^2 - 2EI_1),\tag{37.9}\]
+we obtain
+\[\tau = \int_0^s \frac{\dd s}{\sqrt{[(1-s^2)(1-k^2s^2)]}},\]
+the origin of time being taken at an instant when $\Omega_2 = 0$. When this integral is inverted we have a Jacobian elliptic function $s = \operatorname{sn} \tau$, and this gives $\Omega_2$ as a function of time; $\Omega_1(t)$ and $\Omega_3(t)$ are algebraic functions of $\Omega_2(t)$ given by (37.6). Using the definitions $\operatorname{cn} \tau = \sqrt{(1-\operatorname{sn}^2\tau)}$, $\operatorname{dn} \tau = \sqrt{(1-k^2\operatorname{sn}^2\tau)}$, we find
+\[\begin{aligned} \Omega_1 &= \sqrt{[(2EI_3 - M^2)/I_1(I_3 - I_1)]} \operatorname{cn} \tau, \\ \Omega_2 &= \sqrt{[(2EI_3 - M^2)/I_2(I_3 - I_2)]} \operatorname{sn} \tau, \\ \Omega_3 &= \sqrt{[(M^2 - 2EI_1)/I_3(I_3 - I_1)]} \operatorname{dn} \tau. \end{aligned}\tag{37.10}\]
+These are periodic functions, and their period in the variable $\tau$ is $4K$, where $K$ is a complete elliptic integral of the first kind:
+\[K = \int_0^1 \frac{\dd s}{\sqrt{[(1-s^2)(1-k^2s^2)]}} = \int_0^{\frac{1}{2}\pi} \frac{\dd u}{\sqrt{(1-k^2sin^2u)}}.\tag{37.11}\]
+% Source PDF 148
+\origpage{119}%
+The period in $t$ is therefore
+\[T = 4K\sqrt{[I_1I_2I_3/(I_3 - I_2)(M^2 - 2EI_1)]}.\tag{37.12}\]
+After a time $T$ the vector $\Omega$ returns to its original position relative to the axes of the top. The top itself, however, does not return to its original position relative to the fixed system of co-ordinates; see below.
+
+For $I_1 = I_2$, of course, formulae (37.10) reduce to those obtained in \S{}36 for a symmetrical top: as $I_1 \rightarrow I_2$, the parameter $k^2 \rightarrow 0$, and the elliptic functions degenerate to circular functions: $\operatorname{sn} \tau \rightarrow \sin \tau$, $\operatorname{cn} \tau \rightarrow \cos \tau$, $\operatorname{dn} \tau \rightarrow 1$, and we return to formulae (36.7).
+
+When $M^2 = 2EI_3$ we have $\Omega_1 = \Omega_2 = 0$, $\Omega_3 = \text{constant}$, i.e.~the vector $\bm{\Omega}$ is always parallel to the $x_3$-axis. This case corresponds to uniform rotation of the top about the $x_3$-axis. Similarly, for $M^2 = 2EI_1$ (when $\tau \equiv 0$) we have uniform rotation about the $x_1$-axis.
+
+Let us now determine the absolute motion of the top in space (i.e.~its motion relative to the fixed system of co-ordinates $X, Y, Z$). To do so, we use the Eulerian angles $\psi, \phi, \theta$, between the axes $x_1, x_2, x_3$ of the top and the axes $X, Y, Z$, taking the fixed $Z$-axis in the direction of the constant vector $\mathbf{M}$. Since the polar angle and azimuth of the $Z$-axis with respect to the axes $x_1, x_2, x_3$ are respectively $\theta$ and $\frac{1}{2}\pi - \psi$ (see the footnote to \S{}35), we obtain on taking the components of $\mathbf{M}$ along the axes $x_1, x_2, x_3$
+\[\left. \begin{aligned} M \sin \theta \sin \psi &= M_1 = I_1\Omega_1, \\ M \sin \theta \cos \psi &= M_2 = I_2\Omega_2, \\ M \cos \theta &= M_3 = I_3\Omega_3. \end{aligned} \right\}\tag{37.13}\]
+Hence
+\[\cos \theta = I_3\Omega_3/M, \quad \tan \psi = I_1\Omega_1/I_2\Omega_2,\tag{37.14}\]
+and from formulae (37.10)
+\[\begin{aligned} \cos \theta &= \sqrt{[I_3(M^2 - 2EI_1)/M^2(I_3 - I_1)]} \operatorname{dn} \tau, \\ \tan \psi &= \sqrt{[I_1(I_3 - I_2)/I_2(I_3 - I_1)]} \operatorname{cn} \tau / \operatorname{sn} \tau, \end{aligned}\tag{37.15}\]
+which give the angles $\theta$ and $\psi$ as functions of time; like the components of the vector $\Omega$, they are periodic functions, with period (37.12).
+
+The angle $\phi$ does not appear in formulae (37.13), and to calculate it we must return to formulae (35.1), which express the components of $\bm{\Omega}$ in terms of the time derivatives of the Eulerian angles. Eliminating $\dot{\theta}$ from the equations $\Omega_1 = \dot{\phi} \sin \theta \sin \psi + \dot{\theta} \cos \psi$, $\Omega_2 = \dot{\phi} \sin \dot{\theta} \cos \psi - \dot{\theta} \sin \psi$, we obtain $\dot{\phi} = (\Omega_1 \sin \psi + \Omega_2 \cos \psi)/\sin \theta$, and then, using formulae (37.13),
+\[\dd \phi/\dd t = (I_1\Omega_1^2 + I_2\Omega_2^2)M/(I_1^2\Omega_1^2 + I_2^2\Omega_2^2).\tag{37.16}\]
+The function $\phi(t)$ is obtained by integration, but the integrand involves elliptic functions in a complicated way. By means of some fairly complex
+% Source PDF 149
+\origpage{120}%
+transformations, the integral can be expressed in terms of theta functions; we shall not give the calculations, \fn{These are given by E. T. WHITTAKER, \emph{A Treatise on the Analytical Dynamics of Particles and Rigid Bodies}, 4th ed., Chapter VI, Dover, New York 1944.} but only the final result.
+
+The function $\phi(t)$ can be represented (apart from an arbitrary additive constant) as a sum of two terms:
+\[\phi(t) = \phi_1(t) + \phi_2(t),\tag{37.17}\]
+one of which is given by
+\[\exp[2\ii \phi_1(t)] = \vartheta_{01}\left(\frac{2t}{T} - \ii \alpha\right) / \vartheta_{01}\left(\frac{2t}{T} + \ii \alpha\right),\tag{37.18}\]
+where $\vartheta_{01}$ is a theta function and $\alpha$ a real constant such that
+\[\text{sn}(2\ii \alpha K) = \ii \sqrt{[I_3(M^2 - 2EI_1)/I_1(2EI_3 - M^2)]};\tag{37.19}\]
+$K$ and $T$ are given by (37.11) and (37.12). The function on the right-hand side of (37.18) is periodic, with period $\frac{1}{2}T$, so that $\phi_1(t)$ varies by $2\pi$ during a time $T$. The second term in (37.17) is given by
+\[\phi_2(t) = 2\pi t/T', \quad \frac{1}{T'} = \frac{M}{2\pi I_1} - \frac{\ii }{\pi T} \frac{\vartheta_{01}'(\ii \alpha)}{\vartheta_{01}(\ii \alpha)}.\tag{37.20}\]
+This function increases by $2\pi$ during a time $T'$. Thus the motion in $\phi$ is a combination of two periodic motions, one of the periods ($T$) being the same as the period of variation of the angles $\psi$ and $\theta$, while the other ($T'$) is incommensurable with $T$. This incommensurability has the result that the top does not at any time return exactly to its original position.
+
+\problems
+
+\problem Determine the free rotation of a top about an axis near the $x_3$-axis or the $x_1$-axis.
+
+\solution Let the $x_3$-axis be near the direction of $\mathbf{M}$. Then the components $M_1$ and $M_2$ are small quantities, and the component $M_3 = M$ (apart from quantities of the second and higher orders of smallness). To the same accuracy the first two Euler's equations (36.5) can be written $\dd M_1/\dd t = \Omega_0 M_2(1 - I_3/I_2)$, $\dd M_2/\dd t = \Omega_0 M_1(I_3/I_1 - 1)$, where $\Omega_0 = M/I_3$. As usual we seek solutions for $M_1$ and $M_2$ proportional to $\exp(\ii \omega t)$, obtaining for the frequency $\omega$
+\[\omega = \Omega_0 \sqrt{\left[\left(\frac{I_3}{I_1} - 1\right)\left(\frac{I_3}{I_2} - 1\right)\right]}.\tag{1}\]
+The values of $M_1$ and $M_2$ are
+\[M_1 = Ma \sqrt{\left(\frac{I_3}{I_2} - 1\right)} \cos \omega t, \quad M_2 = Ma \sqrt{\left(\frac{I_3}{I_1} - 1\right)} \sin \omega t,\tag{2}\]
+where $a$ is an arbitrary small constant. These formulae give the motion of the vector $\mathbf{M}$ relative to the top. In Fig.~51, the terminus of the vector $\mathbf{M}$ describes, with frequency $\omega$, a small ellipse about the pole on the $x_3$-axis.
+
+To determine the absolute motion of the top in space, we calculate its Eulerian angles. In the present case the angle $\theta$ between the $x_3$-axis and the $Z$-axis (direction of $\mathbf{M}$) is small,
+% Source PDF 150
+\origpage{121}%
+and by formulae (37.14) $\tan \psi = M_1/M_2$, $\theta^2 \approx 2(1 - \cos \theta) = 2(1 - M_3/M) \approx (M_1^2 + M_2^2)/M^2$; substituting (2), we obtain
+\[\begin{aligned} \tan \psi &= \sqrt{[I_1(I_3 - I_2)/I_2(I_3 - I_1)]} \cot \omega t, \\ \theta^2 &= a^2 \left[ \left( \frac{I_3}{I_2} - 1 \right) \cos^2 \omega t + \left( \frac{I_3}{I_1} - 1 \right) \sin^2 \omega t \right]. \end{aligned}\tag{3}\]
+To find $\phi$, we note that, by the third formula (35.1), we have, for $\theta \ll 1$, $\Omega_0 \approx \Omega_3 \approx \dot{\psi} + \dot{\phi}$. Hence
+\[\phi = \Omega_0 t - \psi,\tag{4}\]
+omitting an arbitrary constant of integration.
+
+A clearer idea of the nature of the motion of the top is obtained if we consider the change in direction of the three axes of inertia. Let $\mathbf{n}_1$, $\mathbf{n}_2$, $\mathbf{n}_3$ be unit vectors along these axes. The vectors $\mathbf{n}_1$ and $\mathbf{n}_2$ rotate uniformly in the $XY$-plane with frequency $\Omega_0$, and at the same time execute small transverse oscillations with frequency $\omega$. These oscillations are given by the $Z$-components of the vectors:
+\[\begin{aligned} n_{1Z} &\approx M_1/M = a\sqrt{(I_3/I_2 - 1)} \cos \omega t, \\ n_{2Z} &\approx M_2/M = a\sqrt{(I_3/I_1 - 1)} \sin \omega t. \end{aligned}\]
+For the vector $\mathbf{n}_3$ we have, to the same accuracy, $n_{3X} \approx \theta \sin \phi$, $n_{3Y} \approx -\theta \cos \phi$, $n_{3Z} \approx 1$. (The polar angle and azimuth of $\mathbf{n}_3$ with respect to the axes $X$, $Y$, $Z$ are $\theta$ and $\phi - \frac{1}{2}\pi$; see the footnote to \S{}35.) We also write, using formulae (37.13),
+\[\begin{aligned} n_{3X} &= \theta \sin(\Omega_0 t - \psi) \\ &= \theta \sin \Omega_0 t \cos \psi - \theta \cos \Omega_0 t \sin \psi \\ &= (M_2/M) \sin \Omega_0 t - (M_1/M) \cos \Omega_0 t \\ &= a\sqrt{\left(\frac{I_3}{I_1} - 1\right)} \sin \Omega_0 t \sin \omega t - a\sqrt{\left(\frac{I_3}{I_2} - 1\right)} \cos \Omega_0 t \cos \omega t \\ &= -\frac{1}{2}a \left[ \sqrt{\left(\frac{I_3}{I_1} - 1\right)} + \sqrt{\left(\frac{I_3}{I_2} - 1\right)} \right] \cos(\Omega_0 + \omega)t \\ &\quad + \frac{1}{2}a \left[ \sqrt{\left(\frac{I_3}{I_1} - 1\right)} - \sqrt{\left(\frac{I_3}{I_2} - 1\right)} \right] \cos(\Omega_0 - \omega)t. \end{aligned}\]
+Similarly
+\[\begin{aligned} n_{3Y} &= -\frac{1}{2}a \left[ \sqrt{\left(\frac{I_3}{I_1} - 1\right)} + \sqrt{\left(\frac{I_3}{I_2} - 1\right)} \right] \sin(\Omega_0 + \omega)t \\ &\quad + \frac{1}{2}a \left[ \sqrt{\left(\frac{I_3}{I_1} - 1\right)} - \sqrt{\left(\frac{I_3}{I_2} - 1\right)} \right] \sin(\Omega_0 - \omega)t. \end{aligned}\]
+From this we see that the motion of $\mathbf{n}_3$ is a superposition of two rotations about the $Z$-axis with frequencies $\Omega_0 \pm \omega$.
+
+\problem Determine the free rotation of a top for which $M^2 = 2EI_2$.
+
+\solution This case corresponds to the movement of the terminus of $\mathbf{M}$ along a curve through the pole on the $x_2$-axis (Fig.~51). Equation (37.7) becomes $\dd s/\dd \tau = 1 - s^2$, $\tau = t\sqrt{[(I_2 - I_1)(I_3 - I_2)/I_1 I_3]}\Omega_0$, $s = \Omega_2/\Omega_0$, where $\Omega_0 = M/I_2 = 2E/M$. Integration of this equation and the use of formulae (37.6) gives
+\[\left.\begin{aligned} \Omega_1 &= \Omega_0 \sqrt{[I_2(I_3 - I_2)/I_1(I_3 - I_1)]} \text{ sech } \tau, \\ \Omega_2 &= \Omega_0 \tanh \tau, \\ \Omega_3 &= \Omega_0 \sqrt{[I_2(I_2 - I_1)/I_3(I_3 - I_1)]} \text{ sech } \tau. \end{aligned} \right\}\tag{1}\]
+To describe the absolute motion of the top, we use Eulerian angles, defining $\theta$ as the angle between the $Z$-axis (direction of $\mathbf{M}$) and the $x_2$-axis (not the $x_3$-axis as previously). In formulae (37.14) and (37.16), which relate the components of the vector $\Omega$ to the Eulerian angles, we
+% Source PDF 151
+\origpage{122}%
+must cyclically permute the suffixes 1, 2, 3 to 3, 1, 2. Substitution of (1) in these formulae then gives $\cos \theta = \tanh \tau$, $\phi = \Omega_0 t + \text{constant}$, $\tan \psi = \sqrt{[I_3(I_2 - I_1)/I_1(I_3 - I_2)]}$.
+
+It is seen from these formulae that, as $t \rightarrow \infty$, the vector $\Omega$ asymptotically approaches the $x_2$-axis, which itself asymptotically approaches the $Z$-axis.
+
+\section{Rigid bodies in contact}
+
+The equations of motion (34.1) and (34.3) show that the conditions of equilibrium for a rigid body can be written as the vanishing of the total force and total torque on the body:
+\[\mathbf{F} = \sum \mathbf{f} = 0, \quad \mathbf{K} = \sum \mathbf{r} \times \mathbf{f} = 0.\tag{38.1}\]
+Here the summation is over all the external forces acting on the body, and $\mathbf{r}$ is the radius vector of the ``point of application''; the origin with respect to which the torque is defined may be chosen arbitrarily, since if $\mathbf{F} = 0$ the value of $\mathbf{K}$ does not depend on this choice (see (34.5)).
+
+If we have a system of rigid bodies in contact, the conditions (38.1) for each body separately must hold in equilibrium. The forces considered must include those exerted on each body by those with which it is in contact. These forces at the points of contact are called \emph{reactions}. It is obvious that the mutual reactions of any two bodies are equal in magnitude and opposite in direction.
+
+In general, both the magnitudes and the directions of the reactions are found by solving simultaneously the equations of equilibrium (38.1) for all the bodies. In some cases, however, their directions are given by the conditions of the problem. For example, if two bodies can slide freely on each other, the reaction between them is normal to the surface.
+
+If two bodies in contact are in relative motion, dissipative forces of \emph{friction} arise, in addition to the reaction.
+
+There are two possible types of motion of bodies in contact---\emph{sliding} and \emph{rolling}. In sliding, the reaction is perpendicular to the surfaces in contact, and the friction is tangential. Pure rolling, on the other hand, is characterised by the fact that there is no relative motion of the bodies at the point of contact; that is, a rolling body is at every instant as it were fixed to the point of contact. The reaction may be in any direction, i.e.~it need not be normal to the surfaces in contact. The friction in rolling appears as an additional torque which opposes rolling.
+
+If the friction in sliding is negligibly small, the surfaces concerned are said to be \emph{perfectly smooth}. If, on the other hand, only pure rolling without sliding is possible, and the friction in rolling can be neglected, the surfaces are said to be \emph{perfectly rough}.
+
+In both these cases the frictional forces do not appear explicitly in the problem, which is therefore purely one of mechanics. If, on the other hand, the properties of the friction play an essential part in determining the motion, then the latter is not a purely mechanical process (cf.~\S{}25).
+
+Contact between two bodies reduces the number of their degrees of freedom as compared with the case of free motion. Hitherto, in discussing such
+% Source PDF 152
+\origpage{123}%
+problems, we have taken this reduction into account by using co-ordinates which correspond directly to the actual number of degrees of freedom. In rolling, however, such a choice of co-ordinates may be impossible.
+
+The condition imposed on the motion of rolling bodies is that the velocities of the points in contact should be equal; for example, when a body rolls on a fixed surface, the velocity of the point of contact must be zero. In the general case, this condition is expressed by the \emph{equations of constraint}, of the form
+\[\sum_i c_{\alpha i} \dot{q}_i = 0,\tag{38.2}\]
+where the $c_{\alpha i}$ are functions of the co-ordinates only, and the suffix $\alpha$ denominates the equations. If the left-hand sides of these equations are not the total time derivatives of some functions of the co-ordinates, the equations cannot be integrated. In other words, they cannot be reduced to relations between the co-ordinates only, which could be used to express the position of the bodies in terms of fewer co-ordinates, corresponding to the actual number of degrees of freedom. Such constraints are said to be \emph{non-holonomic}, as opposed to \emph{holonomic} constraints, which impose relations between the co-ordinates only.
+
+Let us consider, for example, the rolling of a sphere on a plane. As usual, we denote by $\mathbf{V}$ the translational velocity (the velocity of the centre of the sphere), and by $\bm{\Omega}$ the angular velocity of rotation. The velocity of the point of contact with the plane is found by putting $\mathbf{r} = -a\mathbf{n}$ in the general formula $\mathbf{v} = \mathbf{V} + \bm{\Omega} \times \mathbf{r}$; $a$ is the radius of the sphere and $\mathbf{n}$ a unit vector along the normal to the plane. The required condition is that there should be no sliding at the point of contact, i.e.
+\[\mathbf{V} - a\bm{\Omega} \times \mathbf{n} = 0.\tag{38.3}\]
+This cannot be integrated: although the velocity $\mathbf{V}$ is the total time derivative of the radius vector of the centre of the sphere, the angular velocity is not in general the total time derivative of any co-ordinate. The constraint (38.3) is therefore non-holonomic.\fn{It may be noted that the similar constraint in the rolling of a cylinder is holonomic. In that case the axis of rotation has a fixed direction in space, and hence $\Omega = \dd \phi/\dd t$ is the total derivative of the angle $\phi$ of rotation of the cylinder about its axis. The condition (38.3) can therefore be integrated, and gives a relation between the angle $\phi$ and the co-ordinate of the centre of mass.}
+
+Since the equations of non-holonomic constraints cannot be used to reduce the number of co-ordinates, when such constraints are present it is necessary to use co-ordinates which are not all independent. To derive the corresponding Lagrange's equations, we return to the principle of least action.
+
+The existence of the constraints (38.2) places certain restrictions on the possible values of the variations of the co-ordinates: multiplying equations (38.2) by $\delta t$, we find that the variations $\delta q_i$ are not independent, but are related by
+\[\sum_i c_{\alpha i} \delta q_i = 0.\tag{38.4}\]
+% Source PDF 153
+\origpage{124}%
+This must be taken into account in varying the action. According to Lagrange's method of finding conditional extrema, we must add to the integrand in the variation of the action
+\[\delta S = \int \sum_i \delta q_i \left[ \frac{\partial L}{\partial q_i} - \frac{\dd}{\dd t} \left( \frac{\partial L}{\partial \dot{q}_i} \right) \right] \dd t\]
+the left-hand sides of equations (38.4) multiplied by undetermined coefficients $\lambda_\alpha$ (functions of the co-ordinates), and then equate the integral to zero. In so doing the variations $\delta q_i$ are regarded as entirely independent, and the result is
+\[\frac{\dd}{\dd t} \left( \frac{\partial L}{\partial \dot{q}_i} \right) - \frac{\partial L}{\partial q_i} = \sum_\alpha \lambda_\alpha c_{\alpha i}.\tag{38.5}\]
+These equations, together with the constraint equations (38.2), form a complete set of equations for the unknowns $q_i$ and $\lambda_\alpha$.
+
+The reaction forces do not appear in this treatment, and the contact of the bodies is fully allowed for by means of the constraint equations. There is, however, another method of deriving the equations of motion for bodies in contact, in which the reactions are introduced explicitly. The essential feature of this method, which is sometimes called \emph{d'Alembert's principle}, is to write for each of the bodies in contact the equations.
+\[\dd \mathbf{P}/\dd t = \sum \mathbf{f}, \quad \dd \mathbf{M}/\dd t = \sum \mathbf{r} \times \mathbf{f},\tag{38.6}\]
+wherein the forces $\mathbf{f}$ acting on each body include the reactions. The latter are initially unknown and are determined, together with the motion of the body, by solving the equations. This method is equally applicable for both holonomic and non-holonomic constraints.
+
+\problems
+
+\problem Using d'Alembert's principle, find the equations of motion of a homogeneous sphere rolling on a plane under an external force $\mathbf{F}$ and torque $\mathbf{K}$.
+
+\solution The constraint equation is (38.3). Denoting the reaction force at the point of contact between the sphere and the plane by $\mathbf{R}$, we have equations (38.6) in the form
+\[\mu \dd \mathbf{V}/\dd t = \mathbf{F} + \mathbf{R},\tag{1}\]
+\[I \dd \bm{\Omega}/\dd t = \mathbf{K} - a\mathbf{n} \times \mathbf{R},\tag{2}\]
+where we have used the facts that $\mathbf{P} = \mu\mathbf{V}$ and, for a spherical top, $\mathbf{M} = I\bm{\Omega}$. Differentiating the constraint equation (38.3) with respect to time, we have $\dot{\mathbf{V}} = a\dot{\bm{\Omega}}\times\mathbf{n}$. Substituting in equation (1) and eliminating $\dot{\bm{\Omega}}$ by means of (2), we obtain $(I/a\mu)(\mathbf{F} + \mathbf{R}) = \mathbf{K} \times \mathbf{n} - a\mathbf{R} + a\mathbf n(\mathbf n\cdot\mathbf R)$, which relates $\mathbf{R}$, $\mathbf{F}$ and $\mathbf{K}$. Writing this equation in components and substituting $I = \frac{2}{5}\mu a^2$ (\S{}32, Problem 2(b)), we have
+\[R_x = \frac{5}{7a}K_y - \frac{2}{7}F_x, \quad R_y = -\frac{5}{7a}K_x - \frac{2}{7}F_y, \quad R_z = -F_z,\]
+where the plane is taken as the $xy$-plane. Finally, substituting these expressions in (1), we
+% Source PDF 154
+\origpage{125}%
+obtain the equations of motion involving only the given external force and torque:
+\[\frac{\dd V_x}{\dd t} = \frac{5}{7\mu} \left( F_x + \frac{K_y}{a} \right),\]
+\[\frac{\dd V_y}{\dd t} = \frac{5}{7\mu} \left( F_y - \frac{K_x}{a} \right).\]
+The components $\Omega_x$, $\Omega_y$ of the angular velocity are given in terms of $V_x$, $V_y$ by the constraint equation (38.3); for $\Omega_z$ we have the equation $\frac{2}{5}\mu a^2 \dd \Omega_z/\dd t = K_z$, the $z$-component of equation (2).
+
+\problem A uniform rod $BD$ of weight $P$ and length $l$ rests against a wall as shown in Fig.~52 and its lower end $B$ is held by a string $AB$. Find the reaction of the wall and the tension in the string.
+
+\begin{figure}[H]
+  \centering\input{figures/fig52}
+  \caption{}\label{fig:52}
+\end{figure}
+
+\solution The weight of the rod can be represented by a force $P$ vertically downwards, applied at its midpoint. The reactions $R_B$ and $R_C$ are respectively vertically upwards and perpendicular to the rod; the tension $T$ in the string is directed from $B$ to $A$. The solution of the equations of equilibrium gives $R_C = (Pl/4h) \sin 2\alpha$, $R_B = P - R_C \sin \alpha$, $T = R_C \cos \alpha$.
+
+\problem A rod of weight $P$ has one end $A$ on a vertical plane and the other end $B$ on a horizontal plane (Fig.~53), and is held in position by two horizontal strings $AD$ and $BC$,
+
+\begin{figure}[H]
+  \centering\input{figures/fig53}
+  \caption{}\label{fig:53}
+\end{figure}
+
+% Source PDF 155
+\origpage{126}%
+the latter being in the same vertical plane as $AB$. Determine the reactions of the planes and the tensions in the strings.
+
+\solution The tensions $T_A$ and $T_B$ are from $A$ to $D$ and from $B$ to $C$ respectively. The reactions $R_A$ and $R_B$ are perpendicular to the corresponding planes. The solution of the equations of equilibrium gives $R_B = P$, $T_B = \frac{1}{2}P \cot \alpha$, $R_A = T_B \sin \beta$, $T_A = T_B \cos \beta$.
+
+\problem Two rods of length $l$ and negligible weight are hinged together, and their ends are connected by a string $AB$ (Fig.~54). They stand on a plane, and a force $F$ is applied at the midpoint of one rod. Determine the reactions.
+
+\begin{figure}[H]
+  \centering\input{figures/fig54}
+  \caption{}\label{fig:54}
+\end{figure}
+
+\solution The tension $T$ acts at $A$ from $A$ to $B$, and at $B$ from $B$ to $A$. The reactions $R_A$ and $R_B$ at $A$ and $B$ are perpendicular to the plane. Let $R_C$ be the reaction on the rod $AC$ at the hinge; then a reaction $-R_C$ acts on the rod $BC$. The condition that the sum of the moments of the forces $R_B$, $T$ and $-R_C$ acting on the rod $BC$ should be zero shows that $R_C$ acts along $BC$. The remaining conditions of equilibrium (for the two rods separately) give $R_A = \frac{3}{4}F$, $R_B = \frac{1}{4}F$, $R_C = \frac{1}{4}F \csc \alpha$, $T = \frac{1}{4}F \cot \alpha$, where $\alpha$ is the angle $CAB$.
+
+\section{Motion in a non-inertial frame of reference}
+
+Up to this point we have always used inertial frames of reference in discussing the motion of mechanical systems. For example, the Lagrangian
+\[L_0 = \frac{1}{2}mv_0^2 - U,\tag{39.1}\]
+and the corresponding equation of motion $m \dd v_0/\dd t = -\partial U/\partial \mathbf{r}$, for a single particle in an external field are valid only in an inertial frame. (In this section the suffix 0 denotes quantities pertaining to an inertial frame.)
+
+Let us now consider what the equations of motion will be in a non-inertial frame of reference. The basis of the solution of this problem is again the principle of least action, whose validity does not depend on the frame of reference chosen. Lagrange's equations
+\[\frac{\dd}{\dd t} \left( \frac{\partial L}{\partial \mathbf{v}} \right) = \frac{\partial L}{\partial \mathbf{r}}\tag{39.2}\]
+are likewise valid, but the Lagrangian is no longer of the form (39.1), and to derive it we must carry out the necessary transformation of the function $L_0$.
+
+% Source PDF 156
+\origpage{127}%
+This transformation is done in two steps. Let us first consider a frame of reference $K'$ which moves with a translational velocity $\mathbf{V}(t)$ relative to the inertial frame $K_0$. The velocities $\mathbf{v}_0$ and $\mathbf{v}'$ of a particle in the frames $K_0$ and $K'$ respectively are related by
+\[\mathbf{v}_0 = \mathbf{v}' + \mathbf{V}(t).\tag{39.3}\]
+Substitution of this in (39.1) gives the Lagrangian in $K'$:
+\[L' = \frac{1}{2}m\mathbf{v}'^2 + m\mathbf{v}' \cdot \mathbf{V} + \frac{1}{2}m\mathbf{V}^2 - U.\]
+Now $\mathbf{V}^2(t)$ is a given function of time, and can be written as the total derivative with respect to $t$ of some other function; the third term in $L'$ can therefore be omitted. Next, $\mathbf{v}' = \dd \mathbf{r}'/\dd t$, where $\mathbf{r}'$ is the radius vector of the particle in the frame $K'$. Hence
+\[m\mathbf{V}(t) \cdot \mathbf{v}' = m\mathbf{V} \cdot \dd \mathbf{r}'/\dd t = \dd (m\mathbf{V} \cdot \mathbf{r}')/\dd t - m\mathbf{r}' \cdot \dd \mathbf{V}/\dd t.\]
+Substituting in the Lagrangian and again omitting the total time derivative, we have finally
+\[L' = \frac{1}{2}m\mathbf{v}'^2 - m\mathbf{W}(t) \cdot \mathbf{r}' - U,\tag{39.4}\]
+where $\mathbf{W} = \dd \mathbf{V}/\dd t$ is the translational acceleration of the frame $K'$.
+
+The Lagrange's equation derived from (39.4) is
+\[m\frac{\dd \mathbf{v}'}{\dd t} = -\frac{\partial U}{\partial \mathbf{r}'} - m\mathbf{W}(t).\tag{39.5}\]
+Thus an accelerated translational motion of a frame of reference is equivalent, as regards its effect on the equations of motion of a particle, to the application of a uniform field of force equal to the mass of the particle multiplied by the acceleration $\mathbf{W}$, in the direction opposite to this acceleration.
+
+Let us now bring in a further frame of reference $K$, whose origin coincides with that of $K'$, but which rotates relative to $K'$ with angular velocity $\Omega(t)$. Thus $K$ executes both a translational and a rotational motion relative to the inertial frame $K_0$.
+
+The velocity $\mathbf{v}'$ of the particle relative to $K'$ is composed of its velocity $\mathbf{v}$ relative to $K$ and the velocity $\bm{\Omega} \times \mathbf{r}$ of its rotation with $K$: $\mathbf{v}' = \mathbf{v} + \bm{\Omega} \times \mathbf{r}$ (since the radius vectors $\mathbf{r}$ and $\mathbf{r}'$ in the frames $K$ and $K'$ coincide). Substituting this in the Lagrangian (39.4), we obtain
+\[L = \frac{1}{2}m\mathbf{v}^2 + m\mathbf{v} \cdot \bm{\Omega} \times \mathbf{r} + \frac{1}{2}m(\bm{\Omega} \times \mathbf{r})^2 - m\mathbf{W} \cdot \mathbf{r} - U.\tag{39.6}\]
+This is the general form of the Lagrangian of a particle in an arbitrary, not necessarily inertial, frame of reference. The rotation of the frame leads to the appearance in the Lagrangian of a term linear in the velocity of the particle.
+
+To calculate the derivatives appearing in Lagrange's equation, we write
+% Source PDF 157
+\origpage{128}%
+the total differential
+\[\begin{aligned} \dd L &= m\mathbf{v} \cdot \dd \mathbf{v} + m\dd \mathbf{v} \cdot \bm{\Omega} \times \mathbf{r} + m\mathbf{v} \cdot \bm{\Omega} \times \dd \mathbf{r} \\ &\quad + m(\bm{\Omega} \times \mathbf{r}) \cdot (\bm{\Omega} \times \dd \mathbf{r}) - m\mathbf{W} \cdot \dd \mathbf{r} - (\partial U / \partial \mathbf{r}) \cdot \dd \mathbf{r} \\ &= m\mathbf{v} \cdot \dd \mathbf{v} + m\dd \mathbf{v} \cdot \bm{\Omega} \times \mathbf{r} + m\dd \mathbf{r} \cdot \mathbf{v} \times \bm{\Omega} \\ &\quad + m(\bm{\Omega} \times \mathbf{r}) \times \bm{\Omega} \cdot \dd \mathbf{r} - m\mathbf{W} \cdot \dd \mathbf{r} - (\partial U / \partial \mathbf{r}) \cdot \dd \mathbf{r}. \end{aligned}\]
+The terms in $\dd \mathbf{v}$ and $\dd \mathbf{r}$ give
+\[\begin{aligned} \partial L / \partial \mathbf{v} &= m\mathbf{v} + m\bm{\Omega} \times \mathbf{r}, \\ \partial L / \partial \mathbf{r} &= m\mathbf{v} \times \bm{\Omega} + m(\bm{\Omega} \times \mathbf{r}) \times \bm{\Omega} - m\mathbf{W} - \partial U / \partial \mathbf{r}. \end{aligned}\]
+Substitution of these expressions in (39.2) gives the required equation of motion:
+\[m\dd \mathbf{v}/\dd t = -\partial U / \partial \mathbf{r} - m\mathbf{W} + m\mathbf{r} \times \dot{\bm{\Omega}} + 2m\mathbf{v} \times \bm{\Omega} + m\bm{\Omega} \times (\mathbf{r} \times \bm{\Omega}).\tag{39.7}\]
+We see that the ``inertia forces'' due to the rotation of the frame consist of three terms. The force $m\mathbf{r} \times \bm{\Omega}$ is due to the non-uniformity of the rotation, but the other two terms appear even if the rotation is uniform. The force $2m\mathbf{v} \times \bm{\Omega}$ is called the \emph{Coriolis force}; unlike any other (non-dissipative) force hitherto considered, it depends on the velocity of the particle. The force $m\bm{\Omega} \times (\mathbf{r} \times \bm{\Omega})$ is called the \emph{centrifugal force}. It lies in the plane through $\mathbf{r}$ and $\bm{\Omega}$, is perpendicular to the axis of rotation (i.e.~to $\bm{\Omega}$), and is directed away from the axis. The magnitude of this force is $m\rho\Omega^2$, where $\rho$ is the distance of the particle from the axis of rotation.
+
+Let us now consider the particular case of a uniformly rotating frame with no translational acceleration. Putting in (39.6) and (39.7) $\bm{\Omega} = \text{constant}$, $\mathbf{W} = 0$, we obtain the Lagrangian
+\[L = \frac{1}{2}mv^2 + m\mathbf{v} \cdot \bm{\Omega} \times \mathbf{r} + \frac{1}{2}m(\bm{\Omega} \times \mathbf{r})^2 - U\tag{39.8}\]
+and the equation of motion
+\[m\dd \mathbf{v}/\dd t = -\partial U / \partial \mathbf{r} + 2m\mathbf{v} \times \bm{\Omega} + m\bm{\Omega} \times (\mathbf{r} \times \bm{\Omega}).\tag{39.9}\]
+The energy of the particle in this case is obtained by substituting
+\[\mathbf{p} = \partial L / \partial \mathbf{v} = m\mathbf{v} + m\bm{\Omega} \times \mathbf{r}\tag{39.10}\]
+in $E = \mathbf{p} \cdot \mathbf{v} - L$, which gives
+\[E = \frac{1}{2}mv^2 - \frac{1}{2}m(\bm{\Omega} \times \mathbf{r})^2 + U.\tag{39.11}\]
+It should be noticed that the energy contains no term linear in the velocity. The rotation of the frame simply adds to the energy a term depending only on the co-ordinates of the particle and proportional to the square of the angular velocity. This additional term $-\frac{1}{2}m(\bm{\Omega} \times \mathbf{r})^2$ is called the \emph{centrifugal potential energy}.
+
+The velocity $\mathbf{v}$ of the particle relative to the uniformly rotating frame of reference is related to its velocity $\mathbf{v}_0$ relative to the inertial frame $K_0$ by
+\[\mathbf{v}_0 = \mathbf{v} + \bm{\Omega} \times \mathbf{r}.\tag{39.12}\]
+% Source PDF 158
+\origpage{129}%
+The momentum $\mathbf{p}$ (39.10) of the particle in the frame $K$ is therefore the same as its momentum $\mathbf{p}_0 = m\mathbf{v}_0$ in the frame $K_0$. The angular momenta $\mathbf{M}_0 = \mathbf{r} \times \mathbf{p}_0$ and $\mathbf{M} = \mathbf{r} \times \mathbf{p}$ are likewise equal. The energies of the particle in the two frames are not the same, however. Substituting $\mathbf{v}$ from (39.12) in (39.11), we obtain $E = \frac{1}{2}m\mathbf{v}_0^2 - m\mathbf{v}_0 \cdot \bm{\Omega} \times \mathbf{r} + U = \frac{1}{2}m\mathbf{v}_0^2 + U - m\mathbf{r} \times \mathbf{v}_0 \cdot \bm{\Omega}$. The first two terms are the energy $E_0$ in the frame $K_0$. Using the angular momentum $\mathbf{M}$, we have
+\[E = E_0 - \mathbf{M} \cdot \bm{\Omega}.\tag{39.13}\]
+This formula gives the law of transformation of energy when we change to a uniformly rotating frame. Although it has been derived for a single particle, the derivation can evidently be generalised immediately to any system of particles, and the same formula (39.13) is obtained.
+
+\problems
+
+\problem Find the deflection of a freely falling body from the vertical caused by the Earth's rotation, assuming the angular velocity of this rotation to be small.
+
+\solution In a gravitational field $U = -m\mathbf{g} \cdot \mathbf{r}$, where $\mathbf{g}$ is the gravity acceleration vector; neglecting the centrifugal force in equation (39.9) as containing the square of $\Omega$, we have the equation of motion
+\[\dot{\mathbf{v}} = 2\mathbf{v} \times \Omega + \mathbf{g}.\tag{1}\]
+This equation may be solved by successive approximations. To do so, we put $\mathbf{v} = \mathbf{v}_1 + \mathbf{v}_2$, where $\mathbf{v}_1$ is the solution of the equation $\dot{\mathbf{v}}_1 = \mathbf{g}$, i.e.~$\mathbf{v}_1 = \mathbf{g}t + \mathbf{v}_0$ ($\mathbf{v}_0$ being the initial velocity). Substituting $\mathbf{v} = \mathbf{v}_1 + \mathbf{v}_2$ in (1) and retaining only $\mathbf{v}_1$ on the right, we have for $\mathbf{v}_2$ the equation $\dot{\mathbf{v}}_2 = 2\mathbf{v}_1 \times \Omega = 2t\mathbf{g} \times \Omega + 2\mathbf{v}_0 \times \Omega$. Integration gives
+\[\mathbf{r} = \mathbf{h} + \mathbf{v}_0 t + \frac{1}{2}\mathbf{g}t^2 + \frac{1}{3}t^3\mathbf{g} \times \Omega + t^2\mathbf{v}_0 \times \Omega,\tag{2}\]
+where $\mathbf{h}$ is the initial radius vector of the particle.
+
+Let the $z$-axis be vertically upwards, and the $x$-axis towards the pole; then $g_x = g_y = 0$, $g_z = -g$; $\Omega_x = \Omega \cos \lambda$, $\Omega_y = 0$, $\Omega_z = \Omega \sin \lambda$, where $\lambda$ is the latitude (which for definiteness we take to be north). Putting $\mathbf{v}_0 = 0$ in (2), we find $x = 0$, $y = -\frac{1}{3}t^3g\Omega \cos \lambda$. Substitution of the time of fall $t \approx \sqrt{(2h/g)}$ gives finally $x = 0$, $y = -\frac{1}{3}(2h/g)^{3/2}g\Omega \cos \lambda$, the negative value indicating an eastward deflection.
+
+\problem Determine the deflection from coplanarity of the path of a particle thrown from the Earth's surface with velocity $\mathbf{v}_0$.
+
+\solution Let the $xz$-plane be such as to contain the velocity $\mathbf{v}_0$. The initial altitude $h = 0$. The lateral deviation is given by (2), Problem 1: $y = -\frac{1}{3}t^3g\Omega_x + t^2(\Omega_x v_{0z} - \Omega_z v_{0x})$ or, substituting the time of flight $t \approx 2v_{0z}/g$, $y = 4v_{0z}^2(\frac{1}{3}v_{0z}\Omega_x - v_{0x}\Omega_z)/g^2$.
+
+\problem Determine the effect of the Earth's rotation on small oscillations of a pendulum (the problem of \emph{Foucault's pendulum}).
+
+\solution Neglecting the vertical displacement of the pendulum, as being a quantity of the second order of smallness, we can regard the motion as taking place in the horizontal $xy$-plane. Omitting terms in $\Omega^2$, we have the equations of motion $\ddot{x} + \omega^2x = 2\Omega_z \dot{y}$, $\ddot{y} + \omega^2y = -2\Omega_z \dot{x}$, where $\omega$ is the frequency of oscillation of the pendulum if the Earth's rotation is neglected. Multiplying the second equation by $\ii $ and adding, we obtain a single equation
+% Source PDF 159
+\origpage{130}%
+$\ddot{\xi} + 2\ii \Omega_z\xi + \omega^2\xi = 0$ for the complex quantity $\xi = x + \ii y$. For $\Omega_z \ll \omega$, the solution of this equation is
+\[\xi = \exp(-\ii \Omega_z t)[A_1 \exp(\ii \omega t) + A_2 \exp(-\ii \omega t)]\]
+or
+\[x + \ii y = (x_0 + \ii y_0) \exp(-\ii \Omega_z t),\]
+where the functions $x_0(t)$, $y_0(t)$ give the path of the pendulum when the Earth's rotation is neglected. The effect of this rotation is therefore to turn the path about the vertical with angular velocity $\Omega_z$.

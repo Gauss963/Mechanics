@@ -1,0 +1,51 @@
+<div data-bbox="142 61 181 79" data-label="Page-Header">
+<p>§26</p>
+</div>
+<div data-bbox="353 61 666 80" data-label="Page-Header">
+<p><i>Forced oscillations under friction</i></p>
+</div>
+<div data-bbox="831 61 862 78" data-label="Page-Header">
+<p>77</p>
+</div>
+<div data-bbox="140 96 863 165" data-label="Text">
+<p>The dissipative function itself has an important physical significance: it gives the rate of dissipation of energy in the system. This is easily seen by calculating the time derivative of the mechanical energy of the system. We have</p>
+</div>
+<div data-bbox="362 164 650 326" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{dE}{dt} &amp;= \frac{d}{dt} \left( \sum_i \dot{x}_i \frac{\partial L}{\partial \dot{x}_i} - L \right) \\ &amp;= \sum_i \dot{x}_i \left( \frac{d}{dt} \left[ \frac{\partial L}{\partial \dot{x}_i} \right] - \frac{\partial L}{\partial x_i} \right) \\ &amp;= - \sum_i \dot{x}_i \frac{\partial F}{\partial \dot{x}_i}. \end{aligned}</math>
+</div>
+<div data-bbox="140 333 861 386" data-label="Text">
+<p>Since <math>F</math> is a quadratic function of the velocities, Euler's theorem on homogeneous functions shows that the sum on the right-hand side is equal to <math>2F</math>. Thus</p>
+</div>
+<div data-bbox="426 384 861 402" data-label="Equation-Block">
+<math display="block">dE/dt = -2F, \quad (25.13)</math>
+</div>
+<div data-bbox="139 409 863 463" data-label="Text">
+<p>i.e. the rate of change of the energy of the system is twice the dissipative function. Since dissipative processes lead to loss of energy, it follows that <math>F &gt; 0</math>, i.e. the quadratic form (25.11) is positive definite.</p>
+</div>
+<div data-bbox="139 462 862 499" data-label="Text">
+<p>The equations of small oscillations under friction are obtained by adding the forces (25.8) to the right-hand sides of equations (23.5):</p>
+</div>
+<div data-bbox="338 501 862 535" data-label="Equation-Block">
+<math display="block">\sum_k m_{ik} \ddot{x}_k + \sum_k k_{ik} x_k = - \sum_k \alpha_{ik} \dot{x}_k. \quad (25.14)</math>
+</div>
+<div data-bbox="139 540 861 577" data-label="Text">
+<p>Putting in these equations <math>x_k = A_k \exp(rt)</math>, we obtain, on cancelling <math>\exp(rt)</math>, a set of linear algebraic equations for the constants <math>A_k</math>:</p>
+</div>
+<div data-bbox="360 582 862 614" data-label="Equation-Block">
+<math display="block">\sum_k (m_{ik} r^2 + \alpha_{ik} r + k_{ik}) A_k = 0. \quad (25.15)</math>
+</div>
+<div data-bbox="139 619 862 655" data-label="Text">
+<p>Equating to zero their determinant, we find the characteristic equation, which determines the possible values of <math>r</math>:</p>
+</div>
+<div data-bbox="380 660 862 679" data-label="Equation-Block">
+<math display="block">|m_{ik} r^2 + \alpha_{ik} r + k_{ik}| = 0. \quad (25.16)</math>
+</div>
+<div data-bbox="139 684 862 789" data-label="Text">
+<p>This is an equation in <math>r</math> of degree 2s. Since all the coefficients are real, its roots are either real, or complex conjugate pairs. The real roots must be negative, and the complex roots must have negative real parts, since otherwise the co-ordinates, velocities and energy of the system would increase exponentially with time, whereas dissipative forces must lead to a decrease of the energy.</p>
+</div>
+<div data-bbox="140 805 560 824" data-label="Section-Header">
+<p><b>§26. Forced oscillations under friction</b></p>
+</div>
+<div data-bbox="139 827 862 880" data-label="Text">
+<p>The theory of forced oscillations under friction is entirely analogous to that given in §22 for oscillations without friction. Here we shall consider in detail the case of a periodic external force, which is of considerable interest.</p>
+</div>

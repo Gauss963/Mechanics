@@ -1,0 +1,57 @@
+<div data-bbox="142 60 180 78" data-label="Page-Header">
+<p>§32</p>
+</div>
+<div data-bbox="417 60 582 77" data-label="Page-Header">
+<p><i>The inertia tensor</i></p>
+</div>
+<div data-bbox="829 60 860 77" data-label="Page-Header">
+<p>99</p>
+</div>
+<div data-bbox="139 94 859 131" data-label="Text">
+<p>We may rewrite the kinetic energy of rotation in tensor form, i.e. in terms of the components <math>x_i</math> and <math>\Omega_i</math> of the vectors <math>\mathbf{r}</math> and <math>\mathbf{\Omega}</math>. We have</p>
+</div>
+<div data-bbox="323 139 676 208" data-label="Equation-Block">
+<math display="block">\begin{aligned} T_{\text{rot}} &amp;= \frac{1}{2} \sum m(\Omega_i^2 x_i^2 - \Omega_i x_i \Omega_k x_k) \\ &amp;= \frac{1}{2} \sum m(\Omega_i \Omega_k \delta_{ik} x_i^2 - \Omega_i \Omega_k x_i x_k) \\ &amp;= \frac{1}{2} \Omega_i \Omega_k \sum m(x_i^2 \delta_{ik} - x_i x_k). \end{aligned}</math>
+</div>
+<div data-bbox="139 214 859 266" data-label="Text">
+<p>Here we have used the identity <math>\Omega_i = \delta_{ik} \Omega_k</math>, where <math>\delta_{ik}</math> is the unit tensor, whose components are unity for <math>i = k</math> and zero for <math>i \neq k</math>. In terms of the tensor</p>
+</div>
+<div data-bbox="386 274 860 295" data-label="Equation-Block">
+<math display="block">I_{ik} = \sum m(x_i^2 \delta_{ik} - x_i x_k) \quad (32.2)</math>
+</div>
+<div data-bbox="139 301 860 337" data-label="Text">
+<p>we have finally the following expression for the kinetic energy of a rigid body:</p>
+</div>
+<div data-bbox="392 345 860 364" data-label="Equation-Block">
+<math display="block">T = \frac{1}{2} \mu V^2 + \frac{1}{2} I_{ik} \Omega_i \Omega_k. \quad (32.3)</math>
+</div>
+<div data-bbox="139 371 860 408" data-label="Text">
+<p>The Lagrangian for a rigid body is obtained from (32.3) by subtracting the potential energy:</p>
+</div>
+<div data-bbox="371 416 860 436" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2} \mu V^2 + \frac{1}{2} I_{ik} \Omega_i \Omega_k - U. \quad (32.4)</math>
+</div>
+<div data-bbox="139 442 860 513" data-label="Text">
+<p>The potential energy is in general a function of the six variables which define the position of the rigid body, e.g. the three co-ordinates <math>X</math>, <math>Y</math>, <math>Z</math> of the centre of mass and the three angles which specify the relative orientation of the moving and fixed co-ordinate axes.</p>
+</div>
+<div data-bbox="139 513 860 547" data-label="Text">
+<p>The tensor <math>I_{ik}</math> is called the <i>inertia tensor</i> of the body. It is symmetrical, i.e.</p>
+</div>
+<div data-bbox="460 549 860 567" data-label="Equation-Block">
+<math display="block">I_{ik} = I_{ki}, \quad (32.5)</math>
+</div>
+<div data-bbox="139 574 860 610" data-label="Text">
+<p>as is evident from the definition (32.2). For clarity, we may give its components explicitly:</p>
+</div>
+<div data-bbox="225 624 860 694" data-label="Equation-Block">
+<math display="block">I_{ik} = \begin{bmatrix} \sum m(y^2 + z^2) &amp; -\sum mxy &amp; -\sum mxz \\ -\sum myx &amp; \sum m(x^2 + z^2) &amp; -\sum myz \\ -\sum mzx &amp; -\sum mzy &amp; \sum m(x^2 + y^2) \end{bmatrix} \quad (32.6)</math>
+</div>
+<div data-bbox="139 703 860 739" data-label="Text">
+<p>The components <math>I_{xx}</math>, <math>I_{yy}</math>, <math>I_{zz}</math> are called the <i>moments of inertia</i> about the corresponding axes.</p>
+</div>
+<div data-bbox="139 738 860 774" data-label="Text">
+<p>The inertia tensor is evidently additive: the moments of inertia of a body are the sums of those of its parts.</p>
+</div>
+<div data-bbox="139 798 860 878" data-label="Footnote">
+<p>† In this chapter, the letters <math>i</math>, <math>k</math>, <math>l</math> are tensor suffixes and take the values 1, 2, 3. The summation rule will always be used, i.e. summation signs are omitted, but summation over the values 1, 2, 3 is implied whenever a suffix occurs twice in any expression. Such a suffix is called a <i>dummy suffix</i>. For example, <math>A_i B_i = \mathbf{A} \cdot \mathbf{B}</math>, <math>A_i^2 = A_i A_i = \mathbf{A}^2</math>, etc. It is obvious that dummy suffixes can be replaced by any other like suffixes, except ones which already appear elsewhere in the expression concerned.</p>
+</div>

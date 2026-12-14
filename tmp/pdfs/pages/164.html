@@ -1,0 +1,84 @@
+<div data-bbox="140 61 178 79" data-label="Page-Header">§42</div>
+<div data-bbox="423 61 574 78" data-label="Page-Header">Poisson brackets</div>
+<div data-bbox="818 61 858 78" data-label="Page-Header">135</div>
+<div data-bbox="141 95 858 124" data-label="Text">
+<p>SOLUTION. The Lagrangian is <math>L = \frac{1}{2}I'_1(\theta^2 + \phi^2 \sin^2\theta) + \frac{1}{2}I_3(\psi + \phi \cos\theta)^2 - U(\phi, \theta)</math>; see §35, Problem 1. The Routhian is</p>
+</div>
+<div data-bbox="257 125 740 155" data-label="Equation-Block">
+<math display="block">R = p_\psi \psi - L = \frac{p_\psi^2}{2I_3} - p_\psi \phi \cos\theta - \frac{1}{2}I'_1(\theta^2 + \phi^2 \sin^2\theta) + U(\phi, \theta);</math>
+</div>
+<div data-bbox="137 157 516 172" data-label="Text">
+<p>the first term is a constant and may be omitted.</p>
+</div>
+<div data-bbox="140 180 369 198" data-label="Section-Header">
+<h4>§42. Poisson brackets</h4>
+</div>
+<div data-bbox="139 201 858 236" data-label="Text">
+<p>Let <math>f(p, q, t)</math> be some function of co-ordinates, momenta and time. Its total time derivative is</p>
+</div>
+<div data-bbox="332 240 645 285" data-label="Equation-Block">
+<math display="block">\frac{df}{dt} = \frac{\partial f}{\partial t} + \sum_k \left( \frac{\partial f}{\partial q_k} \dot{q}_k + \frac{\partial f}{\partial p_k} \dot{p}_k \right).</math>
+</div>
+<div data-bbox="139 288 858 324" data-label="Text">
+<p>Substitution of the values of <math>\dot{q}_k</math> and <math>\dot{p}_k</math> given by Hamilton's equations (40.4) leads to the expression</p>
+</div>
+<div data-bbox="391 321 859 340" data-label="Equation-Block">
+<math display="block">df/dt = \partial f / \partial t + [H, f], \quad (42.1)</math>
+</div>
+<div data-bbox="138 343 201 359" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="310 343 859 387" data-label="Equation-Block">
+<math display="block">[H, f] \equiv \sum_k \left( \frac{\partial H}{\partial p_k} \frac{\partial f}{\partial q_k} - \frac{\partial H}{\partial q_k} \frac{\partial f}{\partial p_k} \right). \quad (42.2)</math>
+</div>
+<div data-bbox="139 391 793 409" data-label="Text">
+<p>This expression is called the <i>Poisson bracket</i> of the quantities <math>H</math> and <math>f</math>.</p>
+</div>
+<div data-bbox="139 409 859 479" data-label="Text">
+<p>Those functions of the dynamical variables which remain constant during the motion of the system are, as we know, called <i>integrals of the motion</i>. We see from (42.1) that the condition for the quantity <math>f</math> to be an integral of the motion (<math>df/dt = 0</math>) can be written</p>
+</div>
+<div data-bbox="408 484 859 502" data-label="Equation-Block">
+<math display="block">\partial f / \partial t + [H, f] = 0. \quad (42.3)</math>
+</div>
+<div data-bbox="139 507 859 525" data-label="Text">
+<p>If the integral of the motion is not explicitly dependent on the time, then</p>
+</div>
+<div data-bbox="440 530 859 549" data-label="Equation-Block">
+<math display="block">[H, f] = 0, \quad (42.4)</math>
+</div>
+<div data-bbox="139 554 859 571" data-label="Text">
+<p>i.e. the Poisson bracket of the integral and the Hamiltonian must be zero.</p>
+</div>
+<div data-bbox="139 571 859 606" data-label="Text">
+<p>For any two quantities <math>f</math> and <math>g</math>, the Poisson bracket is defined analogously to (42.2):</p>
+</div>
+<div data-bbox="315 599 859 643" data-label="Equation-Block">
+<math display="block">[f, g] \equiv \sum_k \left( \frac{\partial f}{\partial p_k} \frac{\partial g}{\partial q_k} - \frac{\partial f}{\partial q_k} \frac{\partial g}{\partial p_k} \right). \quad (42.5)</math>
+</div>
+<div data-bbox="139 646 859 681" data-label="Text">
+<p>The Poisson bracket has the following properties, which are easily derived from its definition.</p>
+</div>
+<div data-bbox="139 682 859 717" data-label="Text">
+<p>If the two functions are interchanged, the bracket changes sign; if one of the functions is a constant <math>c</math>, the bracket is zero:</p>
+</div>
+<div data-bbox="410 720 859 738" data-label="Equation-Block">
+<math display="block">[f, g] = -[g, f], \quad (42.6)</math>
+</div>
+<div data-bbox="410 743 859 761" data-label="Equation-Block">
+<math display="block">[f, c] = 0. \quad (42.7)</math>
+</div>
+<div data-bbox="141 765 187 780" data-label="Text">
+<p>Also</p>
+</div>
+<div data-bbox="345 763 859 781" data-label="Equation-Block">
+<math display="block">[f_1 + f_2, g] = [f_1, g] + [f_2, g], \quad (42.8)</math>
+</div>
+<div data-bbox="345 786 859 805" data-label="Equation-Block">
+<math display="block">[f_1 f_2, g] = f_1 [f_2, g] + f_2 [f_1, g]. \quad (42.9)</math>
+</div>
+<div data-bbox="141 809 795 828" data-label="Text">
+<p>Taking the partial derivative of (42.5) with respect to time, we obtain</p>
+</div>
+<div data-bbox="360 833 859 871" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t} [f, g] = \left[ \frac{\partial f}{\partial t}, g \right] + \left[ f, \frac{\partial g}{\partial t} \right]. \quad (42.10)</math>
+</div>

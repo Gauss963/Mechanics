@@ -1,0 +1,54 @@
+<div data-bbox="138 61 177 78" data-label="Page-Header">
+<p>118</p>
+</div>
+<div data-bbox="384 61 608 80" data-label="Page-Header">
+<p><i>Motion of a Rigid Body</i></p>
+</div>
+<div data-bbox="816 61 857 80" data-label="Page-Header">
+<p>§37</p>
+</div>
+<div data-bbox="136 96 858 167" data-label="Text">
+<p>is stable, in the sense that, if the top is made to deviate slightly from such a state, the resulting motion is close to the original one. A rotation about the <math>x_2</math>-axis, however, is unstable: a small deviation is sufficient to give rise to a motion which takes the top to positions far from its original one.</p>
+</div>
+<div data-bbox="136 166 858 238" data-label="Text">
+<p>To determine the time dependence of the components of <math>\boldsymbol{\Omega}</math> (or of the components of <math>\mathbf{M}</math>, which are proportional to those of <math>\boldsymbol{\Omega}</math>) we use Euler's equations (36.5). We express <math>\Omega_1</math> and <math>\Omega_3</math> in terms of <math>\Omega_2</math> by means of equations (37.2) and (37.3):</p>
+</div>
+<div data-bbox="282 238 857 281" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Omega_1^2 &amp;= [(2EI_3 - M^2) - I_2(I_3 - I_2)\Omega_2^2]/I_1(I_3 - I_1), \\ \Omega_3^2 &amp;= [(M^2 - 2EI_1) - I_2(I_2 - I_1)\Omega_2^2]/I_3(I_3 - I_1), \end{aligned} \quad (37.6)</math>
+</div>
+<div data-bbox="136 288 651 307" data-label="Text">
+<p>and substitute in the second equation (36.5), obtaining</p>
+</div>
+<div data-bbox="252 311 857 371" data-label="Equation-Block">
+<math display="block">\begin{aligned} d\Omega_2/dt &amp;= (I_3 - I_1)\Omega_1\Omega_3/I_2 \\ &amp;= \sqrt{[(2EI_3 - M^2) - I_2(I_3 - I_2)\Omega_2^2]} \times \\ &amp;\quad \times [(M^2 - 2EI_1) - I_2(I_2 - I_1)\Omega_2^2]/I_2\sqrt{(I_1I_3)}. \end{aligned} \quad (37.7)</math>
+</div>
+<div data-bbox="136 375 858 446" data-label="Text">
+<p>Integration of this equation gives the function <math>t(\Omega_2)</math> as an elliptic integral. In reducing it to a standard form we shall suppose for definiteness that <math>M^2 &gt; 2EI_2</math>; if this inequality is reversed, the suffixes 1 and 3 are interchanged in the following formulae. Using instead of <math>t</math> and <math>\Omega_2</math> the new variables</p>
+</div>
+<div data-bbox="314 451 857 493" data-label="Equation-Block">
+<math display="block">\begin{aligned} \tau &amp;\doteq t\sqrt{(I_3 - I_2)(M^2 - 2EI_1)/I_1I_2I_3}, \\ s &amp;= \Omega_2\sqrt{[I_2(I_3 - I_2)/(2EI_3 - M^2)]}, \end{aligned} \quad (37.8)</math>
+</div>
+<div data-bbox="136 496 553 516" data-label="Text">
+<p>and defining a positive parameter <math>k^2 &lt; 1</math> by</p>
+</div>
+<div data-bbox="280 520 857 540" data-label="Equation-Block">
+<math display="block">k^2 = (I_2 - I_1)(2EI_3 - M^2)/(I_3 - I_2)(M^2 - 2EI_1), \quad (37.9)</math>
+</div>
+<div data-bbox="136 540 234 556" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="354 561 596 616" data-label="Equation-Block">
+<math display="block">\tau = \int_0^s \frac{ds}{\sqrt{[(1-s^2)(1-k^2s^2)]}},</math>
+</div>
+<div data-bbox="136 620 858 707" data-label="Text">
+<p>the origin of time being taken at an instant when <math>\Omega_2 = 0</math>. When this integral is inverted we have a Jacobian elliptic function <math>s = \sin \tau</math>, and this gives <math>\Omega_2</math> as a function of time; <math>\Omega_1(t)</math> and <math>\Omega_3(t)</math> are algebraic functions of <math>\Omega_2(t)</math> given by (37.6). Using the definitions <math>cn \tau = \sqrt{(1-sn^2\tau)}</math>, <math>dn \tau = \sqrt{(1-k^2sn^2\tau)}</math>, we find</p>
+</div>
+<div data-bbox="320 710 857 775" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Omega_1 &amp;= \sqrt{[(2EI_3 - M^2)/I_1(I_3 - I_1)]} cn \tau, \\ \Omega_2 &amp;= \sqrt{[(2EI_3 - M^2)/I_2(I_3 - I_2)]} sn \tau, \\ \Omega_3 &amp;= \sqrt{[(M^2 - 2EI_1)/I_3(I_3 - I_1)]} dn \tau. \end{aligned} \quad (37.10)</math>
+</div>
+<div data-bbox="136 778 858 815" data-label="Text">
+<p>These are periodic functions, and their period in the variable <math>\tau</math> is <math>4K</math>, where <math>K</math> is a complete elliptic integral of the first kind:</p>
+</div>
+<div data-bbox="255 817 857 875" data-label="Equation-Block">
+<math display="block">K = \int_0^1 \frac{ds}{\sqrt{[(1-s^2)(1-k^2s^2)]}} = \int_0^{\frac{1}{2}\pi} \frac{du}{\sqrt{(1-k^2sin^2u)}}. \quad (37.11)</math>
+</div>

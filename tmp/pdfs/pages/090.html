@@ -1,0 +1,72 @@
+<div data-bbox="135 61 174 79" data-label="Page-Header">
+<p>§22</p>
+</div>
+<div data-bbox="408 61 579 78" data-label="Page-Header">
+<p><i>Forced oscillations</i></p>
+</div>
+<div data-bbox="826 61 856 78" data-label="Page-Header">
+<p>61</p>
+</div>
+<div data-bbox="151 96 684 111" data-label="Text">
+<p>SOLUTION. In this case the extension of the spring is (if <math>\phi \ll 1</math>)</p>
+</div>
+<div data-bbox="277 117 702 133" data-label="Equation-Block">
+<math display="block">\delta l = \sqrt{[r^2 + (l+r)^2 - 2r(l+r) \cos \phi] - l \approx r(l+r)\phi^2/2l}.</math>
+</div>
+<div data-bbox="133 140 834 156" data-label="Text">
+<p>The kinetic energy is <math>T = \frac{1}{2}mr^2\phi^2</math>, and the frequency is therefore <math>\omega = \sqrt{[F(r+l)/mrl]}</math>.</p>
+</div>
+<div data-bbox="133 162 856 190" data-label="Text">
+<p>PROBLEM 5. Find the frequency of oscillations of the pendulum shown in Fig. 2 (§5), whose point of support carries a mass <math>m_1</math> and is free to move horizontally.</p>
+</div>
+<div data-bbox="151 198 687 213" data-label="Text">
+<p>SOLUTION. For <math>\phi \ll 1</math> the formula derived in §14, Problem 3, gives</p>
+</div>
+<div data-bbox="321 215 668 230" data-label="Equation-Block">
+<math display="block">T = \frac{1}{2}m_1m_2l^2\phi^2/(m_1+m_2), \quad U = \frac{1}{2}m_2gl\phi^2.</math>
+</div>
+<div data-bbox="133 229 190 243" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="400 242 590 257" data-label="Equation-Block">
+<math display="block">\omega = \sqrt{[g(m_1+m_2)/m_1l]}.</math>
+</div>
+<div data-bbox="133 264 856 292" data-label="Text">
+<p>PROBLEM 6. Determine the form of a curve such that the frequency of oscillations of a particle on it under the force of gravity is independent of the amplitude.</p>
+</div>
+<div data-bbox="133 298 858 353" data-label="Text">
+<p>SOLUTION. The curve satisfying the given condition is one for which the potential energy of a particle moving on it is <math>U = \frac{1}{2}ks^2</math>, where <math>s</math> is the length of the arc from the position of equilibrium. The kinetic energy <math>T = \frac{1}{2}ms^2</math>, where <math>m</math> is the mass of the particle, and the frequency is then <math>\omega = \sqrt{(k/m)}</math> whatever the initial value of <math>s</math>.</p>
+</div>
+<div data-bbox="133 351 856 379" data-label="Text">
+<p>In a gravitational field <math>U = mgy</math>, where <math>y</math> is the vertical co-ordinate. Hence we have <math>\frac{1}{2}ks^2 = mgy</math> or <math>y = \omega^2 s^2/2g</math>. But <math>ds^2 = dx^2 + dy^2</math>, whence</p>
+</div>
+<div data-bbox="298 382 695 400" data-label="Equation-Block">
+<math display="block">x = \int \sqrt{[(ds/dy)^2 - 1]} dy = \int \sqrt{[(g/2\omega^2 y) - 1]} dy.</math>
+</div>
+<div data-bbox="133 403 856 444" data-label="Text">
+<p>The integration is conveniently effected by means of the substitution <math>y = g(1 - \cos \xi)/4\omega^2</math>, which yields <math>x = g(\xi + \sin \xi)/4\omega^2</math>. These two equations give, in parametric form, the equation of the required curve, which is a cycloid.</p>
+</div>
+<div data-bbox="137 460 393 478" data-label="Section-Header">
+<p><b>§22. Forced oscillations</b></p>
+</div>
+<div data-bbox="135 482 858 569" data-label="Text">
+<p>Let us now consider oscillations of a system on which a variable external force acts. These are called <i>forced</i> oscillations, whereas those discussed in §21 are <i>free</i> oscillations. Since the oscillations are again supposed small, it is implied that the external field is weak, because otherwise it could cause the displacement <math>x</math> to take too large values.</p>
+</div>
+<div data-bbox="135 569 858 743" data-label="Text">
+<p>The system now has, besides the potential energy <math>\frac{1}{2}kx^2</math>, the additional potential energy <math>U_e(x, t)</math> resulting from the external field. Expanding this additional term as a series of powers of the small quantity <math>x</math>, we have <math>U_e(x, t) \cong U_e(0, t) + x[\partial U_e/\partial x]_{x=0}</math>. The first term is a function of time only, and may therefore be omitted from the Lagrangian, as being the total time derivative of another function of time. In the second term <math>-[\partial U_e/\partial x]_{x=0}</math> is the external "force" acting on the system in the equilibrium position, and is a given function of time, which we denote by <math>F(t)</math>. Thus the potential energy involves a further term <math>-xF(t)</math>, and the Lagrangian of the system is</p>
+</div>
+<div data-bbox="377 750 860 768" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2}m\ddot{x}^2 - \frac{1}{2}kx^2 + xF(t). \quad (22.1)</math>
+</div>
+<div data-bbox="158 776 738 794" data-label="Text">
+<p>The corresponding equation of motion is <math>m\ddot{x} + kx = F(t)</math> or</p>
+</div>
+<div data-bbox="408 800 860 817" data-label="Equation-Block">
+<math display="block">\ddot{x} + \omega^2 x = F(t)/m, \quad (22.2)</math>
+</div>
+<div data-bbox="137 826 856 843" data-label="Text">
+<p>where we have again introduced the frequency <math>\omega</math> of the free oscillations.</p>
+</div>
+<div data-bbox="137 843 858 878" data-label="Text">
+<p>The general solution of this inhomogeneous linear differential equation with constant coefficients is <math>x = x_0 + x_1</math>, where <math>x_0</math> is the general solution of</p>
+</div>

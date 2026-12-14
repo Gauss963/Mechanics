@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+% Hyperbolic trajectory with two asymptotes.
+\coordinate(O)at(-.72,-.87);
+\draw[guide](-2,0)--(5.3,0) (-2,-.87)--(5.3,-.87) (0,0)--(-.68,4.65);
+\draw[track,domain=-1.8:1.8,samples=101,smooth,variable=\t]plot({.77*exp(\t)-.115*exp(-\t)},{.79*exp(-\t)});
+\draw[track,<-,domain=1.16:1.33,samples=9,smooth,variable=\t]plot({.77*exp(\t)-.115*exp(-\t)},{.79*exp(-\t)});
+\draw[guide](O)node[below]{$O$}--(.655,.79)node[above right]{$A$};
+\draw[ang](-.12,-.87)arc(0:50:.6);
+\node[AngleInk]at(.14,-.54){$\phi_0$};
+\draw[ang](-.79,0)arc(180:98.3:.79);
+\node[AngleInk]at(140:1.09){$\chi$};
+\draw[dim](3.04,-.87)--node[right]{$\rho$}(3.04,0);
+\end{tikzpicture}

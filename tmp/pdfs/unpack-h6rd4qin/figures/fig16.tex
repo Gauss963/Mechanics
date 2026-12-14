@@ -1,0 +1,26 @@
+\begin{tikzpicture}[mechanics]
+\foreach \x/\a/\sub/\case in {0/-1.22/a/<,6.65/-3.45/b/>}{
+\begin{scope}[xshift=\x cm]
+\coordinate(A)at(\a,0);\coordinate(B)at(2.25,0);\coordinate(C)at(62:2.25);
+\draw[Guide](0,0)circle(2.25);
+\draw[guide](-2.25,0)--(A) (0,0)--(C);
+\draw[alt](A)node[below]{$A$}--(B)node[right]{$B$};
+\node[below]at(0,0){$O$};
+\draw[track,->](A)--node[above]{$\mathbf p'_1$}(C)node[above]{$C$};
+\draw[vec](C)--node[pos=.36,below left]{$\mathbf p'_2$}(B);
+\draw[ang](.48,0)arc(0:62:.48);\node[AngleInk]at(29:.74){$\chi$};
+\pgfmathsetmacro{\an}{atan2(2.25*sin(62),2.25*cos(62)-\a)}
+\draw[ang]($(A)+(.45,0)$)arc(0:\an:.45);
+\node[AngleInk]at($(A)+(\an/2:.83)$){$\theta_1$};
+\draw[ang](1.77,0)arc(180:121:.48);
+\node[AngleInk]at(1.5,.24){$\theta_2$};
+\ifdim\a pt<-2pt
+\pgfmathsetmacro{\ta}{asin(-2.25/\a)}
+\draw[guide](A)--(90+\ta:2.25)--(0,0);
+\draw[ang]($(A)+(1.02,0)$)arc(0:\ta:1.02);
+\node[AngleInk,above left]at($(A)+(\ta:1.34)$){$\theta_{\max}$};
+\fi
+\node at(0,-2.64){(\sub) $m_1\case m_2$};
+\end{scope}}
+\node at(3.27,-3.28){$\overrightarrow{AB}=\mathbf p_1,\qquad AO/OB=m_1/m_2$};
+\end{tikzpicture}

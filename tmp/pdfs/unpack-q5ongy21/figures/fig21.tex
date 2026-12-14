@@ -1,0 +1,22 @@
+\begin{tikzpicture}[mechanics]
+% Incidence 39 degrees, refraction 26.5 degrees at each face.
+\coordinate(A)at(39:2);\coordinate(B)at(166:2);
+\draw[track](0,0)circle(2);
+\draw[guide](0,0)--(5.35,0) (0,0)--(39:3.61) (0,0)--(166:3.64);
+\draw[guide](0,0)--(102.5:{2*cos(63.5)});
+\draw[alt](0,0)--node[above left]{$a$}(219:2);
+\draw[vec](5.35,0|-A)--(A);
+\draw[BodyBlue,thick,->](A)--(B);
+\draw[vec](B)--++(205:1.83);
+\draw[dim](4.3,0)--node[right]{$\rho$}(4.3,0|-A);
+\draw[ang](.44,0)arc(0:102.5:.44);
+\node[AngleInk]at(72:.73){$\phi_0$};
+\draw[ang]($(A)+(.82,0)$)arc(0:39:.82);
+\node[AngleInk]at($(A)+(19:1.17)$){$\alpha$};
+\draw[ang]($(A)+(219:.51)$)arc(219:192.5:.51);
+\node[AngleInk]at($(A)+(206:.99)$){$\beta$};
+\draw[ang]($(B)+(166:.7)$)arc(166:205:.7);
+\node[AngleInk]at($(B)+(185.5:1.05)$){$\alpha$};
+\draw[ang]($(B)+(346:.65)$)arc(346:372.5:.65);
+\node[AngleInk]at($(B)+(359:1.07)$){$\beta$};
+\end{tikzpicture}

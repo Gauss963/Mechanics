@@ -1,0 +1,51 @@
+<div data-bbox="142 61 180 79" data-label="Page-Header">§42</div>
+<div data-bbox="423 61 574 78" data-label="Page-Header">Poisson brackets</div>
+<div data-bbox="820 61 860 78" data-label="Page-Header">137</div>
+<div data-bbox="294 94 700 140" data-label="Equation-Block">
+<math display="block">D_1 D_2 - D_2 D_1 = \sum_{k,l} \left( \xi_k \frac{\partial \eta_l}{\partial x_k} - \eta_k \frac{\partial \xi_l}{\partial x_k} \right) \frac{\partial}{\partial x_l},</math>
+</div>
+<div data-bbox="139 147 860 218" data-label="Text">
+<p>is again an operator involving only single differentiations. Thus the terms in the second derivatives of <math>f</math> on the left-hand side of equation (42.14) cancel and, since the same is of course true of <math>g</math> and <math>h</math>, the whole expression is identically zero.</p>
+</div>
+<div data-bbox="139 218 860 269" data-label="Text">
+<p>An important property of the Poisson bracket is that, if <math>f</math> and <math>g</math> are two integrals of the motion, their Poisson bracket is likewise an integral of the motion:</p>
+</div>
+<div data-bbox="411 272 859 291" data-label="Equation-Block">
+<math display="block">[f, g] = \text{constant.} \quad (42.15)</math>
+</div>
+<div data-bbox="139 298 859 334" data-label="Text">
+<p>This is <i>Poisson's theorem</i>. The proof is very simple if <math>f</math> and <math>g</math> do not depend explicitly on the time. Putting <math>h = H</math> in Jacobi's identity, we obtain</p>
+</div>
+<div data-bbox="308 339 674 358" data-label="Equation-Block">
+<math display="block">[H, [f, g]] + [f, [g, H]] + [g, [H, f]] = 0.</math>
+</div>
+<div data-bbox="139 362 859 397" data-label="Text">
+<p>Hence, if <math>[H, g] = 0</math> and <math>[H, f] = 0</math>, then <math>[H, [f, g]] = 0</math>, which is the required result.</p>
+</div>
+<div data-bbox="139 397 860 433" data-label="Text">
+<p>If the integrals <math>f</math> and <math>g</math> of the motion are explicitly time-dependent, we put, from (42.1),</p>
+</div>
+<div data-bbox="348 430 652 468" data-label="Equation-Block">
+<math display="block">\frac{d}{dt}[f, g] = \frac{\partial}{\partial t}[f, g] + [H, [f, g]].</math>
+</div>
+<div data-bbox="139 475 859 510" data-label="Text">
+<p>Using formula (42.10) and expressing the bracket <math>[H, [f, g]]</math> in terms of two others by means of Jacobi's identity, we find</p>
+</div>
+<div data-bbox="229 517 860 651" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{d}{dt}[f, g] &amp;= \left[ \frac{\partial f}{\partial t}, g \right] + \left[ f, \frac{\partial g}{\partial t} \right] - [f, [g, H]] - [g, [H, f]] \\ &amp;= \left[ \frac{\partial f}{\partial t} + [H, f], g \right] + \left[ f, \frac{\partial g}{\partial t} + [H, g] \right] \\ &amp;= \left[ \frac{df}{dt}, g \right] + \left[ f, \frac{dg}{dt} \right], \end{aligned} \quad (42.16)</math>
+</div>
+<div data-bbox="139 655 542 672" data-label="Text">
+<p>which evidently proves Poisson's theorem.</p>
+</div>
+<div data-bbox="139 672 860 777" data-label="Text">
+<p>Of course, Poisson's theorem does not always supply further integrals of the motion, since there are only <math>2s - 1</math> of these (<math>s</math> being the number of degrees of freedom). In some cases the result is trivial, the Poisson bracket being a constant. In other cases the integral obtained is simply a function of the original integrals <math>f</math> and <math>g</math>. If neither of these two possibilities occurs, however, then the Poisson bracket is a further integral of the motion.</p>
+</div>
+<div data-bbox="435 789 559 803" data-label="Section-Header">
+<h4>PROBLEMS</h4>
+</div>
+<div data-bbox="137 807 860 836" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the Poisson brackets formed from the Cartesian components of the momentum <math>\mathbf{p}</math> and the angular momentum <math>\mathbf{M} = \mathbf{r} \times \mathbf{p}</math> of a particle.</p>
+</div>
+<div data-bbox="137 837 859 879" data-label="Text">
+<p><b>SOLUTION.</b> Formula (42.12) gives <math>[M_x, p_y] = -\partial M_x / \partial y = -\partial(yp_x - xp_y) / \partial y = -p_x</math>, and similarly <math>[M_x, p_x] = 0</math>, <math>[M_x, p_z] = p_y</math>. The remaining brackets are obtained by cyclically permuting the suffixes <math>x, y, z</math>.</p>
+</div>

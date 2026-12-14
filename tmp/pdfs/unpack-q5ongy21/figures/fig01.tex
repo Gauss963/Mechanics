@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\coordinate (A) at (-64:2.3);
+\draw[section hatch](-.32,0) rectangle (.32,.12);
+\draw[guide](0,0)--(2.25,0)node[right]{$x$} (0,0)--(0,-4.1)node[below]{$y$} (A)--++(0,-1.7);
+\draw[track](0,0)--node[right=2pt]{$l_1$}(A)node[pt,label=right:$m_1$]{}--node[above right]{$l_2$}++(-44:2.65)node[pt,label=right:$m_2$]{};
+\draw[ang](0,-.78)arc(-90:-64:.78);
+\node[AngleInk] at(-77:1.23){$\phi_1$};
+\draw[ang]($(A)+(0,-.64)$)arc(-90:-44:.64);
+\node[AngleInk] at($(A)+(-67:1.06)$){$\phi_2$};
+\end{tikzpicture}

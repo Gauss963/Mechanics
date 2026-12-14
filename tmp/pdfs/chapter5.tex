@@ -1,0 +1,852 @@
+% Source PDF 87
+\chapter{Small Oscillations}
+\origpage{58}%
+\section{Free oscillations in one dimension}
+
+A VERY common form of motion of mechanical systems is what are called \emph{small oscillations} of a system about a position of stable equilibrium. We shall consider first of all the simplest case, that of a system with only one degree of freedom.
+
+Stable equilibrium corresponds to a position of the system in which its potential energy $U(q)$ is a minimum. A movement away from this position results in the setting up of a force $-\dd U/\dd q$ which tends to return the system to equilibrium. Let the equilibrium value of the generalised co-ordinate $q$ be $q_0$. For small deviations from the equilibrium position, it is sufficient to retain the first non-vanishing term in the expansion of the difference $U(q) - U(q_0)$ in powers of $q - q_0$. In general this is the second-order term: $U(q) - U(q_0) \cong \frac{1}{2}k(q - q_0)^2$, where $k$ is a positive coefficient, the value of the second derivative $U''(q)$ for $q = q_0$. We shall measure the potential energy from its minimum value, i.e.~put $U(q_0) = 0$, and use the symbol
+\[x = q - q_0\tag{21.1}\]
+for the deviation of the co-ordinate from its equilibrium value. Thus
+\[U(x) = \frac{1}{2}kx^2.\tag{21.2}\]
+The kinetic energy of a system with one degree of freedom is in general of the form $\frac{1}{2}a(q)\dot{q}^2 = \frac{1}{2}a(q)\ddot{x}^2$. In the same approximation, it is sufficient to replace the function $a(q)$ by its value at $q = q_0$. Putting for brevity $\dot{a}(q_0) = m$, we have the following expression for the Lagrangian of a system executing small oscillations in one dimension:\fn{It should be noticed that $m$ is the mass only if $x$ is the Cartesian co-ordinate.}
+\[L = \frac{1}{2}m\dot{x}^2 - \frac{1}{2}kx^2.\tag{21.3}\]
+The corresponding equation of motion is
+\[m\ddot{x} + kx = 0,\tag{21.4}\]
+or
+\[\ddot{x} + \omega^2x = 0,\tag{21.5}\]
+where
+\[\omega = \sqrt{(k/m)}.\tag{21.6}\]\fn{Such a system is often called a \emph{one-dimensional oscillator}.}
+
+% Source PDF 88
+\origpage{59}%
+Two independent solutions of the linear differential equation (21.5) are $\cos \omega t$ and $\sin \omega t$, and its general solution is therefore
+\[x = c_1 \cos \omega t + c_2 \sin \omega t.\tag{21.7}\]
+This expression can also be written
+\[x = a \cos(\omega t + \alpha).\tag{21.8}\]
+Since $\cos(\omega t + \alpha) = \cos \omega t \cos \alpha - \sin \omega t \sin \alpha$, a comparison with (21.7) shows that the arbitrary constants $a$ and $\alpha$ are related to $c_1$ and $c_2$ by
+\[a = \sqrt{c_1^2 + c_2^2}, \quad \tan \alpha = -c_2/c_1.\tag{21.9}\]
+Thus, near a position of stable equilibrium, a system executes harmonic oscillations. The coefficient $a$ of the periodic factor in (21.8) is called the \emph{amplitude} of the oscillations, and the argument of the cosine is their \emph{phase}; $\alpha$ is the initial value of the phase, and evidently depends on the choice of the origin of time. The quantity $\omega$ is called the \emph{angular frequency} of the oscillations; in theoretical physics, however, it is usually called simply the \emph{frequency}, and we shall use this name henceforward.
+
+The frequency is a fundamental characteristic of the oscillations, and is independent of the initial conditions of the motion. According to formula (21.6) it is entirely determined by the properties of the mechanical system itself. It should be emphasised, however, that this property of the frequency depends on the assumption that the oscillations are small, and ceases to hold in higher approximations. Mathematically, it depends on the fact that the potential energy is a quadratic function of the co-ordinate.\fn{It therefore does not hold good if the function $U(x)$ has at $x = 0$ a minimum of higher order, i.e.~$U \sim x^n$ with $n > 2$; see \S{}11, Problem 2(a).}
+
+The energy of a system executing small oscillations is $E = \frac{1}{2}mx^2 + \frac{1}{2}kx^2 = \frac{1}{2}m(\dot{x}^2 + \omega^2 x^2)$ or, substituting (21.8),
+\[E = \frac{1}{2}m\omega^2 a^2.\tag{21.10}\]
+It is proportional to the square of the amplitude.
+
+The time dependence of the co-ordinate of an oscillating system is often conveniently represented as the real part of a complex expression:
+\[x = \text{re} [A \exp(i\omega t)],\tag{21.11}\]
+where $A$ is a complex constant; putting
+\[A = a \exp(i\alpha),\tag{21.12}\]
+we return to the expression (21.8). The constant $A$ is called the \emph{complex amplitude}; its modulus is the ordinary amplitude, and its argument is the initial phase.
+
+The use of exponential factors is mathematically simpler than that of trigonometrical ones because they are unchanged in form by differentiation.
+
+% Source PDF 89
+\origpage{60}%
+So long as all the operations concerned are linear (addition, multiplication by constants, differentiation, integration), we may omit the sign re throughout and take the real part of the final result.
+
+\problems
+
+\problem Express the amplitude and initial phase of the oscillations in terms of the initial co-ordinate $x_0$ and velocity $v_0$.
+
+\solution $a = \sqrt{(x_0^2 + v_0^2/\omega^2)}$, $\tan \alpha = -v_0/\omega x_0$.
+
+\problem Find the ratio of frequencies $\omega$ and $\omega'$ of the oscillations of two diatomic molecules consisting of atoms of different isotopes, the masses of the atoms being $m_1$, $m_2$ and $m_1'$, $m_2'$.
+
+\solution Since the atoms of the isotopes interact in the same way, we have $k = k'$. The coefficients $m$ in the kinetic energies of the molecules are their reduced masses. According to (21.6) we therefore have
+\[\frac{\omega'}{\omega} = \sqrt{\frac{m_1 m_2 (m_1' + m_2')}{m_1' m_2' (m_1 + m_2)}}.\]
+\problem Find the frequency of oscillations of a particle of mass $m$ which is free to move along a line and is attached to a spring whose other end is fixed at a point $A$ (Fig.~22) at a distance $l$ from the line. A force $F$ is required to extend the spring to length $l$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig22}
+  \caption{}\label{fig:22}
+\end{figure}
+
+\solution The potential energy of the spring is (to within higher-order terms) equal to the force $F$ multiplied by the extension $\delta l$ of the spring. For $x \ll l$ we have $\delta l = \sqrt{(l^2 + x^2)} - l = x^2/2l$, so that $U = Fx^2/2l$. Since the kinetic energy is $\frac{1}{2}mx^2$, we have $\omega = \sqrt{F/ml}$.
+
+\problem The same as Problem 3, but for a particle of mass $m$ moving on a circle of radius $r$ (Fig.~23).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig23}
+  \caption{}\label{fig:23}
+\end{figure}
+
+% Source PDF 90
+\origpage{61}%
+\solution In this case the extension of the spring is (if $\phi \ll 1$)
+\[\delta l = \sqrt{[r^2 + (l+r)^2 - 2r(l+r) \cos \phi] - l \approx r(l+r)\phi^2/2l}.\]
+The kinetic energy is $T = \frac{1}{2}mr^2\phi^2$, and the frequency is therefore $\omega = \sqrt{[F(r+l)/mrl]}$.
+
+\problem Find the frequency of oscillations of the pendulum shown in Fig.~2 (\S{}5), whose point of support carries a mass $m_1$ and is free to move horizontally.
+
+\solution For $\phi \ll 1$ the formula derived in \S{}14, Problem 3, gives
+\[T = \frac{1}{2}m_1m_2l^2\phi^2/(m_1+m_2), \quad U = \frac{1}{2}m_2gl\phi^2.\]
+Hence
+\[\omega = \sqrt{[g(m_1+m_2)/m_1l]}.\]
+\problem Determine the form of a curve such that the frequency of oscillations of a particle on it under the force of gravity is independent of the amplitude.
+
+\solution The curve satisfying the given condition is one for which the potential energy of a particle moving on it is $U = \frac{1}{2}ks^2$, where $s$ is the length of the arc from the position of equilibrium. The kinetic energy $T = \frac{1}{2}ms^2$, where $m$ is the mass of the particle, and the frequency is then $\omega = \sqrt{(k/m)}$ whatever the initial value of $s$.
+
+In a gravitational field $U = mgy$, where $y$ is the vertical co-ordinate. Hence we have $\frac{1}{2}ks^2 = mgy$ or $y = \omega^2 s^2/2g$. But $\dd s^2 = \dd x^2 + \dd y^2$, whence
+\[x = \int \sqrt{[(\dd s/\dd y)^2 - 1]} \dd y = \int \sqrt{[(g/2\omega^2 y) - 1]} \dd y.\]
+The integration is conveniently effected by means of the substitution $y = g(1 - \cos \xi)/4\omega^2$, which yields $x = g(\xi + \sin \xi)/4\omega^2$. These two equations give, in parametric form, the equation of the required curve, which is a cycloid.
+
+\section{Forced oscillations}
+
+Let us now consider oscillations of a system on which a variable external force acts. These are called \emph{forced} oscillations, whereas those discussed in \S{}21 are \emph{free} oscillations. Since the oscillations are again supposed small, it is implied that the external field is weak, because otherwise it could cause the displacement $x$ to take too large values.
+
+The system now has, besides the potential energy $\frac{1}{2}kx^2$, the additional potential energy $U_e(x, t)$ resulting from the external field. Expanding this additional term as a series of powers of the small quantity $x$, we have $U_e(x, t) \cong U_e(0, t) + x[\partial U_e/\partial x]_{x=0}$. The first term is a function of time only, and may therefore be omitted from the Lagrangian, as being the total time derivative of another function of time. In the second term $-[\partial U_e/\partial x]_{x=0}$ is the external ``force'' acting on the system in the equilibrium position, and is a given function of time, which we denote by $F(t)$. Thus the potential energy involves a further term $-xF(t)$, and the Lagrangian of the system is
+\[L = \frac{1}{2}m\ddot{x}^2 - \frac{1}{2}kx^2 + xF(t).\tag{22.1}\]
+The corresponding equation of motion is $m\ddot{x} + kx = F(t)$ or
+\[\ddot{x} + \omega^2 x = F(t)/m,\tag{22.2}\]
+where we have again introduced the frequency $\omega$ of the free oscillations.
+
+The general solution of this inhomogeneous linear differential equation with constant coefficients is $x = x_0 + x_1$, where $x_0$ is the general solution of
+% Source PDF 91
+\origpage{62}%
+the corresponding homogeneous equation and $x_1$ is a particular integral of the inhomogeneous equation. In the present case $x_0$ represents the free oscillations discussed in \S{}21.
+
+Let us consider a case of especial interest, where the external force is itself a simple periodic function of time, of some frequency $\gamma$:
+\[F(t) = f \cos(\gamma t + \beta).\tag{22.3}\]
+We seek a particular integral of equation (22.2) in the form $x_1 = b \cos(\gamma t + \beta)$, with the same periodic factor. Substitution in that equation gives $b = f/m(\omega^2 - \gamma^2)$; adding the solution of the homogeneous equation, we obtain the general integral in the form
+\[x = a \cos(\omega t + \alpha) + [f/m(\omega^2 - \gamma^2)] \cos(\gamma t + \beta).\tag{22.4}\]
+The arbitrary constants $a$ and $\alpha$ are found from the initial conditions.
+
+Thus a system under the action of a periodic force executes a motion which is a combination of two oscillations, one with the intrinsic frequency $\omega$ of the system and one with the frequency $\gamma$ of the force.
+
+The solution (22.4) is not valid when \emph{resonance} occurs, i.e.~when the frequency $\gamma$ of the external force is equal to the intrinsic frequency $\omega$ of the system. To find the general solution of the equation of motion in this case, we rewrite (22.4) as
+\[x = a \cos(\omega t + \alpha) + [f/m(\omega^2 - \gamma^2)][\cos(\gamma t + \beta) - \cos(\omega t + \beta)],\]
+where $a$ now has a different value. As $\gamma \rightarrow \omega$, the second term is indeterminate, of the form 0/0. Resolving the indeterminacy by L'Hospital's rule, we have
+\[x = a \cos(\omega t + \alpha) + (f/2m\omega) t \sin(\omega t + \beta).\tag{22.5}\]
+Thus the amplitude of oscillations in resonance increases linearly with the time (until the oscillations are no longer small and the whole theory given above becomes invalid).
+
+Let us also ascertain the nature of small oscillations near resonance, when $\gamma = \omega + \epsilon$ with $\epsilon$ a small quantity. We put the general solution in the complex form
+\[x = A \exp(i\omega t) + B \exp[i(\omega + \epsilon)t] = [A + B \exp(i\epsilon t)] \exp(i\omega t).\tag{22.6}\]
+Since the quantity $A + B \exp(i\epsilon t)$ varies only slightly over the period $2\pi/\omega$ of the factor $\exp(i\omega t)$, the motion near resonance may be regarded as small oscillations of variable amplitude.\fn{The ``constant'' term in the phase of the oscillation also varies.} Denoting this amplitude by $C$, we have $C = |A + B \exp(i\epsilon t)|$. Writing $A$ and $B$ in the form $a \exp(i\alpha)$ and $b \exp(i\beta)$ respectively, we obtain
+\[C^2 = a^2 + b^2 + 2ab \cos(\epsilon t + \beta - \alpha).\tag{22.7}\]
+% Source PDF 92
+\origpage{63}%
+Thus the amplitude varies periodically with frequency $\epsilon$ between the limits $|a-b| \leq C \leq a+b$. This phenomenon is called \emph{beats}.
+
+The equation of motion (22.2) can be integrated in a general form for an arbitrary external force $F(t)$. This is easily done by rewriting the equation as
+\[\frac{\dd}{\dd t}(\dot{x} + i\omega x) - i\omega(\dot{x} + i\omega x) = \frac{1}{m}F(t)\]
+or
+\[\dd \xi/\dd t - i\omega\xi = F(t)/m,\tag{22.8}\]
+where
+\[\xi = \dot{x} + i\omega x\tag{22.9}\]
+is a complex quantity. Equation (22.8) is of the first order. Its solution when the right-hand side is replaced by zero is $\xi = A \exp(i\omega t)$ with constant $A$. As before, we seek a solution of the inhomogeneous equation in the form $\xi = A(t) \exp(i\omega t)$, obtaining for the function $A(t)$ the equation $\dot{A}(t) = F(t) \exp(-i\omega t)/m$. Integration gives the solution of (22.9):
+\[\xi = \exp(i\omega t) \left\{ \int_0^t \frac{1}{m} F(t) \exp(-i\omega t) \dd t + \xi_0 \right\},\tag{22.10}\]
+where the constant of integration $\xi_0$ is the value of $\xi$ at the instant $t = 0$. This is the required general solution; the function $x(t)$ is given by the imaginary part of (22.10), divided by $\omega$.\fn{The force $F(t)$ must, of course, be written in real form.}
+
+The energy of a system executing forced oscillations is naturally not conserved, since the system gains energy from the source of the external field. Let us determine the total energy transmitted to the system during all time, assuming its initial energy to be zero. According to formula (22.10), with the lower limit of integration $-\infty$ instead of zero and with $\xi(-\infty) = 0$, we have for $t \rightarrow \infty$
+\[|\xi(\infty)|^2 = \frac{1}{m^2} \left| \int_{-\infty}^{\infty} F(t) \exp(-i\omega t) \dd t \right|^2.\]
+The energy of the system is
+\[E = \frac{1}{2}m(\dot{x}^2 + \omega^2 x^2) = \frac{1}{2}m|\xi|^2.\tag{22.11}\]
+Substituting $|\xi(\infty)|^2$, we obtain the energy transferred:
+\[E = \frac{1}{2m} \left| \int_{-\infty}^{\infty} F(t) \exp(-i\omega t) \dd t \right|^2;\tag{22.12}\]
+% Source PDF 93
+\origpage{64}%
+it is determined by the squared modulus of the Fourier component of the force $F(t)$ whose frequency is the intrinsic frequency of the system.
+
+In particular, if the external force acts only during a time short in comparison with $1/\omega$, we can put $\exp(-i\omega t) \cong 1$. Then
+\[E = \frac{1}{2m} \left( \int_{-\infty}^{\infty} F(t) \dd t \right)^2.\]
+This result is obvious: it expresses the fact that a force of short duration gives the system a momentum $\int F \dd t$ without bringing about a perceptible displacement.
+
+\problems
+
+\problem Determine the forced oscillations of a system under a force $F(t)$ of the following forms, if at time $t = 0$ the system is at rest in equilibrium ($x = \dot{x} = 0$): (a) $F = F_0$, a constant, (b) $F = at$, (c) $F = F_0 \exp(-\alpha t)$, (d) $F = F_0 \exp(-\alpha t) \cos \beta t$.
+
+\solution (a) $x = (F_0/m\omega^2)(1 - \cos \omega t)$. The action of the constant force results in a displacement of the position of equilibrium about which the oscillations take place.
+\[(b) \quad x = (a/m\omega^3)(\omega t - \sin \omega t).\]
+\[(c) \quad x = [F_0/m(\omega^2 + \alpha^2)][\exp(-\alpha t) - \cos \omega t + (\alpha/\omega) \sin \omega t].\]
+\[(d) \quad x = F_0 \{ -(\omega^2 + \alpha^2 - \beta^2) \cos \omega t + (\alpha/\omega)(\omega^2 + \alpha^2 + \beta^2) \sin \omega t + \exp(-\alpha t) [(\omega^2 + \alpha^2 - \beta^2) \cos \beta t - 2\alpha\beta \sin \beta t] \} / m[(\omega^2 + \alpha^2 - \beta^2)^2 + 4\alpha^2\beta^2].\]
+This last case is conveniently treated by writing the force in the complex form
+\[F = F_0 \exp[(-\alpha + i\beta)t].\]
+\problem Determine the final amplitude for the oscillations of a system under a force which is zero for $t < 0$, $F_0 t/T$ for $0 < t < T$, and $F_0$ for $t > T$ (Fig.~24), if up to time $t = 0$ the system is at rest in equilibrium.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig24}
+  \caption{}\label{fig:24}
+\end{figure}
+
+\solution During the interval $0 < t < T$ the oscillations are determined by the initial condition as $x = (F_0/mT\omega^3)(\omega t - \sin \omega t)$. For $t > T$ we seek a solution in the form
+\[x = c_1 \cos \omega(t - T) + c_2 \sin \omega(t - T) + F_0/m\omega^2.\]
+The continuity of $x$ and $\dot{x}$ at $t = T$ gives $c_1 = -(F_0/mT\omega^3) \sin \omega T$, $c_2 = (F_0/mT\omega^3) \times x(1 - \cos \omega T)$. The amplitude is $a = \sqrt{(c_1^2 + c_2^2)} = (2F_0/mT\omega^3) \sin \frac{1}{2} \omega T$. This is the smaller, the more slowly the force $F_0$ is applied (i.e.~the greater $T$).
+
+\problem The same as Problem 2, but for a constant force $F_0$ which acts for a finite time $T$ (Fig.~25).
+
+% Source PDF 94
+\origpage{65}%
+\solution As in Problem 2, or more simply by using formula (22.10). For $t > T$ we have free oscillations about $x = 0$, and
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig25}
+  \caption{}\label{fig:25}
+\end{figure}
+
+The squared modulus of $\xi$ gives the amplitude from the relation $|\xi|^2 = a^2\omega^2$. The result is
+\[a = (2F_0/m\omega^2) \sin \frac{1}{2}\omega T.\]
+\problem The same as Problem 2, but for a force $F_0t/T$ which acts between $t = 0$ and $t = T$ (Fig.~26).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig26}
+  \caption{}\label{fig:26}
+\end{figure}
+
+\solution By the same method we obtain
+\[a = (F_0/Tm\omega^2) \sqrt{[\omega^2T^2 - 2\omega T \sin \omega T + 2(1 - \cos \omega T)]}.\]
+\problem The same as Problem 2, but for a force $F_0 \sin \omega t$ which acts between $t = 0$ and $t = T \equiv 2\pi/\omega$ (Fig.~27).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig27}
+  \caption{}\label{fig:27}
+\end{figure}
+
+\solution Substituting in (22.10) $F(t) = F_0 \sin \omega t = F_0[\exp(i\omega t) - \exp(-i\omega t)]/2i$ and integrating from 0 to $T$, we obtain $a = F_0\pi/m\omega^2$.
+
+\section{Oscillations of systems with more than one degree of freedom}
+
+The theory of free oscillations of systems with $s$ degrees of freedom is analogous to that given in \S{}21 for the case $s = 1$.
+
+% Source PDF 95
+\origpage{66}%
+Let the potential energy of the system $U$ as a function of the generalised co-ordinates $q_i$ ($i = 1, 2, \dots, s$) have a minimum for $q_i = q_{i0}$. Putting
+\[x_i = q_i - q_{i0}\tag{23.1}\]
+for the small displacements from equilibrium and expanding $U$ as a function of the $x_i$ as far as the quadratic terms, we obtain the potential energy as a positive definite quadratic form
+\[U = \frac{1}{2} \sum_{i,k} k_{ik} x_i x_k,\tag{23.2}\]
+where we again take the minimum value of the potential energy as zero. Since the coefficients $k_{ik}$ and $k_{ki}$ in (23.2) multiply the same quantity $x_i x_k$, it is clear that they may always be considered equal: $k_{ik} = k_{ki}$.
+
+In the kinetic energy, which has the general form $\frac{1}{2} \sum a_{ik}(q) \dot{q}_i \dot{q}_k$ (see (5.5)), we put $q_i = q_{i0}$ in the coefficients $a_{ik}$ and, denoting $a_{ik}(q_0)$ by $m_{ik}$, obtain the kinetic energy as a positive definite quadratic form
+\[\frac{1}{2} \sum_{i,k} m_{ik} \dot{x}_i \dot{x}_k.\tag{23.3}\]
+The coefficients $m_{ik}$ also may always be regarded as symmetrical: $m_{ik} = m_{ki}$. Thus the Lagrangian of a system executing small free oscillations is
+\[L = \frac{1}{2} \sum_{i,k} (m_{ik} \dot{x}_i \dot{x}_k - k_{ik} x_i x_k).\tag{23.4}\]
+Let us now derive the equations of motion. To determine the derivatives involved, we write the total differential of the Lagrangian:
+\[\dd L = \frac{1}{2} \sum_{i,k} (m_{ik} \dot{x}_i \dd \dot{x}_k + m_{ik} \dot{x}_k \dd \dot{x}_i - k_{ik} x_i \dd x_k - k_{ik} x_k \dd x_i).\]
+Since the value of the sum is obviously independent of the naming of the suffixes, we can interchange $i$ and $k$ in the first and third terms in the parentheses. Using the symmetry of $m_{ik}$ and $k_{ik}$, we have
+\[\dd L = \sum (m_{ik} \dot{x}_k \dd \dot{x}_i - k_{ik} x_k \dd x_i).\]
+Hence
+\[\partial L / \partial \dot{x}_i = \sum_k m_{ik} \dot{x}_k, \quad \partial L / \partial x_i = - \sum_k k_{ik} x_k.\]
+Lagrange's equations are therefore
+\[\sum_k m_{ik} \ddot{x}_k + \sum_k k_{ik} x_k = 0 \quad (i = 1, 2, \dots, s);\tag{23.5}\]
+they form a set of $s$ linear homogeneous differential equations with constant coefficients.
+
+As usual, we seek the $s$ unknown functions $x_k(t)$ in the form
+\[x_k = A_k \exp(i\omega t),\tag{23.6}\]
+where $A_k$ are some constants to be determined. Substituting (23.6) in the
+% Source PDF 96
+\origpage{67}%
+equations (23.5) and cancelling $\exp(i\omega t)$, we obtain a set of linear homogeneous algebraic equations to be satisfied by the $A_k$:
+\[\sum_k (-\omega^2 m_{ik} + k_{ik}) A_k = 0.\tag{23.7}\]
+If this system has non-zero solutions, the determinant of the coefficients must vanish:
+\[|k_{ik} - \omega^2 m_{ik}| = 0.\tag{23.8}\]
+This is the \emph{characteristic equation} and is of degree $s$ in $\omega^2$. In general, it has $s$ different real positive roots $\omega_\alpha^2$ ($\alpha = 1, 2, \dots, s$); in particular cases, some of these roots may coincide. The quantities $\omega_\alpha$ thus determined are the \emph{characteristic frequencies} or \emph{eigenfrequencies} of the system.
+
+It is evident from physical arguments that the roots of equation (23.8) are real and positive. For the existence of an imaginary part of $\omega$ would mean the presence, in the time dependence of the co-ordinates $x_k$ (23.6), and so of the velocities $\dot{x}_k$, of an exponentially decreasing or increasing factor. Such a factor is inadmissible, since it would lead to a time variation of the total energy $E = U + T$ of the system, which would therefore not be conserved.
+
+The same result may also be derived mathematically. Multiplying equation (23.7) by $A_i^*$ and summing over $i$, we have $\sum (-\omega^2 m_{ik} + k_{ik}) A_i^* A_k = 0$, whence $\omega^2 = \sum k_{ik} A_i^* A_k / \sum m_{ik} A_i^* A_k$. The quadratic forms in the numerator and denominator of this expression are real, since the coefficients $k_{ik}$ and $m_{ik}$ are real and symmetrical: $(\sum k_{ik} A_i^* A_k)^* = \sum k_{ik} A_i A_k^* = \sum k_{ki} A_i A_k^* = \sum k_{ik} A_k A_i^*$. They are also positive, and therefore $\omega^2$ is positive. \fn{The fact that a quadratic form with the coefficients $k_{ik}$ is positive definite is seen from their definition (23.2) for real values of the variables. If the complex quantities $A_k$ are written explicitly as $a_k + ib_k$, we have, again using the symmetry of $k_{ik}$, $\sum k_{ik} A_i^* A_k = \sum k_{ik} (a_i - ib_i) \times x(a_k + ib_k) = \sum k_{ik} a_i a_k + \sum k_{ik} b_i b_k$, which is the sum of two positive definite forms.}
+
+The frequencies $\omega_\alpha$ having been found, we substitute each of them in equations (23.7) and find the corresponding coefficients $A_k$. If all the roots $\omega_\alpha$ of the characteristic equation are different, the coefficients $A_k$ are proportional to the minors of the determinant (23.8) with $\omega = \omega_\alpha$. Let these minors be $\Delta_{k\alpha}$. A particular solution of the differential equations (23.5) is therefore $x_k = \Delta_{k\alpha} C_\alpha \exp(i\omega_\alpha t)$, where $C_\alpha$ is an arbitrary complex constant.
+
+The general solution is the sum of $s$ particular solutions. Taking the real part, we write
+\[x_k = \text{re} \sum_{\alpha=1}^s \Delta_{k\alpha} C_\alpha \exp(i\omega_\alpha t) \equiv \sum_\alpha \Delta_{k\alpha} \Theta_\alpha,\tag{23.9}\]
+where
+\[\Theta_\alpha = \text{re}[C_\alpha \exp(i\omega_\alpha t)].\tag{23.10}\]
+Thus the time variation of each co-ordinate of the system is a superposition of $s$ simple periodic oscillations $\Theta_1, \Theta_2, \dots, \Theta_s$ with arbitrary amplitudes and phases but definite frequencies.
+
+% Source PDF 97
+\origpage{68}%
+The question naturally arises whether the generalised co-ordinates can be chosen in such a way that each of them executes only one simple oscillation. The form of the general integral (23.9) points to the answer. For, regarding the $s$ equations (23.9) as a set of equations for $s$ unknowns $\Theta_\alpha$, we can express $\Theta_1, \Theta_2, \dots, \Theta_s$ in terms of the co-ordinates $x_1, x_2, \dots, x_s$. The quantities $\Theta_\alpha$ may therefore be regarded as new generalised co-ordinates, called \emph{normal co-ordinates}, and they execute simple periodic oscillations, called \emph{normal oscillations} of the system.
+
+The normal co-ordinates $\Theta_\alpha$ are seen from their definition to satisfy the equations
+\[\dot{\Theta}_\alpha + \omega_\alpha^2 \Theta_\alpha = 0.\tag{23.11}\]
+This means that in normal co-ordinates the equations of motion become $s$ independent equations. The acceleration in each normal co-ordinate depends only on the value of that co-ordinate, and its time dependence is entirely determined by the initial values of the co-ordinate and of the corresponding velocity. In other words, the normal oscillations of the system are completely independent.
+
+It is evident that the Lagrangian expressed in terms of normal co-ordinates is a sum of expressions each of which corresponds to oscillation in one dimension with one of the frequencies $\omega_\alpha$, i.e.~it is of the form
+\[L = \sum_\alpha \frac{1}{2} m_\alpha (\dot{\Theta}_\alpha^2 - \omega_\alpha^2 \Theta_\alpha^2),\tag{23.12}\]
+where the $m_\alpha$ are positive constants. Mathematically, this means that the transformation (23.9) simultaneously puts both quadratic forms---the kinetic energy (23.3) and the potential energy (23.2)---in diagonal form.
+
+The normal co-ordinates are usually chosen so as to make the coefficients of the squared velocities in the Lagrangian equal to one-half. This can be achieved by simply defining new normal co-ordinates $Q_x$ by
+\[Q_\alpha = \sqrt{m_\alpha} \Theta_\alpha.\tag{23.13}\]
+Then
+\[L = \frac{1}{2} \sum_\alpha (Q_\alpha^2 - \omega_\alpha^2 Q_\alpha^2).\]
+The above discussion needs little alteration when some roots of the characteristic equation coincide. The general form (23.9), (23.10) of the integral of the equations of motion remains unchanged, with the same number $s$ of terms, and the only difference is that the coefficients $\Delta_{k\alpha}$ corresponding to multiple roots are not the minors of the determinant, which in this case vanish.\fn{The impossibility of terms in the general integral which contain powers of the time as well as the exponential factors is seen from the same argument as that which shows that the frequencies are real: such terms would violate the law of conservation of energy.}
+
+% Source PDF 98
+\origpage{69}%
+Each multiple (or, as we say, \emph{degenerate}) frequency corresponds to a number of normal co-ordinates equal to its multiplicity, but the choice of these co-ordinates is not unique. The normal co-ordinates with equal $\omega_\alpha$ enter the kinetic and potential energies as sums $\sum Q_\alpha^2$ and $\sum Q_\alpha^2$ which are transformed in the same way, and they can be linearly transformed in any manner which does not alter these sums of squares.
+
+The normal co-ordinates are very easily found for three-dimensional oscillations of a single particle in a constant external field. Taking the origin of Cartesian co-ordinates at the point where the potential energy $U(x, y, z)$ is a minimum, we obtain this energy as a quadratic form in the variables $x, y, z$, and the kinetic energy $T = \frac{1}{2}m(\dot{x}^2 + \dot{y}^2 + \dot{z}^2)$ (where $m$ is the mass of the particle) does not depend on the orientation of the co-ordinate axes. We therefore have only to reduce the potential energy to diagonal form by an appropriate choice of axes. Then
+\[L = \frac{1}{2}m(\dot{x}^2 + \dot{y}^2 + \dot{z}^2) - \frac{1}{2}(k_1x^2 + k_2y^2 + k_3z^2),\tag{23.14}\]
+and the normal oscillations take place in the $x, y$ and $z$ directions with frequencies $\omega_1 = \sqrt{(k_1/m)}$, $\omega_2 = \sqrt{(k_2/m)}$, $\omega_3 = \sqrt{(k_3/m)}$. In the particular case of a central field ($k_1 = k_2 = k_3 \equiv k$, $U = \frac{1}{2}kr^2$) the three frequencies are equal (see Problem 3).
+
+The use of normal co-ordinates makes possible the reduction of a problem of forced oscillations of a system with more than one degree of freedom to a series of problems of forced oscillation in one dimension. The Lagrangian of the system, including the variable external forces, is
+\[L = L_0 + \sum_k F_k(t)x_k,\tag{23.15}\]
+where $L_0$ is the Lagrangian for free oscillations. Replacing the co-ordinates $x_k$ by normal co-ordinates, we have
+\[L = \frac{1}{2} \sum_\alpha (Q_\alpha^2 - \omega_\alpha^2 Q_\alpha^2) + \sum_\alpha f_\alpha(t)Q_\alpha,\tag{23.16}\]
+where we have put
+\[f_\alpha(t) = \sum_k F_k(t) \Delta_{k\alpha} / \sqrt{m_\alpha}.\]
+The corresponding equations of motion
+\[Q_\alpha + \omega_\alpha^2 Q_\alpha = f_\alpha(t)\tag{23.17}\]
+each involve only one unknown function $Q_\alpha(t)$.
+
+\problems
+
+\problem Determine the oscillations of a system with two degrees of freedom whose Lagrangian is $L = \frac{1}{2}(\dot{x}^2 + \dot{y}^2) - \frac{1}{2}\omega_0^2(x^2 + y^2) + \alpha xy$ (two identical one-dimensional systems of eigenfrequency $\omega_0$ coupled by an interaction $-\alpha xy$).
+
+% Source PDF 99
+\origpage{70}%
+\solution The equations of motion are $\ddot{x} + \omega_0^2 x = \alpha y$, $\ddot{y} + \omega_0^2 y = \alpha x$. The substitution (23.6) gives
+\[A_x(\omega_0^2 - \omega^2) = \alpha A_y, \quad A_y(\omega_0^2 - \omega^2) = \alpha A_x.\tag{1}\]
+The characteristic equation is $(\omega_0^2 - \omega^2)^2 = \alpha^2$, whence $\omega_1^2 = \omega_0^2 - \alpha$, $\omega_2^2 = \omega_0^2 + \alpha$. For $\omega = \omega_1$, the equations (1) give $A_x = A_y$, and for $\omega = \omega_2$, $A_x = -A_y$. Hence $x = (Q_1 + Q_2)/\sqrt{2}$, $y = (Q_1 - Q_2)/\sqrt{2}$, the coefficients $1/\sqrt{2}$ resulting from the normalisation of the normal co-ordinates as in equation (23.13).
+
+For $\alpha \ll \omega_0^2$ (weak coupling) we have $\omega_1 \simeq \omega_0 | - \frac{1}{2}\alpha/\omega_0$, $\omega_2 \simeq \omega_0 | + \frac{1}{2}\alpha/\omega_0$. The variation of $x$ and $y$ is in this case a superposition of two oscillations with almost equal frequencies, i.e.~beats of frequency $\omega_2 - \omega_1 = \alpha/\omega_0$ (see \S{}22). The amplitude of $y$ is a minimum when that of $x$ is a maximum, and \emph{vice versa}.
+
+\problem Determine the small oscillations of a coplanar double pendulum (Fig.~1, \S{}5).
+
+\solution For small oscillations ($\phi_1 \ll 1$, $\phi_2 \ll 1$), the Lagrangian derived in \S{}5, Problem 1, becomes
+\[L = \frac{1}{2}(m_1 + m_2)l_1^2\phi_1^2 + \frac{1}{2}m_2l_2^2\phi_2^2 + m_2l_1l_2\phi_1\phi_2 - \frac{1}{2}(m_1 + m_2)gl_1\phi_1^2 - \frac{1}{2}m_2gl_2\phi_2^2.\]
+The equations of motion are
+\[(m_1 + m_2)l_1\ddot{\phi}_1 + m_2l_2\ddot{\phi}_2 + (m_1 + m_2)g\phi_1 = 0, \quad l_1\ddot{\phi} + l_2\ddot{\phi}_2 + g\phi_2 = 0.\]
+Substitution of (23.6) gives
+\[A_1(m_1 + m_2)(g - l_1\omega^2) - A_2\omega^2m_2l_2 = 0, \quad -A_1l_1\omega^2 + A_2(g - l_2\omega^2) = 0.\]
+The roots of the characteristic equation are
+\[\omega_{1,2}^2 = \frac{g}{2m_1l_1l_2}\{(m_1 + m_2)(l_1 + l_2) \pm \sqrt{(m_1 + m_2)\sqrt{[(m_1 + m_2)(l_1 + l_2)^2 - 4m_1l_1l_2]}}\}.\]
+As $m_1 \rightarrow \infty$ the frequencies tend to the values $\sqrt{(g/l_1)}$ and $\sqrt{(g/l_2)}$, corresponding to independent oscillations of the two pendulums.
+
+\problem Find the path of a particle in a central field $U = \frac{1}{2}kr^2$ (called a \emph{space oscillator}).
+
+\solution As in any central field, the path lies in a plane, which we take as the $xy$-plane. The variation of each co-ordinate $x, y$ is a simple oscillation with the same frequency $\omega = \sqrt{(k/m)}: x = a \cos(\omega t + \alpha)$, $y = b \cos(\omega t + \beta)$, or $x = a \cos \phi$, $y = b \cos(\phi + \delta) = b \cos \delta \cos \phi - b \sin \delta \sin \phi$, where $\phi = \omega t + \alpha$, $\delta = \beta - \alpha$. Solving for $\cos \phi$ and $\sin \phi$ and equating the sum of their squares to unity, we find the equation of the path:
+\[\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{2xy}{ab} \cos \delta = \sin^2 \delta.\]
+This is an ellipse with its centre at the origin.\fn{The fact that the path in a field with potential energy $U = \frac{1}{2}kr^2$ is a closed curve has already been mentioned in \S{}14.} When $\delta = 0$ or $\pi$, the path degenerates to a segment of a straight line.
+
+\section{Vibrations of molecules}
+
+If we have a system of interacting particles not in an external field, not all of its degrees of freedom relate to oscillations. A typical example is that of molecules. Besides motions in which the atoms oscillate about their positions of equilibrium in the molecule, the whole molecule can execute translational and rotational motions.
+
+Three degrees of freedom correspond to translational motion, and in general the same number to rotation, so that, of the $3n$ degrees of freedom of a molecule containing $n$ atoms, $3n - 6$ correspond to vibration. An exception is formed
+% Source PDF 100
+\origpage{71}%
+by molecules in which the atoms are collinear, for which there are only two rotational degrees of freedom (since rotation about the line of atoms is of no significance), and therefore $3n - 5$ vibrational degrees of freedom.
+
+In solving a mechanical problem of molecular oscillations, it is convenient to eliminate immediately the translational and rotational degrees of freedom. The former can be removed by equating to zero the total momentum of the molecule. Since this condition implies that the centre of mass of the molecule is at rest, it can be expressed by saying that the three co-ordinates of the centre of mass are constant. Putting $\mathbf{r}_a = \mathbf{r}_{a0} + \mathbf{u}_a$, where $\mathbf{r}_{a0}$ is the radius vector of the equilibrium position of the $a$th atom, and $\mathbf{u}_a$ its deviation from this position, we have the condition $\sum m_a \mathbf{r}_a = \text{constant} = \sum m_a \mathbf{r}_{a0}$ or
+\[\sum m_a \mathbf{u}_a = 0.\tag{24.1}\]
+To eliminate the rotation of the molecule, its total angular momentum must be equated to zero. Since the angular momentum is not the total time derivative of a function of the co-ordinates, the condition that it is zero cannot in general be expressed by saying that some such function is zero. For small oscillations, however, this can in fact be done. Putting again $\mathbf{r}_a = \mathbf{r}_{a0} + \mathbf{u}_a$ and neglecting small quantities of the second order in the displacements $\mathbf{u}_a$, we can write the angular momentum of the molecule as
+\[\mathbf{M} = \sum m_a \mathbf{r}_a \times \mathbf{v}_a \cong \sum m_a \mathbf{r}_{a0} \times \dot{\mathbf{u}}_a = (d/\dd t) \sum m_a \mathbf{r}_{a0} \times \mathbf{u}_a.\]
+The condition for this to be zero is therefore, in the same approximation,
+\[\sum m_a \mathbf{r}_{a0} \times \mathbf{u}_a = 0,\tag{24.2}\]
+in which the origin may be chosen arbitrarily.
+
+The normal vibrations of the molecule may be classified according to the corresponding motion of the atoms on the basis of a consideration of the symmetry of the equilibrium positions of the atoms in the molecule. There is a general method of doing so, based on the use of group theory, which we discuss elsewhere.\fn{See \emph{Quantum Mechanics}, \S{}100, Pergamon Press, Oxford 1976.} Here we shall consider only some elementary examples.
+
+If all $n$ atoms in a molecule lie in one plane, we can distinguish normal vibrations in which the atoms remain in that plane from those where they do not. The number of each kind is readily determined. Since, for motion in a plane, there are $2n$ degrees of freedom, of which two are translational and one rotational, the number of normal vibrations which leave the atoms in the plane is $2n - 3$. The remaining $(3n - 6) - (2n - 3) = n - 3$ vibrational degrees of freedom correspond to vibrations in which the atoms move out of the plane.
+
+For a linear molecule we can distinguish longitudinal vibrations, which maintain the linear form, from vibrations which bring the atoms out of line. Since a motion of $n$ particles in a line corresponds to $n$ degrees of freedom, of which one is translational, the number of vibrations which leave the atoms
+% Source PDF 101
+\origpage{72}%
+in line is $n-1$. Since the total number of vibrational degrees of freedom of a linear molecule is $3n-5$, there are $2n-4$ which bring the atoms out of line. These $2n-4$ vibrations, however, correspond to only $n-2$ different frequencies, since each such vibration can occur in two mutually perpendicular planes through the axis of the molecule. It is evident from symmetry that each such pair of normal vibrations have equal frequencies.
+
+\problems\fn{Calculations of the vibrations of more complex molecules are given by M. V. VOL'KENSHTEIN, M. A. EL'YASHEVICH and B. I. STEPANOV, \emph{Molecular Vibrations (Kolebaniya molekul)}, Moscow 1949; G. HERZBERG, \emph{Molecular Spectra and Molecular Structure: Infra-red and Raman Spectra of Polyatomic Molecules}, Van Nostrand, New York 1945.}
+
+\problem Determine the frequencies of vibrations of a symmetrical linear triatomic molecule $ABA$ (Fig.~28). It is assumed that the potential energy of the molecule depends only on the distances $AB$ and $BA$ and the angle $ABA$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig28}
+  \caption{}\label{fig:28}
+\end{figure}
+
+\solution The longitudinal displacements $x_1, x_2, x_3$ of the atoms are related, according to (24.1), by $m_A(x_1+x_3)+m_Bx_2=0$. Using this, we eliminate $x_2$ from the Lagrangian of the longitudinal motion
+\[L = \frac{1}{2}m_A(\dot{x}_1^2+\dot{x}_3^2) + \frac{1}{2}m_B\dot{x}_2^2 - \frac{1}{2}k_1[(x_1-x_2)^2 + (x_3-x_2)^2],\]
+and use new co-ordinates $Q_a = x_1+x_3$, $Q_b = x_1-x_3$. The result is
+\[L = \frac{\mu m_A}{4m_B} \dot{Q}_a^2 + \frac{m_A}{4} \dot{Q}_b^2 - \frac{k_1 \mu^2}{4m_B^2} Q_a^2 - \frac{k_1}{4} Q_b^2,\]
+where $\mu = 2m_A + m_B$ is the mass of the molecule. Hence we see that $Q_a$ and $Q_b$ are normal co-ordinates (not yet normalised). The co-ordinate $Q_a$ corresponds to a vibration anti-symmetrical about the centre of the molecule ($x_1 = x_3$; Fig.~28a), with frequency $\omega_a = \sqrt{(k_1\mu/m_Am_B)}$. The co-ordinate $Q_b$ corresponds to a symmetrical vibration ($x_1 = -x_3$; Fig.~28b), with frequency $\omega_{b1} = \sqrt{(k_1/m_A)}$.
+
+The transverse displacements $y_1, y_2, y_3$ of the atoms are, according to (24.1) and (24.2), related by $m_A(y_1+y_2) + m_By_2 = 0$, $y_1 = y_3$ (a symmetrical bending of the molecule; Fig.~28c). The potential energy of this vibration can be written as $\frac{1}{2}k_2l^2\delta^2$, where $\delta$ is the deviation of the angle $ABA$ from the value $\pi$, given in terms of the displacements by $\delta = [(y_1-y_2) + (y_3-y_3)]/l$. Expressing $y_1, y_2, y_3$ in terms of $\delta$, we obtain the Lagrangian of the transverse motion:
+\[L = \frac{1}{2}m_A(\dot{y}_1^2+\dot{y}_3^2) + \frac{1}{2}m_B\dot{y}_2^2 - \frac{1}{2}k_2l^2\delta^2 \\ = \frac{m_Am_B}{4\mu} l^2\delta^2 - \frac{1}{2}k_2l^2\delta^2,\]
+whence the frequency is $\omega_{b2} = \sqrt{(2k_2\mu/m_Am_B)}$.
+
+% Source PDF 102
+\origpage{73}%
+\problem The same as Problem 1, but for a triangular molecule $ABA$ (Fig.~29).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig29}
+  \caption{}\label{fig:29}
+\end{figure}
+
+\solution By (24.1) and (24.2) the $x$ and $y$ components of the displacements $\mathbf{u}$ of the atoms are related by
+\[\begin{aligned} m_A(x_1+x_3) + m_Bx_2 &= 0, \\ m_A(y_1+y_3) + m_By_2 &= 0, \\ (y_1-y_3) \sin \alpha - (x_1+x_3) \cos \alpha &= 0. \end{aligned}\]
+The changes $\delta_1$ and $\delta_2$ in the distances $AB$ and $BA$ are obtained by taking the components along these lines of the vectors $\mathbf{u}_1 - \mathbf{u}_2$ and $\mathbf{u}_3 - \mathbf{u}_2$:
+\[\begin{aligned} \delta_1 &= (x_1 - x_2) \sin \alpha + (y_1 - y_2) \cos \alpha, \\ \delta_2 &= -(x_3 - x_2) \sin \alpha + (y_3 - y_2) \cos \alpha. \end{aligned}\]
+The change in the angle $ABA$ is obtained by taking the components of those vectors perpendicular to $AB$ and $BA$:
+\[\delta = \frac{1}{l} [(x_1 - x_2) \cos \alpha - (y_1 - y_2) \sin \alpha] + \frac{1}{l} [-(x_3 - x_2) \cos \alpha - (y_3 - y_2) \sin \alpha].\]
+The Lagrangian of the molecule is
+\[L = \frac{1}{2} m_A (\dot{\mathbf{u}}_1^2 + \dot{\mathbf{u}}_3^2) + \frac{1}{2} m_B \dot{\mathbf{u}}_2^2 - \frac{1}{2} k_1 (\delta_1 l_1^2 + \delta_2 l_2^2) - \frac{1}{2} k_2 l_2^2 \delta^2.\]
+We use the new co-ordinates $Q_\alpha = x_1 + x_3$, $q_{s1} = x_1 - x_3$, $q_{s2} = y_1 + y_3$. The components of the vectors $\mathbf{u}$ are given in terms of these co-ordinates by $x_1 = \frac{1}{2}(Q_\alpha + q_{s1})$, $x_3 = \frac{1}{2}(Q_\alpha - q_{s1})$, $x_2 = -m_A Q_\alpha / m_B$, $y_1 = \frac{1}{2}(q_{s2} + Q_\alpha \cot \alpha)$, $y_3 = \frac{1}{2}(q_{s2} - Q_\alpha \cot \alpha)$, $y_2 = -m_A q_{s2} / m_B$. The Lagrangian becomes
+\[\begin{aligned} L &= \frac{1}{2} m_A \left( \frac{2m_A}{m_B} + \frac{1}{\sin^2 \alpha} \right) \dot{Q}_\alpha^2 + \frac{1}{2} m_A \dot{q}_{s1}^2 + \frac{\mu m_A}{4m_B} \dot{q}_{s2}^2 - \\ &\quad - \frac{1}{2} k_1 Q_\alpha^2 \left( \frac{2m_A}{m_B} + \frac{1}{\sin^2 \alpha} \right) \left( 1 + \frac{2m_A}{m_B} \sin^2 \alpha \right) - \\ &\quad - \frac{1}{2} q_{s1}^2 (k_1 \sin^2 \alpha + 2k_2 \cos^2 \alpha) - \frac{1}{2} q_{s2}^2 \frac{\mu^2}{m_B^2} (k_1 \cos^2 \alpha + 2k_2 \sin^2 \alpha) + \\ &\quad + q_{s1} q_{s2} \frac{\mu}{2m_B} (2k_2 - k_1) \sin \alpha \cos \alpha. \end{aligned}\]
+% Source PDF 103
+\origpage{74}%
+Hence we see that the co-ordinate $Q_a$ corresponds to a normal vibration antisymmetrical about the $y$-axis ($x_1 = x_3$, $y_1 = -y_3$; Fig.~29a) with frequency
+\[\omega_a = \sqrt{\left[ \frac{k_1}{m_A} \left( 1 + \frac{2m_A}{m_B} \sin^2 \alpha \right) \right]}.\]
+The co-ordinates $q_{s1}$, $q_{s2}$ together correspond to two vibrations symmetrical about the $y$-axis ($x_1 = -x_3$, $y_1 = y_3$; Fig.~29b, c), whose frequencies $\omega_{s1}$, $\omega_{s2}$ are given by the roots of the quadratic (in $\omega^2$) characteristic equation
+\[\omega^4 - \omega^2 \left[ \frac{k_1}{m_A} \left( 1 + \frac{2m_A}{m_B} \cos^2 \alpha \right) + \frac{2k_2}{m_A} \left( 1 + \frac{2m_A}{m_B} \sin^2 \alpha \right) \right] + \frac{2\mu k_1 k_2}{m_A^2 m_B} = 0.\]
+When $2\alpha = \pi$, all three frequencies become equal to those derived in Problem 1.
+
+\problem The same as Problem 1, but for an unsymmetrical linear molecule \emph{ABC} (Fig.~30).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig30}
+  \caption{}\label{fig:30}
+\end{figure}
+
+\solution The longitudinal ($x$) and transverse ($y$) displacements of the atoms are related by
+\[\begin{aligned} m_A x_1 + m_B x_2 + m_C x_3 &= 0, & m_A y_1 + m_B y_2 + m_C y_3 &= 0, \\ m_A l_1 y_1 &= m_C l_2 y_3. \end{aligned}\]
+The potential energy of stretching and bending can be written as $\frac{1}{2}k_1(\delta l_1)^2 + \frac{1}{2}k_1'(\delta l_2)^2 + \frac{1}{2}k_2 l^2 \delta^2$, where $2l = l_1 + l_2$. Calculations similar to those in Problem 1 give
+\[\omega_l^2 = \frac{k_2 l^2}{l_1^2 l_2^2} \left( \frac{l_1^2}{m_C} + \frac{l_2^2}{m_A} + \frac{4l^2}{m_B} \right)\]
+for the transverse vibrations and the quadratic (in $\omega^2$) equation
+\[\omega^4 - \omega^2 \left[ k_1 \left( \frac{1}{m_A} + \frac{1}{m_B} \right) + k_1' \left( \frac{1}{m_B} + \frac{1}{m_C} \right) \right] + \frac{\mu k_1 k_1'}{m_A m_B m_C} = 0\]
+for the frequencies $\omega_{l1}$, $\omega_{l2}$ of the longitudinal vibrations.
+
+\section{Damped oscillations}
+
+So far we have implied that all motion takes place in a vacuum, or else that the effect of the surrounding medium on the motion may be neglected. In reality, when a body moves in a medium, the latter exerts a resistance which tends to retard the motion. The energy of the moving body is finally dissipated by being converted into heat.
+
+Motion under these conditions is no longer a purely mechanical process, and allowance must be made for the motion of the medium itself and for the internal thermal state of both the medium and the body. In particular, we cannot in general assert that the acceleration of a moving body is a function only of its co-ordinates and velocity at the instant considered; that is, there are no equations of motion in the mechanical sense. Thus the problem of the motion of a body in a medium is not one of mechanics.
+
+There exists, however, a class of cases where motion in a medium can be approximately described by including certain additional terms in the
+% Source PDF 104
+\origpage{75}%
+mechanical equations of motion. Such cases include oscillations with frequencies small compared with those of the dissipative processes in the medium. When this condition is fulfilled we may regard the body as being acted on by a force of \emph{friction} which depends (for a given homogeneous medium) only on its velocity.
+
+If, in addition, this velocity is sufficiently small, then the frictional force can be expanded in powers of the velocity. The zero-order term in the expansion is zero, since no friction acts on a body at rest, and so the first non-vanishing term is proportional to the velocity. Thus the generalised frictional force $f_{tr}$ acting on a system executing small oscillations in one dimension (co-ordinate $x$) may be written $f_{tr} = -\alpha \dot{x}$, where $\alpha$ is a positive coefficient and the minus sign indicates that the force acts in the direction opposite to that of the velocity. Adding this force on the right-hand side of the equation of motion, we obtain (see (21.4))
+\[m\ddot{x} = -kx - \alpha \dot{x}.\tag{25.1}\]
+We divide this by $m$ and put
+\[k/m = \omega_0^2, \quad \alpha/m = 2\lambda;\tag{25.2}\]
+$\omega_0$ is the frequency of free oscillations of the system in the absence of friction, and $\lambda$ is called the \emph{damping coefficient} or \emph{damping decrement}.\fn{The dimensionless product $\lambda T$ (where $T = 2\pi/\omega$ is the period) is called the \emph{logarithmic damping decrement}.}
+
+Thus the equation is
+\[\ddot{x} + 2\lambda\dot{x} + \omega_0^2 x = 0.\tag{25.3}\]
+We again seek a solution $x = \exp(rt)$ and obtain $r$ for the characteristic equation $r^2 + 2\lambda r + \omega_0^2 = 0$, whence $r_{1,2} = -\lambda \pm \sqrt{(\lambda^2 - \omega_0^2)}$. The general solution of equation (25.3) is
+\[x = c_1 \exp(r_1 t) + c_2 \exp(r_2 t).\]
+Two cases must be distinguished. If $\lambda < \omega_0$, we have two complex conjugate values of $r$. The general solution of the equation of motion can then be written as
+\[x = \text{re} \{A \exp[-\lambda t + i\sqrt{(\omega_0^2 - \lambda^2)t}]\},\]
+where $A$ is an arbitrary complex constant, or as
+\[x = a \exp(-\lambda t) \cos(\omega t + \alpha),\tag{25.4}\]
+with $\omega = \sqrt{(\omega_0^2 - \lambda^2)}$ and $a$ and $\alpha$ real constants. The motion described by these formulae consists of \emph{damped oscillations}. It may be regarded as being harmonic oscillations of exponentially decreasing amplitude. The rate of decrease of the amplitude is given by the exponent $\lambda$, and the ``frequency'' $\omega$ is less than that of free oscillations in the absence of friction. For $\lambda \ll \omega_0$, the difference between $\omega$ and $\omega_0$ is of the second order of smallness. The decrease in frequency as a result of friction is to be expected, since friction retards motion.
+
+% Source PDF 105
+\origpage{76}%
+If $\lambda \ll \omega_0$, the amplitude of the damped oscillation is almost unchanged during the period $2\pi/\omega$. It is then meaningful to consider the mean values (over the period) of the squared co-ordinates and velocities, neglecting the change in $\exp(-\lambda t)$ when taking the mean. These mean squares are evidently proportional to $\exp(-2\lambda t)$. Hence the mean energy of the system decreases as
+\[E = E_0 \exp(-2\lambda t),\tag{25.5}\]
+where $E_0$ is the initial value of the energy.
+
+Next, let $\lambda > \omega_0$. Then the values of $r$ are both real and negative. The general form of the solution is
+\[x = c_1 \exp\{-[\lambda - \sqrt{(\lambda^2 - \omega_0^2)}]t\} + c_2 \exp\{-[\lambda + \sqrt{(\lambda^2 - \omega_0^2)}]t\}.\tag{25.6}\]
+We see that in this case, which occurs when the friction is sufficiently strong, the motion consists of a decrease in $|x|$, i.e.~an asymptotic approach (as $t \rightarrow \infty$) to the equilibrium position. This type of motion is called \emph{aperiodic damping}.
+
+Finally, in the special case where $\lambda = \omega_0$, the characteristic equation has the double root $r = -\lambda$. The general solution of the differential equation is then
+\[x = (c_1 + c_2 t) \exp(-\lambda t).\tag{25.7}\]
+This is a special case of aperiodic damping.
+
+For a system with more than one degree of freedom, the generalised frictional forces corresponding to the co-ordinates $x_i$ are linear functions of the velocities, of the form
+\[f_{\text{fr},i} = - \sum_k \alpha_{ik} \dot{x}_k.\tag{25.8}\]
+From purely mechanical arguments we can draw no conclusions concerning the symmetry properties of the coefficients $\alpha_{ik}$ as regards the suffixes $i$ and $k$, but the methods of statistical physics\fn{See \emph{Statistical Physics}, part 1, \S{} 121, Pergamon Press, Oxford 1980.} make it possible to demonstrate that in all cases
+\[\alpha_{ik} = \alpha_{ki}.\tag{25.9}\]
+Hence the expressions (25.8) can be written as the derivatives
+\[f_{\text{fr},i} = - \partial F / \partial \dot{x}_i\tag{25.10}\]
+of the quadratic form
+\[F = \frac{1}{2} \sum_{i,k} \alpha_{ik} \dot{x}_i \dot{x}_k,\tag{25.11}\]
+which is called the \emph{dissipative function}.
+
+The forces (25.10) must be added to the right-hand side of Lagrange's equations:
+\[\frac{\dd}{\dd t} \left( \frac{\partial L}{\partial \dot{x}_i} \right) = \frac{\partial L}{\partial x_i} - \frac{\partial F}{\partial \dot{x}_i}.\tag{25.12}\]
+% Source PDF 106
+\origpage{77}%
+The dissipative function itself has an important physical significance: it gives the rate of dissipation of energy in the system. This is easily seen by calculating the time derivative of the mechanical energy of the system. We have
+\[\begin{aligned} \frac{\dd E}{\dd t} &= \frac{\dd}{\dd t} \left( \sum_i \dot{x}_i \frac{\partial L}{\partial \dot{x}_i} - L \right) \\ &= \sum_i \dot{x}_i \left( \frac{\dd}{\dd t} \left[ \frac{\partial L}{\partial \dot{x}_i} \right] - \frac{\partial L}{\partial x_i} \right) \\ &= - \sum_i \dot{x}_i \frac{\partial F}{\partial \dot{x}_i}. \end{aligned}\]
+Since $F$ is a quadratic function of the velocities, Euler's theorem on homogeneous functions shows that the sum on the right-hand side is equal to $2F$. Thus
+\[\dd E/\dd t = -2F,\tag{25.13}\]
+i.e.~the rate of change of the energy of the system is twice the dissipative function. Since dissipative processes lead to loss of energy, it follows that $F > 0$, i.e.~the quadratic form (25.11) is positive definite.
+
+The equations of small oscillations under friction are obtained by adding the forces (25.8) to the right-hand sides of equations (23.5):
+\[\sum_k m_{ik} \ddot{x}_k + \sum_k k_{ik} x_k = - \sum_k \alpha_{ik} \dot{x}_k.\tag{25.14}\]
+Putting in these equations $x_k = A_k \exp(rt)$, we obtain, on cancelling $\exp(rt)$, a set of linear algebraic equations for the constants $A_k$:
+\[\sum_k (m_{ik} r^2 + \alpha_{ik} r + k_{ik}) A_k = 0.\tag{25.15}\]
+Equating to zero their determinant, we find the characteristic equation, which determines the possible values of $r$:
+\[|m_{ik} r^2 + \alpha_{ik} r + k_{ik}| = 0.\tag{25.16}\]
+This is an equation in $r$ of degree 2s. Since all the coefficients are real, its roots are either real, or complex conjugate pairs. The real roots must be negative, and the complex roots must have negative real parts, since otherwise the co-ordinates, velocities and energy of the system would increase exponentially with time, whereas dissipative forces must lead to a decrease of the energy.
+
+\section{Forced oscillations under friction}
+
+The theory of forced oscillations under friction is entirely analogous to that given in \S{}22 for oscillations without friction. Here we shall consider in detail the case of a periodic external force, which is of considerable interest.
+
+% Source PDF 107
+\origpage{78}%
+Adding to the right-hand side of equation (25.1) an external force $f \cos \gamma t$ and dividing by $m$, we obtain the equation of motion:
+\[\ddot{x} + 2\lambda\dot{x} + \omega_0^2 x = (f/m) \cos \gamma t.\tag{26.1}\]
+The solution of this equation is more conveniently found in complex form, and so we replace $\cos \gamma t$ on the right by $\exp(i\gamma t)$:
+\[\ddot{x} + 2\lambda\dot{x} + \omega_0^2 x = (f/m) \exp(i\gamma t).\]
+We seek a particular integral in the form $x = B \exp(i\gamma t)$, obtaining for $B$ the value
+\[B = f/m(\omega_0^2 - \gamma^2 + 2i\lambda\gamma).\tag{26.2}\]
+Writing $B = b \exp(i\delta)$, we have
+\[b = f/m\sqrt{[(\omega_0^2 - \gamma^2)^2 + 4\lambda^2\gamma^2]}, \quad \tan \delta = 2\lambda\gamma/(\gamma^2 - \omega_0^2).\tag{26.3}\]
+Finally, taking the real part of the expression $B \exp(i\gamma t) = b \exp[i(\gamma t + \delta)]$, we find the particular integral of equation (26.1); adding to this the general solution of that equation with zero on the right-hand side (and taking for definiteness the case $\omega_0 > \lambda$), we have
+\[x = a \exp(-\lambda t) \cos(\omega t + \alpha) + b \cos(\gamma t + \delta).\tag{26.4}\]
+The first term decreases exponentially with time, so that, after a sufficient time, only the second term remains:
+\[x = b \cos(\gamma t + \delta).\tag{26.5}\]
+The expression (26.3) for the amplitude $b$ of the forced oscillation increases as $\gamma$ approaches $\omega_0$, but does not become infinite as it does in resonance without friction. For a given amplitude $f$ of the force, the amplitude of the oscillations is greatest when $\gamma = \sqrt{(\omega_0^2 - 2\lambda^2)}$; for $\lambda \ll \omega_0$, this differs from $\omega_0$ only by a quantity of the second order of smallness.
+
+Let us consider the range near resonance, putting $\gamma = \omega_0 + \epsilon$ with $\epsilon$ small, and suppose also that $\lambda \ll \omega_0$. Then we can approximately put, in (26.2), $\gamma^2 - \omega_0^2 = (\gamma + \omega_0)(\gamma - \omega_0) \approx 2\omega_0\epsilon, 2i\lambda\gamma \approx 2i\lambda\omega_0$, so that
+\[B = -f/2m(\epsilon - i\lambda)\omega_0\tag{26.6}\]
+or
+\[b = f/2m\omega_0\sqrt{(\epsilon^2 + \lambda^2)}, \quad \tan \delta = \lambda/\epsilon.\tag{26.7}\]
+A property of the phase difference $\delta$ between the oscillation and the external force is that it is always negative, i.e.~the oscillation ``lags behind'' the force. Far from resonance on the side $\gamma < \omega_0, \delta \rightarrow 0$; on the side $\gamma > \omega_0, \delta \rightarrow -\pi$. The change of $\delta$ from zero to $-\pi$ takes place in a frequency range near $\omega_0$ which is narrow (of the order of $\lambda$ in width); $\delta$ passes through $-\frac{1}{2}\pi$ when $\gamma = \omega_0$. In the absence of friction, the phase of the forced oscillation changes discontinuously by $\pi$ at $\gamma = \omega_0$ (the second term in (22.4) changes sign); when friction is allowed for, this discontinuity is smoothed out.
+
+% Source PDF 108
+\origpage{79}%
+In steady motion, when the system executes the forced oscillations given by (26.5), its energy remains unchanged. Energy is continually absorbed by the system from the source of the external force and dissipated by friction. Let $I(\gamma)$ be the mean amount of energy absorbed per unit time, which depends on the frequency of the external force. By (25.13) we have $I(\gamma) = 2F$, where $F$ is the average value (over the period of oscillation) of the dissipative function. For motion in one dimension, the expression (25.11) for the dissipative function becomes $F = \frac{1}{2}\alpha \dot{x}^2 = \lambda m \dot{x}^2$. Substituting (26.5), we have
+\[F = \lambda m b^2 \gamma^2 \sin^2(\gamma t + \delta).\]
+The time average of the squared sine is $\frac{1}{2}$, so that
+\[I(\gamma) = \lambda m b^2 \gamma^2.\tag{26.8}\]
+Near resonance we have, on substituting the amplitude of the oscillation from (26.7),
+\[I(\epsilon) = f^2 \lambda / 4m(\epsilon^2 + \lambda^2).\tag{26.9}\]
+This is called a \emph{dispersion-type} frequency dependence of the absorption. The \emph{half-width} of the resonance curve (Fig.~31) is the value of $|\epsilon|$ for which $I(\epsilon)$ is half its maximum value ($\epsilon = 0$). It is evident from (26.9) that in the present case the half-width is just the damping coefficient $\lambda$. The height of the maximum is $I(0) = f^2 / 4m\lambda$, and is inversely proportional to $\lambda$. Thus,
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig31}
+  \caption{}\label{fig:31}
+\end{figure}
+
+when the damping coefficient decreases, the resonance curve becomes more peaked. The area under the curve, however, remains unchanged. This area is given by the integral
+\[\int_0^\infty I(\gamma) \dd \gamma = \int_{-\omega_*}^\infty I(\epsilon) \dd \epsilon.\]
+Since $I(\epsilon)$ diminishes rapidly with increasing $|\epsilon|$, the region where $|\epsilon|$ is large is of no importance, and the lower limit may be replaced by $-\infty$, and $I(\epsilon)$ taken to have the form given by (26.9). Then we have
+\[\int_{-\infty}^\infty I(\epsilon) \dd \epsilon = \frac{f^2 \lambda}{4m} \int_{-\infty}^\infty \frac{\dd \epsilon}{\epsilon^2 + \lambda^2} = \frac{\pi f^2}{4m}.\tag{26.10}\]
+% Source PDF 109
+\origpage{80}%
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the forced oscillations due to an external force $f = f_0 \exp(\alpha t) \cos \gamma t$ in the presence of friction.
+
+\solution We solve the complex equation of motion
+\[\ddot{x} + 2\lambda\dot{x} + \omega_0^2 x = (f_0/m) \exp(\alpha t + i\gamma t)\]
+and then take the real part. The result is a forced oscillation of the form
+\[x = b \exp(\alpha t) \cos(\gamma t + \delta),\]
+where
+\[b = f_0/m \sqrt{[(\omega_0^2 + \alpha^2 - \gamma^2 + 2\alpha\lambda)^2 + 4\gamma^2(\alpha + \lambda)^2]},\]
+\[\tan \delta = -2\gamma(\alpha + \lambda)/(\omega_0^2 - \gamma^2 + \alpha^2 + 2\alpha\lambda).\]
+\section{Parametric resonance}
+
+There exist oscillatory systems which are not closed, but in which the external action amounts only to a time variation of the parameters.\fn{A simple example is that of a pendulum whose point of support executes a given periodic motion in a vertical direction (see Problem 3).}
+
+The parameters of a one-dimensional system are the coefficients $m$ and $k$ in the Lagrangian (21.3). If these are functions of time, the equation of motion is
+\[\frac{\dd}{\dd t}(m\dot{x}) + kx = 0.\tag{27.1}\]
+We introduce instead of $t$ a new independent variable $\tau$ such that $\dd \tau = \dd t/m(t)$; this reduces the equation to
+\[\dd ^2x/\dd \tau^2 + mkx = 0.\]
+There is therefore no loss of generality in considering an equation of motion of the form
+\[\dd ^2x/\dd t^2 + \omega^2(t)x = 0\tag{27.2}\]
+obtained from (27.1) if $m = \text{constant}$.
+
+The form of the function $\omega(t)$ is given by the conditions of the problem. Let us assume that this function is periodic with some frequency $\gamma$ and period $T = 2\pi/\gamma$. This means that $\omega(t+T) = \omega(t)$, and so the equation (27.2) is invariant under the transformation $t \rightarrow t+T$. Hence, if $x(t)$ is a solution of the equation, so is $x(t+T)$. That is, if $x_1(t)$ and $x_2(t)$ are two independent integrals of equation (27.2), they must be transformed into linear combinations of themselves when $t$ is replaced by $t+T$. It is possible\fn{This choice is equivalent to reducing to diagonal form the matrix of the linear transformation of $x_1(t)$ and $x_2(t)$, which involves the solution of the corresponding quadratic secular equation. We shall suppose here that the roots of this equation do not coincide.} to choose $x_1$ and $x_2$ in such a way that, when $t \rightarrow t+T$, they are simply multiplied by
+% Source PDF 110
+\origpage{81}%
+constants: $x_1(t+T) = \mu_1 x_1(t)$, $x_2(t+T) = \mu_2 x_2(t)$. The most general functions having this property are
+\[x_1(t) = \mu_1^{t/T} \Pi_1(t), \quad x_2(t) = \mu_2^{t/T} \Pi_2(t),\tag{27.3}\]
+where $\Pi_1(t)$, $\Pi_2(t)$ are purely periodic functions of time with period $T$.
+
+The constants $\mu_1$ and $\mu_2$ in these functions must be related in a certain way. Multiplying the equations $\ddot{x}_1 + \omega^2(t)x_1 = 0$, $\ddot{x}_2 + \omega^2(t)x_2 = 0$ by $x_2$ and $x_1$ respectively and subtracting, we have $\ddot{x}_1 x_2 - \ddot{x}_2 x_1 = \dd (\ddot{x}_1 x_2 - x_1 \ddot{x}_2)\dd t = 0$, or
+\[\ddot{x}_1 x_2 - x_1 \ddot{x}_2 = \text{constant}.\tag{27.4}\]
+For any functions $x_1(t)$, $x_2(t)$ of the form (27.3), the expression on the left-hand side of (27.4) is multiplied by $\mu_1 \mu_2$ when $t$ is replaced by $t+T$. Hence it is clear that, if equation (27.4) is to hold, we must have
+\[\mu_1 \mu_2 = 1.\tag{27.5}\]
+Further information about the constants $\mu_1, \mu_2$ can be obtained from the fact that the coefficients in equation (27.2) are real. If $x(t)$ is any integral of such an equation, then the complex conjugate function $x^*(t)$ must also be an integral. Hence it follows that $\mu_1, \mu_2$ must be the same as $\mu_1^*, \mu_2^*$, i.e.~either $\mu_1 = \mu_2^*$ or $\mu_1$ and $\mu_2$ are both real. In the former case, (27.5) gives $\mu_1 = 1/\mu_1^*$, i.e.~$|\mu_1|^2 = |\mu_2|^2 = 1$: the constants $\mu_1$ and $\mu_2$ are of modulus unity.
+
+In the other case, two independent integrals of equation (27.2) are
+\[x_1(t) = \mu^{t/T} \Pi_1(t), \quad x_2(t) = \mu^{-t/T} \Pi_2(t),\tag{27.6}\]
+with a positive or negative real value of $\mu$ ($|\mu| \neq 1$). One of these functions ($x_1$ or $x_2$ according as $|\mu| > 1$ or $|\mu| < 1$) increases exponentially with time. This means that the system at rest in equilibrium ($x = 0$) is unstable: any deviation from this state, however small, is sufficient to lead to a rapidly increasing displacement $x$. This is called \emph{parametric resonance}.
+
+It should be noticed that, when the initial values of $x$ and $\dot{x}$ are exactly zero, they remain zero, unlike what happens in ordinary resonance (\S{}22), in which the displacement increases with time (proportionally to $t$) even from initial values of zero.
+
+Let us determine the conditions for parametric resonance to occur in the important case where the function $\omega(t)$ differs only slightly from a constant value $\omega_0$ and is a simple periodic function:
+\[\omega^2(t) = \omega_0^2(1 + h \cos \gamma t),\tag{27.7}\]
+where the constant $h \ll 1$; we shall suppose $h$ positive, as may always be done by suitably choosing the origin of time. As we shall see below, parametric resonance is strongest if the frequency of the function $\omega(t)$ is nearly twice $\omega_0$. Hence we put $\gamma = 2\omega_0 + \epsilon$, where $\epsilon \ll \omega_0$.
+
+% Source PDF 111
+\origpage{82}%
+The solution of equation of motion\fn{An equation of this form (with arbitrary $\gamma$ and $h$) is called in mathematical physics \emph{Mathieu's equation}.}
+\[\ddot{x} + \omega_0^2[1 + h \cos(2\omega_0 + \epsilon)t]x = 0\tag{27.8}\]
+may be sought in the form
+\[x = a(t) \cos(\omega_0 + \frac{1}{2}\epsilon)t + b(t) \sin(\omega_0 + \frac{1}{2}\epsilon)t,\tag{27.9}\]
+where $a(t)$ and $b(t)$ are functions of time which vary slowly in comparison with the trigonometrical factors. This form of solution is, of course, not exact. In reality, the function $x(t)$ also involves terms with frequencies which differ from $\omega_0 + \frac{1}{2}\epsilon$ by integral multiples of $2\omega_0 + \epsilon$; these terms are, however, of a higher order of smallness with respect to $h$, and may be neglected in a first approximation (see Problem 1).
+
+We substitute (27.9) in (27.8) and retain only terms of the first order in $\epsilon$, assuming that $a \sim \epsilon a$, $b \sim \epsilon b$; the correctness of this assumption under resonance conditions is confirmed by the result. The products of trigonometrical functions may be replaced by sums:
+\[\cos(\omega_0 + \frac{1}{2}\epsilon)t \cdot \cos(2\omega_0 + \epsilon)t = \frac{1}{2} \cos 3(\omega_0 + \frac{1}{2}\epsilon)t + \frac{1}{2} \cos(\omega_0 + \frac{1}{2}\epsilon)t,\]
+etc., and in accordance with what was said above we omit terms with frequency $3(\omega_0 + \frac{1}{2}\epsilon)$. The result is
+\[-(2\dot{a} + b\epsilon + \frac{1}{2}h\omega_0 b)\omega_0 \sin(\omega_0 + \frac{1}{2}\epsilon)t + (2\dot{b} - a\epsilon + \frac{1}{2}h\omega_0 a)\omega_0 \cos(\omega_0 + \frac{1}{2}\epsilon)t = 0.\]
+If this equation is to be justified, the coefficients of the sine and cosine must both be zero. This gives two linear differential equations for the functions $a(t)$ and $b(t)$. As usual, we seek solutions proportional to $\exp(st)$. Then $sa + \frac{1}{2}(\epsilon + \frac{1}{2}h\omega_0)b = 0$, $\frac{1}{2}(\epsilon - \frac{1}{2}h\omega_0)a - sb = 0$, and the compatibility condition for these two algebraic equations gives
+\[s^2 = \frac{1}{4}[(\frac{1}{2}h\omega_0)^2 - \epsilon^2].\tag{27.10}\]
+The condition for parametric resonance is that $s$ is real, i.e.~$s^2 > 0$.\fn{The constant $\mu$ in (27.6) is related to $s$ by $\mu = -\exp(sm/\omega_0)$; when $t$ is replaced by $t + 2m/2\omega_0$, the sine and cosine in (27.9) change sign.} Thus parametric resonance occurs in the range
+\[-\frac{1}{2}h\omega_0 < \epsilon < \frac{1}{2}h\omega_0\tag{27.11}\]
+on either side of the frequency $2\omega_0$.∥ The width of this range is proportional to $h$, and the values of the amplification coefficient $s$ of the oscillations in the range are of the order of $h$ also.
+
+Parametric resonance also occurs when the frequency $\gamma$ with which the parameter varies is close to any value $2\omega_0/n$ with $n$ integral. The width of the\fn{∥ If we are interested only in the range of resonance, and not in the values of $s$ in that range, the calculations may be simplified by noting that $s = 0$ at the ends of the range, i.e.~the coefficients $a$ and $b$ in (27.9) are constants. This gives immediately $\epsilon = \pm \frac{1}{2}h\omega_0$ as in (27.11).}
+
+% Source PDF 112
+\origpage{83}%
+resonance range (region of instability) decreases rapidly with increasing $n$, however, namely as $h^n$ (see Problem 2, footnote). The amplification coefficient of the oscillations also decreases.
+
+The phenomenon of parametric resonance is maintained in the presence of slight friction, but the region of instability becomes somewhat narrower. As we have seen in \S{}25, friction results in a damping of the amplitude of oscillations as $\exp(-\lambda t)$. Hence the amplification of the oscillations in parametric resonance is as $\exp[(s-\lambda)t]$ with the positive $s$ given by the solution for the frictionless case, and the limit of the region of instability is given by the equation $s-\lambda = 0$. Thus, with $s$ given by (27.10), we have for the resonance range, instead of (27.11),
+\[-\sqrt{[(\frac{1}{2}h\omega_0)^2 - 4\lambda^2]} < \epsilon < \sqrt{[(\frac{1}{2}h\omega_0)^2 - 4\lambda^2]}.\tag{27.12}\]
+It should be noticed that resonance is now possible not for arbitrarily small amplitudes $h$, but only when $h$ exceeds a ‘‘threshold'' value $h_k$. When (27.12) holds, $h_k = 4\lambda/\omega_0$. It can be shown that, for resonance near the frequency $2\omega_0/n$, the threshold $h_k$ is proportional to $\lambda^{1/n}$, i.e.~it increases with $n$.
+
+\problems
+
+\problem Obtain an expression correct as far as the term in $h^2$ for the limits of the region of instability for resonance near $\gamma = 2\omega_0$.
+
+\solution We seek the solution of equation (27.8) in the form
+\[x = a_0 \cos(\omega_0 + \frac{1}{2}\epsilon)t + b_0 \sin(\omega_0 + \frac{1}{2}\epsilon)t + a_1 \cos(\omega_0 + \frac{1}{2}\epsilon)t + b_1 \sin(\omega_0 + \frac{1}{2}\epsilon)t,\]
+which includes terms of one higher order in $h$ than (27.9). Since only the limits of the region of instability are required, we treat the coefficients $a_0$, $b_0$, $a_1$, $b_1$ as constants in accordance with the last footnote. Substituting in (27.8), we convert the products of trigonometrical functions into sums and omit the terms of frequency $5(\omega_0 + \frac{1}{2}\epsilon)$ in this approximation. The result is
+\[\begin{aligned} & [-a_0(\omega_0\epsilon + \frac{1}{2}\epsilon^2) + \frac{1}{2}h\omega_0^2a_0 + \frac{1}{2}h\omega_0^2a_1] \cos(\omega_0 + \frac{1}{2}\epsilon)t + \\ & + [-b_0(\omega_0\epsilon + \frac{1}{2}\epsilon^2) - \frac{1}{2}h\omega_0^2b_0 + \frac{1}{2}h\omega_0^2b_1] \sin(\omega_0 + \frac{1}{2}\epsilon)t + \\ & + [\frac{1}{2}h\omega_0^2a_0 - 8\omega_0^2a_1] \cos(\omega_0 + \frac{1}{2}\epsilon)t + \\ & + [\frac{1}{2}h\omega_0^2b_0 - 8\omega_0^2b_1] \sin(\omega_0 + \frac{1}{2}\epsilon)t = 0. \end{aligned}\]
+In the terms of frequency $\omega_0 + \frac{1}{2}\epsilon$ we retain terms of the second order of smallness, but in those of frequency $3(\omega_0 + \frac{1}{2}\epsilon)$ only the first-order terms. Each of the expressions in brackets must separately vanish. The last two give $a_1 = ha_0/16$, $b_1 = hb_0/16$, and then the first two give $\omega_0\epsilon \pm \frac{1}{2}h\omega_0^2 + \frac{1}{2}\epsilon^2 - h^2\omega_0^2/32 = 0$.
+
+Solving this as far as terms of order $h^2$, we obtain the required limits of $\epsilon$:
+\[\epsilon = \pm \frac{1}{2}h\omega_0 - h^2\omega_0/32.\]
+\problem Determine the limits of the region of instability in resonance near $\gamma = \omega_0$.
+
+\solution Putting $\gamma = \omega_0 + \epsilon$, we obtain the equation of motion
+\[\ddot{x} + \omega_0^2[1 + h \cos(\omega_0 + \epsilon)t]x = 0.\]
+Since the required limiting values of $\epsilon \sim h^2$, we seek a solution in the form
+\[x = a_0 \cos(\omega_0 + \epsilon)t + b_0 \sin(\omega_0 + \epsilon)t + a_1 \cos(\omega_0 + \epsilon)t + b_1 \sin(\omega_0 + \epsilon)t + c_1,\]
+% Source PDF 113
+\origpage{84}%
+which includes terms of the first two orders. To determine the limits of instability, we again treat the coefficients as constants, obtaining
+\[\begin{aligned} & [-2\omega_0\epsilon a_0 + \frac{1}{2}h\omega_0^2a_1 + h\omega_0^2c_1] \cos(\omega_0 + \epsilon)t + \\ & + [-2\omega_0\epsilon b_0 + \frac{1}{2}h\omega_0^2b_1] \sin(\omega_0 + \epsilon)t + \\ & + [-3\omega_0^2a_1 + \frac{1}{2}h\omega_0^2a_0] \cos 2(\omega_0 + \epsilon)t + \\ & + [-3\omega_0^2b_1 + \frac{1}{2}h\omega_0^2b_0] \sin 2(\omega_0 + \epsilon)t + [c_1\omega_0^2 + \frac{1}{2}h\omega_0^2a_0] = 0. \end{aligned}\]
+Hence $a_1 = ha_0/6$, $b_1 = hb_0/6$, $c_1 = -\frac{1}{2}ha_0$, and the limits are $\epsilon = -5h^2\omega_0/24$, $\epsilon = h^2\omega_0/24$.
+
+\problem Find the conditions for parametric resonance in small oscillations of a simple pendulum whose point of support oscillates vertically.
+
+\solution The Lagrangian derived in \S{}5, Problem 3(c), gives for small oscillations ($\phi \ll 1$) the equation of motion $\dot{\phi} + \omega_0^2[1 + (4a/l)\epsilon]\phi = 0$, where $\omega_0^2 = g/l$. Hence we see that the parameter $h$ is here represented by $4a/l$. The condition (27.11), for example, becomes $|\epsilon| < 2a\sqrt{(g/l^2)}$.
+
+\section{Anharmonic oscillations}
+
+The whole of the theory of small oscillations discussed above is based on the expansion of the potential and kinetic energies of the system in terms of the co-ordinates and velocities, retaining only the second-order terms. The equations of motion are then linear, and in this approximation we speak of \emph{linear oscillations}. Although such an expansion is entirely legitimate when the amplitude of the oscillations is sufficiently small, in higher approximations (called \emph{anharmonic} or \emph{non-linear oscillations}) some minor but qualitatively different properties of the motion appear.
+
+Let us consider the expansion of the Lagrangian as far as the third-order terms. In the potential energy there appear terms of degree three in the co-ordinates $x_t$, and in the kinetic energy terms containing products of velocities and co-ordinates, of the form $\dot{x}_t \dot{x}_k x_l$. This difference from the previous expression (23.3) is due to the retention of terms linear in $x$ in the expansion of the functions $a_{ik}(q)$. Thus the Lagrangian is of the form
+\[\begin{aligned} L = & \frac{1}{2} \sum_{i,k} (m_{ik} \dot{x}_i \dot{x}_k - k_{ik} x_i x_k) + \\ & + \frac{1}{2} \sum_{i,k,l} n_{ikl} \dot{x}_i \dot{x}_k x_l - \frac{1}{2} \sum_{i,k,l} l_{ikl} x_i x_k x_l, \end{aligned}\tag{28.1}\]
+where $n_{ikl}$, $l_{ikl}$ are further constant coefficients.
+
+If we change from arbitrary co-ordinates $x_t$ to the normal co-ordinates $Q_\alpha$ of the linear approximation, then, because this transformation is linear, the third and fourth sums in (28.1) become similar sums with $Q_\alpha$ and $\dot{Q}_\alpha$ in place
+\[\Delta\epsilon = n^{2n-3} h^n \omega_0 / 2^{3(n-1)} [(n-1)!]^2,\]\fn{Generally, the width $\Delta\epsilon$ of the region of instability in resonance near the frequency $2\omega_0/n$ is given by}\fn{a result due to M. BELL (\emph{Proceedings of the Glasgow Mathematical Association 3}, 132, 1957).}
+
+% Source PDF 114
+\origpage{85}%
+of the co-ordinates $x_t$ and the velocities $\dot{x}_t$. Denoting the coefficients in these new sums by $\lambda_{\alpha\beta\gamma}$ and $\mu_{\alpha\beta\gamma}$, we have the Lagrangian in the form
+\[L = \frac{1}{2} \sum_{\alpha} (Q_{\alpha}^2 - \omega_{\alpha}^2 Q_{\alpha}^2) + \frac{1}{2} \sum_{\alpha, \beta, \gamma} \lambda_{\alpha\beta\gamma} Q_{\alpha} Q_{\beta} Q_{\gamma} - \frac{1}{2} \sum_{\alpha, \beta, \gamma} \mu_{\alpha\beta\gamma} Q_{\alpha} Q_{\beta} Q_{\gamma}.\tag{28.2}\]
+We shall not pause to write out in their entirety the equations of motion derived from this Lagrangian. The important feature of these equations is that they are of the form
+\[\ddot{Q}_{\alpha} + \omega_{\alpha}^2 Q_{\alpha} = f_{\alpha}(Q, \dot{Q}, \ddot{Q}),\tag{28.3}\]
+where $f_{\alpha}$ are homogeneous functions, of degree two, of the co-ordinates $Q$ and their time derivatives.
+
+Using the method of successive approximations, we seek a solution of these equations in the form
+\[Q_x = Q_{\alpha}^{(1)} + Q_{\alpha}^{(2)},\tag{28.4}\]
+where $Q_{\alpha}^{(2)} \ll Q_{\alpha}^{(1)}$, and the $Q_{\alpha}^{(1)}$ satisfy the ‘unperturbed' equations $\ddot{Q}_x^{(1)} + \omega_{\alpha}^2 Q_{\alpha}^{(1)} = 0$, i.e.~they are ordinary harmonic oscillations:
+\[Q_{\alpha}^{(1)} = a_{\alpha} \cos(\omega_{\alpha} t + \alpha_{\alpha}).\tag{28.5}\]
+Retaining only the second-order terms on the right-hand side of (28.3) in the next approximation, we have for the $Q_{\alpha}^{(2)}$ the equations
+\[\ddot{Q}_{\alpha}^{(2)} + \omega_{\alpha}^2 Q_{\alpha}^{(2)} = f_{\alpha}(Q^{(1)}, \dot{Q}^{(1)}, \ddot{Q}^{(1)}),\tag{28.6}\]
+where (28.5) is to be substituted on the right. This gives a set of inhomogeneous linear differential equations, in which the right-hand sides can be represented as sums of simple periodic functions. For example,
+\[\begin{aligned} Q_x^{(1)} Q_{\beta}^{(1)} &= a_{\alpha} a_{\beta} \cos(\omega_{\alpha} t + \alpha_{\alpha}) \cos(\omega_{\beta} t + \alpha_{\beta}) \\ &= \frac{1}{2} a_{\alpha} a_{\beta} \{ \cos[(\omega_{\alpha} + \omega_{\beta})t + \alpha_{\alpha} + \alpha_{\beta}] + \cos[(\omega_{\alpha} - \omega_{\beta})t + \alpha_{\alpha} - \alpha_{\beta}] \}. \end{aligned}\]
+Thus the right-hand sides of equations (28.6) contain terms corresponding to oscillations whose frequencies are the sums and differences of the eigenfrequencies of the system. The solution of these equations must be sought in a form involving similar periodic factors, and so we conclude that, in the second approximation, additional oscillations with frequencies
+\[\omega_{\alpha} \pm \omega_{\beta},\tag{28.7}\]
+including the double frequencies $2\omega_{\alpha}$ and the frequency zero (corresponding to a constant displacement), are superposed on the normal oscillations of the system. These are called \emph{combination frequencies}. The corresponding amplitudes are proportional to the products $a_{\alpha} a_{\beta}$ (or the squares $a_{\alpha}^2$) of the corresponding normal amplitudes.
+
+In higher approximations, when further terms are included in the expansion of the Lagrangian, combination frequencies occur which are the sums and differences of more than two $\omega_{\alpha}$; and a further phenomenon also appears.
+
+% Source PDF 115
+\origpage{86}%
+In the third approximation, the combination frequencies include some which coincide with the original frequencies $\omega_\alpha (= \omega_\alpha + \omega_\beta - \omega_\beta)$. When the method described above is used, the right-hand sides of the equations of motion therefore include resonance terms, which lead to terms in the solution whose amplitude increases with time. It is physically evident, however, that the magnitude of the oscillations cannot increase of itself in a closed system with no external source of energy.
+
+In reality, the fundamental frequencies $\omega_\alpha$ in higher approximations are not equal to their ‘unperturbed' values $\omega_\alpha^{(0)}$ which appear in the quadratic expression for the potential energy. The increasing terms in the solution arise from an expansion of the type
+\[\cos(\omega_\alpha^{(0)} + \Delta\omega_\alpha)t \approx \cos\omega_\alpha^{(0)}t - t\Delta\omega_\alpha \sin\omega_\alpha^{(0)}t,\]
+which is obviously not legitimate when $t$ is sufficiently large.
+
+In going to higher approximations, therefore, the method of successive approximations must be modified so that the periodic factors in the solution shall contain the exact and not approximate values of the frequencies. The necessary changes in the frequencies are found by solving the equations and requiring that resonance terms should not in fact appear.
+
+We may illustrate this method by taking the example of anharmonic oscillations in one dimension, and writing the Lagrangian in the form
+\[L = \frac{1}{2}m\dot{x}^2 - \frac{1}{2}m\omega_0^2x^2 - \frac{1}{3}m\alpha x^3 - \frac{1}{4}m\beta x^4.\tag{28.8}\]
+The corresponding equation of motion is
+\[\ddot{x} + \omega_0^2x = -\alpha x^2 - \beta x^3.\tag{28.9}\]
+We shall seek the solution as a series of successive approximations: $x = x^{(1)} + x^{(2)} + x^{(3)}$, where
+\[x^{(1)} = a \cos \omega t,\tag{28.10}\]
+with the exact value of $\omega$, which in turn we express as $\omega = \omega_0 + \omega^{(1)} + \omega^{(2)} + \dots$ (The initial phase in $x^{(1)}$ can always be made zero by a suitable choice of the origin of time.) The form (28.9) of the equation of motion is not the most convenient, since, when (28.10) is substituted in (28.9), the left-hand side is not exactly zero. We therefore rewrite it as
+\[\frac{\omega_0^2}{\omega^2}\ddot{x} + \omega_0^2x = -\alpha x^2 - \beta x^3 - \left(1 - \frac{\omega_0^2}{\omega^2}\right)\ddot{x}.\tag{28.11}\]
+Putting $x = x^{(1)} + x^{(2)}$, $\omega = \omega_0 + \omega^{(1)}$ and omitting terms of above the second order of smallness, we obtain for $x^{(2)}$ the equation
+\[\begin{aligned} \ddot{x}^{(2)} + \omega_0^2x^{(2)} &= -\alpha a^2 \cos^2\omega t + 2\omega_0\omega^{(1)}a \cos\omega t \\ &= -\frac{1}{2}\alpha a^2 - \frac{1}{2}\alpha a^2 \cos 2\omega t + 2\omega_0\omega^{(1)}a \cos\omega t. \end{aligned}\]
+The condition for the resonance term to be absent from the right-hand side is simply $\omega^{(1)} = 0$, in agreement with the second approximation discussed
+% Source PDF 116
+\origpage{87}%
+at the beginning of this section. Solving the inhomogeneous linear equation in the usual way, we have
+\[x^{(2)} = -\frac{\alpha a^2}{2\omega_0^2} + \frac{\alpha a^2}{6\omega_0^2} \cos 2\omega t.\tag{28.12}\]
+Putting in (28.11) $x = x^{(1)} + x^{(2)} + x^{(3)}$, $\omega = \omega_0 + \omega^{(2)}$, we obtain the equation for $x^{(3)}$
+\[\ddot{x}^{(3)} + \omega_0^2 x^{(3)} = -2\alpha x^{(1)} x^{(2)} - \beta x^{(1)3} + 2\omega_0 \omega^{(2)} x^{(1)}\]
+or, substituting on the right-hand side (28.10) and (28.12) and effecting a simple transformation,
+\[\begin{aligned} \ddot{x}^{(3)} + \omega_0^2 x^{(3)} &= a^3 \left[ \frac{1}{4}\beta - \frac{\alpha^2}{6\omega_0^2} \right] \cos 3\omega t + \\ &\quad + a \left[ 2\omega_0 \omega^{(2)} + \frac{5a^2\alpha^2}{6\omega_0^2} - \frac{3}{4}a^2\beta \right] \cos \omega t. \end{aligned}\]
+Equating to zero the coefficient of the resonance term $\cos \omega t$, we find the correction to the fundamental frequency, which is proportional to the squared amplitude of the oscillations:
+\[\omega^{(2)} = \left( \frac{3\beta}{8\omega_0} - \frac{5x^2}{12\omega_0^3} \right) a^2.\tag{28.13}\]
+The combination oscillation of the third order is
+\[x^{(3)} = \frac{a^3}{16\omega_0^2} \left( \frac{\alpha^2}{3\omega_0^2} - \frac{1}{2}\beta \right) \cos 3\omega t.\tag{28.14}\]
+\section{Resonance in non-linear oscillations}
+
+When the anharmonic terms in forced oscillations of a system are taken into account, the phenomena of resonance acquire new properties.
+
+Adding to the right-hand side of equation (28.9) an external periodic force of frequency $\gamma$, we have
+\[\ddot{x} + 2\lambda\dot{x} + \omega_0^2 x = (f/m) \cos \gamma t - x x^2 - \beta x^3;\tag{29.1}\]
+here the frictional force, with damping coefficient $\lambda$ (assumed small) has also been included. Strictly speaking, when non-linear terms are included in the equation of free oscillations, the terms of higher order in the amplitude of the external force (such as occur if it depends on the displacement $x$) should also be included. We shall omit these terms merely to simplify the formulae; they do not affect the qualitative results.
+
+Let $\gamma = \omega_0 + \epsilon$ with $\epsilon$ small, i.e.~$\gamma$ be near the resonance value. To ascertain the resulting type of motion, it is not necessary to consider equation (29.1) if we argue as follows. In the linear approximation, the amplitude $b$ is given
+% Source PDF 117
+\origpage{88}%
+near resonance, as a function of the amplitude $f$ and frequency $\gamma$ of the external force, by formula (26.7), which we write as
+\[b^2(\epsilon^2 + \lambda^2) = f^2/4m^2\omega_0^2.\tag{29.2}\]
+The non-linearity of the oscillations results in the appearance of an amplitude dependence of the eigenfrequency, which we write as
+\[\omega_0 + \kappa b^2,\tag{29.3}\]
+the constant $\kappa$ being a definite function of the anharmonic coefficients (see (28.13)). Accordingly, we replace $\omega_0$ by $\omega_0 + \kappa b^2$ in formula (29.2) (or, more precisely, in the small difference $\gamma - \omega_0$). With $\gamma - \omega_0 = \epsilon$, the resulting equation is
+\[b^2[(\epsilon - \kappa b^2)^2 + \lambda^2] = f^2/4m^2\omega_0^2\tag{29.4}\]
+or
+\[\epsilon = \kappa b^2 \pm \sqrt{[(f/2m\omega_0 b)^2 - \lambda^2]}.\]
+Equation (29.4) is a cubic equation in $b^2$, and its real roots give the amplitude of the forced oscillations. Let us consider how this amplitude depends on the frequency of the external force for a given amplitude $f$ of that force.
+
+When $f$ is sufficiently small, the amplitude $b$ is also small, so that powers of $b$ above the second may be neglected in (29.4), and we return to the form of $b(\epsilon)$ given by (29.2), represented by a symmetrical curve with a maximum at the point $\epsilon = 0$ (Fig.~32a). As $f$ increases, the curve changes its shape, though at first it retains its single maximum, which moves to positive $\epsilon$ if $\kappa > 0$ (Fig.~32b). At this stage only one of the three roots of equation (29.4) is real.
+
+When $f$ reaches a certain value $f_k$ (to be determined below), however, the nature of the curve changes. For all $f > f_k$ there is a range of frequencies in which equation (29.4) has three real roots, corresponding to the portion \emph{BCDE} in Fig.~32c.
+
+The limits of this range are determined by the condition $\dd b/\dd \epsilon = \infty$ which holds at the points $D$ and $C$. Differentiating equation (29.4) with respect to $\epsilon$, we have
+\[\dd b/\dd \epsilon = (-\epsilon b + \kappa b^3)/(\epsilon^2 + \lambda^2 - 4\kappa\epsilon b^2 + 3\kappa^2 b^4).\]
+Hence the points $D$ and $C$ are determined by the simultaneous solution of the equations
+\[\epsilon^2 - 4\kappa b^2\epsilon + 3\kappa^2 b^4 + \lambda^2 = 0\tag{29.5}\]
+and (29.4). The corresponding values of $\epsilon$ are both positive. The greatest amplitude is reached where $\dd b/\dd \epsilon = 0$. This gives $\epsilon = \kappa b^2$, and from (29.4) we have
+\[b_{\max} = f/2m\omega_0\lambda;\tag{29.6}\]
+this is the same as the maximum value given by (29.2).
+
+% Source PDF 118
+\origpage{89}%
+It may be shown (though we shall not pause to do so here\fn{The proof is given by, for example, N. N. BOGOLIUBOV and Y. A. MITROPOLSKY, \emph{Asymptotic Methods in the Theory of Non-Linear Oscillations}, Hindustan Publishing Corporation, Delhi 1961.}) that, of the three real roots of equation (29.4), the middle one (represented by the dotted part \emph{CD} of the curve in Fig.~32c) corresponds to unstable oscillations of the system: any action, no matter how slight, on a system in such a state causes it to oscillate in a manner corresponding to the largest or smallest root (\emph{BC} or \emph{DE}). Thus only the branches \emph{ABC} and \emph{DEF} correspond to actual oscillations of the system. A remarkable feature here is the existence of a range of frequencies in which two different amplitudes of oscillation are possible. For example, as the frequency of the external force gradually increases, the amplitude of the forced oscillations increases along \emph{ABC}. At \emph{C} there is a discontinuity of the amplitude, which falls abruptly to the value corresponding to \emph{E}, afterwards decreasing along the curve \emph{EF} as the frequency increases further. If the frequency is now diminished, the amplitude of the forced oscillations varies along \emph{FD}, afterwards increasing discontinuously from \emph{D} to \emph{B} and then decreasing along \emph{BA}.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig32}
+  \caption{}\label{fig:32}
+\end{figure}
+
+To calculate the value of $f_k$, we notice that it is the value of $f$ for which the two roots of the quadratic equation in $b^2$ (29.5) coincide; for $f = f_k$, the section \emph{CD} reduces to a point of inflection. Equating to zero the discriminant
+% Source PDF 119
+\origpage{90}%
+of (29.5), we find $\epsilon^2 = 3\lambda^2$, and the corresponding double root is $\kappa b^2 = 2\epsilon/3$. Substitution of these values of $b$ and $\epsilon$ in (29.4) gives
+\[32m^2\omega_0^2\lambda^3/3\sqrt{3}|\kappa|.\tag{29.7}\]
+Besides the change in the nature of the phenomena of resonance at frequencies $\gamma \approx \omega_0$, the non-linearity of the oscillations leads also to new resonances in which oscillations of frequency close to $\omega_0$ are excited by an external force of frequency considerably different from $\omega_0$.
+
+Let the frequency of the external force $\gamma \approx \frac{1}{2}\omega_0$, i.e.~$\gamma = \frac{1}{2}\omega_0 + \epsilon$. In the first (linear) approximation, it causes oscillations of the system with the same frequency and with amplitude proportional to that of the force:
+\[x^{(1)} = (4f/3m\omega_0^2) \cos(\frac{1}{2}\omega_0 + \epsilon)t\]
+(see (22.4)). When the non-linear terms are included (second approximation), these oscillations give rise to terms of frequency $2\gamma \approx \omega_0$ on the right-hand side of the equation of motion (29.1). Substituting $x^{(1)}$ in the equation
+\[\ddot{x}^{(2)} + 2\lambda\dot{x}^{(2)} + \omega_0^2x^{(2)} + \alpha x^{(2)2} + \beta x^{(2)3} = -\alpha x^{(1)2},\]
+using the cosine of the double angle and retaining only the resonance term on the right-hand side, we have
+\[\ddot{x}^{(2)} + 2\lambda\dot{x}^{(2)} + \omega_0^2x^{(2)} + \alpha x^{(2)2} + \beta x^{(2)3} = -(8\alpha f^2/9m^2\omega_0^4) \cos(\omega_0 + 2\epsilon)t.\tag{29.8}\]
+This equation differs from (29.1) only in that the amplitude $f$ of the force is replaced by an expression proportional to $f^2$. This means that the resulting resonance is of the same type as that considered above for frequencies $\gamma \approx \omega_0$, but is less strong. The function $b(\epsilon)$ is obtained by replacing $f$ by $-8\alpha f^2/9m\omega_0^4$, and $\epsilon$ by $2\epsilon$, in (29.4):
+\[b^2[(2\epsilon - \kappa b^2)^2 + \lambda^2] = 16x^2f^4/81m^4\omega_0^{10}.\tag{29.9}\]
+Next, let the frequency of the external force be $\gamma = 2\omega_0 + \epsilon$. In the first approximation, we have $x^{(1)} = -(f/3m\omega_0^2) \cos(2\omega_0 + \epsilon)t$. On substituting $x = x^{(1)} + x^{(2)}$ in equation (29.1), we do not obtain terms representing an external force in resonance such as occurred in the previous case. There is, however, a parametric resonance resulting from the third-order term proportional to the product $x^{(1)}x^{(2)}$. If only this is retained out of the non-linear terms, the equation for $x^{(2)}$ is
+\[\ddot{x}^{(2)} + 2\lambda\dot{x}^{(2)} + \omega_0^2x^{(2)} = -2\alpha x^{(1)}x^{(2)}\]
+or
+\[\ddot{x}^{(2)} + 2\lambda\dot{x}^{(2)} + \omega_0^2 \left[ 1 - \frac{2\alpha f}{3m\omega_0^4} \cos(2\omega_0 + \epsilon)t \right] x^{(2)} = 0,\tag{29.10}\]
+i.e.~an equation of the type (27.8) (including friction), which leads, as we have seen, to an instability of the oscillations in a certain range of frequencies.
+
+% Source PDF 120
+\origpage{91}%
+This equation, however, does not suffice to determine the resulting amplitude of the oscillations. The attainment of a finite amplitude involves non-linear effects, and to include these in the equation of motion we must retain also the terms non-linear in $x^{(2)}$:
+\[\ddot{x}^{(2)} + 2\lambda\dot{x}^{(2)} + \omega_0^2 x^{(2)} + \alpha x^{(2)2} + \beta x^{(2)3} = (2\alpha f/3m\omega_0^2)x^{(2)} \cos(2\omega_0 + \epsilon)t.\tag{29.11}\]
+The problem can be considerably simplified by virtue of the following fact. Putting on the right-hand side of (29.11) $x^{(2)} = b \cos[(\omega_0 + \frac{1}{2}\epsilon)t + \delta]$, where $b$ is the required amplitude of the resonance oscillations and $\delta$ a constant phase difference which is of no importance in what follows, and writing the product of cosines as a sum, we obtain a term $(\alpha f b/3m\omega_0^2) \cos[(\omega_0 + \frac{1}{2}\epsilon)t - \delta]$ of the ordinary resonance type (with respect to the eigenfrequency $\omega_0$ of the system). The problem thus reduces to that considered at the beginning of this section, namely ordinary resonance in a non-linear system, the only differences being that the amplitude of the external force is here represented by $\alpha f b/3\omega_0^2$, and $\epsilon$ is replaced by $\frac{1}{2}\epsilon$. Making this change in equation (29.4), we have
+\[b^2[(\frac{1}{2}\epsilon - \kappa b^2)^2 + \lambda^2] = \alpha^2 f^2 b^2/36m^2\omega_0^6.\]
+Solving for $b$, we find the possible values of the amplitude:
+\[b = 0,\tag{29.12}\]
+\[b^2 = \frac{1}{\kappa}[\frac{1}{2}\epsilon + \sqrt{\{(\alpha f/6m\omega_0^3)^2 - \lambda^2\}}],\tag{29.13}\]
+\[b^2 = \frac{1}{\kappa}[\frac{1}{2}\epsilon - \sqrt{\{(\alpha f/6m\omega_0^3)^2 - \lambda^2\}}].\tag{29.14}\]
+Figure 33 shows the resulting dependence of $b$ on $\epsilon$ for $\kappa > 0$; for $\kappa < 0$ the curves are the reflections (in the $b$-axis) of those shown. The points $B$ and $C$ correspond to the values $\epsilon = \pm \sqrt{\{(\alpha f/3m\omega_0^3)^2 - 4\lambda^2\}}$. To the left of $B$, only the value $b = 0$ is possible, i.e.~there is no resonance, and oscillations of frequency near $\omega_0$ are not excited. Between $B$ and $C$ there are two roots, $b = 0$ ($BC$) and (29.13) ($BE$). Finally, to the right of $C$ there are three roots (29.12)--(29.14). Not all these, however, correspond to stable oscillations. The value $b = 0$ is unstable on $BC$, \fn{This segment corresponds to the region of parametric resonance (27.12), and a comparison of (29.10) and (27.8) gives $|h| = 2\alpha f/3m\omega_0^4$. The condition $|2\alpha f/3m\omega_0^3| > 4\lambda$ for which the phenomenon can exist corresponds to $h > h_k$.} and it can also be shown that the middle root (29.14) always gives instability. The unstable values of $b$ are shown in Fig.~33 by dashed lines.
+
+Let us examine, for example, the behaviour of a system initially ‘at rest' \fn{It should be recalled that only resonance phenomena are under consideration. If these phenomena are absent, the system is not literally at rest, but executes small fc rced oscillations of frequency $\gamma$.} as the frequency of the external force is gradually diminished. Until the point
+% Source PDF 121
+\origpage{92}%
+$C$ is reached, $b = 0$, but at $C$ the state of the system passes discontinuously to the branch $EB$. As $\epsilon$ decreases further, the amplitude of the oscillations decreases to zero at $B$. When the frequency increases again, the amplitude increases along $BE$. \fn{It must be noticed, however, that all the formulae derived here are valid only when the amplitude $b$ (and also $\epsilon$) is sufficiently small. In reality, the curves $BE$ and $CF$ meet, and at their point of intersection the oscillation ceases; thereafter, $b = 0$.}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig33}
+  \caption{}\label{fig:33}
+\end{figure}
+
+The cases of resonance discussed above are the principal ones which may occur in a non-linear oscillating system. In higher approximations, resonances appear at other frequencies also. Strictly speaking, a resonance must occur at every frequency $\gamma$ for which $n\gamma + m\omega_0 = \omega_0$ with $n$ and $m$ integers, i.e.~for every $\gamma = p\omega_0/q$ with $p$ and $q$ integers. As the degree of approximation increases, however, the strength of the resonances, and the widths of the frequency ranges in which they occur, decrease so rapidly that in practice only the resonances at frequencies $\gamma \approx p\omega_0/q$ with small $p$ and $q$ can be observed.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the function $b(\epsilon)$ for resonance at frequencies $\gamma \approx 3\omega_0$.
+
+\solution In the first approximation, $x^{(1)} = -(f/8m\omega_0^2) \cos(3\omega_0 + \epsilon)t$. For the second approximation $x^{(2)}$ we have from (29.1) the equation
+\[x^{(2)} + 2\lambda x^{(2)} + \omega_0^2 x^{(2)} + \alpha x^{(2)2} + \beta x^{(2)3} = -3\beta x^{(1)} x^{(2)2},\]
+where only the term which gives the required resonance has been retained on the right-hand side. Putting $x^{(2)} = b \cos[(\omega_0 + \frac{1}{2}\epsilon)t + \delta]$ and taking the resonance term out of the product of three cosines, we obtain on the right-hand side the expression
+\[(3\beta b^2 f/32m\omega_0^2) \cos[(\omega_0 + \frac{1}{2}\epsilon)t - 2\delta].\]
+Hence it is evident that $b(\epsilon)$ is obtained by replacing $f$ by $3\beta b^2 f/32\omega_0^2$, and $\epsilon$ by $\frac{1}{2}\epsilon$, in (29.4):
+\[b^2 [(\frac{1}{2}\epsilon - \kappa b^2)^2 + \lambda^2] = (9\beta^2 f^2/2^{1/2} m^2 \omega_0^6) b^4 \equiv A b^4.\]
+The roots of this equation are
+\[b = 0, \quad b^2 = \frac{\epsilon}{3\kappa} + \frac{A}{2\kappa^2} \pm \frac{1}{\kappa} \sqrt{\left(\frac{\epsilon A}{3\kappa} + \frac{A^2}{4\kappa^2} - \lambda^2\right)}.\]
+Fig.~34 shows a graph of the function $b(\epsilon)$ for $\kappa > 0$. Only the value $b = 0$ (the $\epsilon$-axis) and the branch $AB$ corresponds to stability. The point $A$ corresponds to $\epsilon_k = 3(4\kappa^2\lambda^2 - A^2)/4\kappa A$,
+% Source PDF 122
+\origpage{93}%
+$b_k^2 = (4\kappa^2\lambda^2 + A^2)/4\kappa^2 A$. Oscillations exist only for $\epsilon > \epsilon_k$, and then $b > b_k$. Since the state $b = 0$ is always stable, an initial ``push'' is necessary in order to excite oscillations.
+
+The formulae given above are valid only for small $\epsilon$. This condition is satisfied if $\lambda$ is small and also the amplitude of the force is such that $\kappa\lambda^2/\omega_0 \ll A \ll \kappa\omega_0$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig34}
+  \caption{}\label{fig:34}
+\end{figure}
+
+\section{Motion in a rapidly oscillating field}
+
+Let us consider the motion of a particle subject both to a time-independent field of potential $U$ and to a force
+\[f = f_1 \cos \omega t + f_2 \sin \omega t\tag{30.1}\]
+which varies in time with a high frequency $\omega$ ($f_1, f_2$ being functions of the co-ordinates only). By a ``high'' frequency we mean one such that $\omega \gg 1/T$, where $T$ is the order of magnitude of the period of the motion which the particle would execute in the field $U$ alone. The magnitude of $f$ is not assumed small in comparison with the forces due to the field $U$, but we shall assume that the oscillation (denoted below by $\xi$) of the particle as a result of this force is small.
+
+To simplify the calculations, let us first consider motion in one dimension in a field depending only on the space co-ordinate $x$. Then the equation of motion of the particle is\fn{The co-ordinate $x$ need not be Cartesian, and the coefficient $m$ is therefore not necessarily the mass of the particle, nor need it be constant as has been assumed in (30.2). This assumption, however, does not affect the final result (see the last footnote to this section).}
+\[m\ddot{x} = -\dd U/\dd x + f.\tag{30.2}\]
+It is evident, from the nature of the field in which the particle moves, that it will traverse a smooth path and at the same time execute small oscillations of frequency $\omega$ about that path. Accordingly, we represent the function $x(t)$ as a sum:
+\[x(t) = X(t) + \xi(t),\tag{30.3}\]
+where $\xi(t)$ corresponds to these small oscillations.
+
+The mean value of the function $\xi(t)$ over its period $2\pi/\omega$ is zero, and the function $X(t)$ changes only slightly in that time. Denoting this average by a bar, we therefore have $\tilde{x} = X(t)$, i.e.~$X(t)$ describes the ``smooth'' motion of
+% Source PDF 123
+\origpage{94}%
+the particle averaged over the rapid oscillations. We shall derive an equation which determines the function $X(t)$.\fn{The principle of this derivation is due to P. L. KAPITZA (1951).}
+
+Substituting (30.3) in (30.2) and expanding in powers of $\xi$ as far as the first-order terms, we obtain
+\[m\ddot{X} + m\ddot{\xi} = -\frac{\dd U}{\dd x} - \xi \frac{\dd ^2U}{\dd x^2} + f(X, t) + \xi \frac{\partial f}{\partial X}.\tag{30.4}\]
+This equation involves both oscillatory and ``smooth'' terms, which must evidently be separately equal. For the oscillating terms we can put simply
+\[m\ddot{\xi} = f(X, t);\tag{30.5}\]
+the other terms contain the small factor $\xi$ and are therefore of a higher order of smallness (but the derivative $\ddot{\xi}$ is proportional to the large quantity $\omega^2$ and so is not small). Integrating equation (30.5) with the function $f$ given by (30.1) (regarding $X$ as a constant), we have
+\[\xi = -f/m\omega^2.\tag{30.6}\]
+Next, we average equation (30.4) with respect to time (in the sense discussed above). Since the mean values of the first powers of $f$ and $\xi$ are zero, the result is
+\[m\ddot{X} = -\frac{\dd U}{\dd X} + \xi \frac{\overline{\partial f}}{\partial X} = -\frac{\dd U}{\dd X} - \frac{1}{m\omega^2} \overline{f} \frac{\partial f}{\partial X},\]
+which involves only the function $X(t)$. This equation can be written
+\[m\ddot{X} = -\dd U_{\text{eff}}/\dd X,\tag{30.7}\]
+where the ``effective potential energy'' is defined as\fn{By means of somewhat more lengthy calculations it is easy to show that formulae (30.7) and (30.8) remain valid even if $m$ is a function of $x$.}
+\[\begin{aligned} U_{\text{eff}} &= U + \overline{f^2}/2m\omega^2 \\ &= U + (f_1^2 + f_2^2)/4m\omega^2. \end{aligned}\tag{30.8}\]
+Comparing this expression with (30.6), we easily see that the term added to $U$ is just the mean kinetic energy of the oscillatory motion:
+\[U_{\text{eff}} = U + \frac{1}{2}m\ddot{\xi}^2.\tag{30.9}\]
+Thus the motion of the particle averaged over the oscillations is the same as if the constant potential $U$ were augmented by a constant quantity proportional to the squared amplitude of the variable field.
+
+% Source PDF 124
+\origpage{95}%
+The result can easily be generalised to the case of a system with any number of degrees of freedom, described by generalised co-ordinates $q_i$. The effective potential energy is then given not by (30.8), but by
+\[U_{\text{eff}} = U + \frac{1}{2\omega^2} \sum_{i,k} a^{-1} \overline{ikf_i f_k} \\ = U + \sum_{i,k} \frac{1}{2} a_{ik} \dot{\xi}_i \dot{\xi}_k,\tag{30.10}\]
+where the quantities $a^{-1}_{ik}$, which are in general functions of the co-ordinates, are the elements of the matrix inverse to the matrix of the coefficients $a_{ik}$ in the kinetic energy (5.5) of the system.
+
+\problems
+
+\problem Determine the positions of stable equilibrium of a pendulum whose point of support oscillates vertically with a high frequency $\gamma$ ($\gg \sqrt{(g/l)}$).
+
+\solution From the Lagrangian derived in \S{}5, Problem 3(c), we see that in this case the variable force is $f = -mla\gamma^2 \cos \gamma t \sin \phi$ (the quantity $x$ being here represented by the angle $\phi$). The ‘‘effective potential energy'' is therefore $U_{\text{eff}} = mgl[-\cos \phi + (a^2\gamma^2/4gl) \sin^2\phi]$. The positions of stable equilibrium correspond to the minima of this function. The vertically downward position ($\phi = 0$) is always stable. If the condition $a^2\gamma^2 > 2gl$ holds, the vertically upward position ($\phi = \pi$) is also stable.
+
+\problem The same as Problem 1, but for a pendulum whose point of support oscillates horizontally.
+
+\solution From the Lagrangian derived in \S{}5, Problem 3(b), we find $f = mla\gamma^2 \cos \gamma t \cos \phi$ and $U_{\text{eff}} = mgl[-\cos \phi + (a^2\gamma^2/4gl) \cos^2\phi]$. If $a^2\gamma^2 < 2gl$, the position $\phi = 0$ is stable. If $a^2\gamma^2 > 2gl$, on the other hand, the stable equilibrium position is given by $\cos \phi = 2gl/a^2\gamma^2$.

@@ -1,0 +1,48 @@
+<div data-bbox="139 61 177 79" data-label="Page-Header">
+<p>§36</p>
+</div>
+<div data-bbox="418 61 576 79" data-label="Page-Header">
+<p><i>Euler's equations</i></p>
+</div>
+<div data-bbox="820 61 861 78" data-label="Page-Header">
+<p>115</p>
+</div>
+<div data-bbox="137 96 860 132" data-label="Text">
+<p>Using this general formula, we can immediately write equations (34.1) and (34.3) in the form</p>
+</div>
+<div data-bbox="298 140 861 180" data-label="Equation-Block">
+<math display="block">\frac{d'\mathbf{P}}{dt} + \boldsymbol{\Omega} \times \mathbf{P} = \mathbf{F}, \quad \frac{d'\mathbf{M}}{dt} + \boldsymbol{\Omega} \times \mathbf{M} = \mathbf{K}. \quad (36.2)</math>
+</div>
+<div data-bbox="137 187 861 277" data-label="Text">
+<p>Since the differentiation with respect to time is here performed in the moving system of co-ordinates, we can take the components of equations (36.2) along the axes of that system, putting <math>(d'\mathbf{P}/dt)_1 = dP_1/dt, \dots, (d'\mathbf{M}/dt)_1 = dM_1/dt, \dots</math>, where the suffixes 1, 2, 3 denote the components along the axes <math>x_1, x_2, x_3</math>. In the first equation we replace <math>\mathbf{P}</math> by <math>\mu\mathbf{V}</math>, obtaining</p>
+</div>
+<div data-bbox="330 285 861 417" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \mu \left( \frac{dV_1}{dt} + \Omega_2 V_3 - \Omega_3 V_2 \right) &amp;= F_1, \\ \mu \left( \frac{dV_2}{dt} + \Omega_3 V_1 - \Omega_1 V_3 \right) &amp;= F_2, \\ \mu \left( \frac{dV_3}{dt} + \Omega_1 V_2 - \Omega_2 V_1 \right) &amp;= F_3. \end{aligned} \right\} \quad (36.3)</math>
+</div>
+<div data-bbox="137 426 861 464" data-label="Text">
+<p>If the axes <math>x_1, x_2, x_3</math> are the principal axes of inertia, we can put <math>M_1 = I_1 \Omega_1</math>, etc., in the second equation (36.2), obtaining</p>
+</div>
+<div data-bbox="318 471 861 536" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} I_1 d\Omega_1/dt + (I_3 - I_2)\Omega_2\Omega_3 &amp;= K_1, \\ I_2 d\Omega_2/dt + (I_1 - I_3)\Omega_3\Omega_1 &amp;= K_2, \\ I_3 d\Omega_3/dt + (I_2 - I_1)\Omega_1\Omega_2 &amp;= K_3. \end{aligned} \right\} \quad (36.4)</math>
+</div>
+<div data-bbox="137 544 398 562" data-label="Text">
+<p>These are <i>Euler's equations</i>.</p>
+</div>
+<div data-bbox="159 561 712 580" data-label="Text">
+<p>In free rotation, <math>\mathbf{K} = 0</math>, so that Euler's equations become</p>
+</div>
+<div data-bbox="318 590 861 655" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} d\Omega_1/dt + (I_3 - I_2)\Omega_2\Omega_3/I_1 &amp;= 0, \\ d\Omega_2/dt + (I_1 - I_3)\Omega_3\Omega_1/I_2 &amp;= 0, \\ d\Omega_3/dt + (I_2 - I_1)\Omega_1\Omega_2/I_3 &amp;= 0. \end{aligned} \right\} \quad (36.5)</math>
+</div>
+<div data-bbox="137 663 861 734" data-label="Text">
+<p>As an example, let us apply these equations to the free rotation of a symmetrical top, which has already been discussed. Putting <math>I_1 = I_2</math>, we find from the third equation <math>\Omega_3 = 0</math>, i.e. <math>\Omega_3 = \text{constant}</math>. We then write the first two equations as <math>\Omega_1 = -\omega\Omega_2, \Omega_2 = \omega\Omega_1</math>, where</p>
+</div>
+<div data-bbox="408 744 861 763" data-label="Equation-Block">
+<math display="block">\omega = \Omega_3(I_3 - I_1)/I_1 \quad (36.6)</math>
+</div>
+<div data-bbox="137 773 861 843" data-label="Text">
+<p>is a constant. Multiplying the second equation by <math>i</math> and adding, we have <math>d(\Omega_1 + i\Omega_2)/dt = i\omega(\Omega_1 + i\Omega_2)</math>, so that <math>\Omega_1 + i\Omega_2 = A \exp(i\omega t)</math>, where <math>A</math> is a constant, which may be made real by a suitable choice of the origin of time. Thus</p>
+</div>
+<div data-bbox="314 852 861 870" data-label="Equation-Block">
+<math display="block">\Omega_1 = A \cos \omega t \quad \Omega_2 = A \sin \omega t. \quad (36.7)</math>
+</div>

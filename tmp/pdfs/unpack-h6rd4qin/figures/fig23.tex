@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\coordinate(A)at(68:2.32);
+\draw[section hatch](-.4,-.19)rectangle(.4,0);
+\draw[guide](0,0)--(0,4.79) (46:2.32)arc(46:124:2.32);
+\draw[track](0,0)--node[right=2pt]{$r$}(A)node[pt,label=right:$m$]{};
+\draw[FieldTeal,thick,decorate,decoration={coil,aspect=.32,segment length=4.5pt,amplitude=2.4pt}](A)--(0,4.79)node[pt]{};
+\draw[ang](0,1.15)arc(90:68:1.15);\node[AngleInk]at(79:1.61){$\phi$};
+\draw[guide](-.8,4.79)--(0,4.79) (-.8,2.32)--(0,2.32);
+\draw[dim](-.64,2.32)--node[left]{$l$}(-.64,4.79);
+\end{tikzpicture}

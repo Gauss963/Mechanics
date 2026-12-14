@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](0,-2.96)--(0,3.07)node[right]{$y$};
+\draw[axisline](-2,0)--(2.55,0)node[right]{$x$};
+\draw[track,domain=-2.78:2.78,samples=71,smooth,variable=\t]plot({2.5-1.5*sqrt(1+\t*\t/2.25)},\t);
+\draw[guide](-.95,2)--(0,2) (1,0)--(1,-2.21);
+\draw[dim](-.72,0)--node[fill=white]{$p$}(-.72,2);
+\draw[dim](0,-2.11)--(1,-2.11)node[midway,below right]{$a(e-1)$};
+\end{tikzpicture}

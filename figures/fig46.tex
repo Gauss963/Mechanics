@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\coordinate(T)at(1.4,5.39);
+\draw[guide](0,3.04)ellipse(2.8 and .9);
+\draw[track,fill=BodyBlue!9](-.94,-1.19)..controls(-.82,.21)and(.25,1.1)..(.94,1.19)..controls(.86,-.2)and(-.25,-1.1)..cycle;
+\draw[guide](-.94,-1.19)--(2.74,3.47) (0,0)--(-1.47,1.16)node[left]{$x_1$} (0,3.04)--(T)--(1.4,1.77);
+\draw[axisline](0,0)--(0,5.85)node[above]{$\mathbf M$};
+\draw[alt](0,0)--(0,3.04)node[left]{$\boldsymbol\Omega_{\rm pr}$};
+\draw[track,->](0,0)--(2.74,3.47)node[right]{$x_3$};
+\draw[vec](0,0)--(T)node[right]{$\boldsymbol\Omega$};
+\draw[ang](0,.74)arc(90:51.7:.74);
+\node[AngleInk]at(63:.97){$\theta$};
+\end{tikzpicture}

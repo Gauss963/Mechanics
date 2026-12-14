@@ -1,0 +1,6 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](-3.43,0)--(3.5,0)node[right]{$\epsilon$};
+\draw[axisline](0,-.1)--(0,3.58)node[right]{$I/I(0)$};
+\draw[track,domain=-3.23:3.23,samples=95,smooth]plot(\x,{2.8/(1+(\x/1.46)^2)});
+\draw[guide](-1.46,0)node[below]{$-\lambda$}--(-1.46,1.4)--node[above right]{$\frac12$}(1.46,1.4)--(1.46,0)node[below]{$\lambda$};
+\end{tikzpicture}

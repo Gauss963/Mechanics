@@ -1,0 +1,39 @@
+<div data-bbox="143 60 171 76" data-label="Page-Header">98</div>
+<div data-bbox="390 60 614 78" data-label="Page-Header">Motion of a Rigid Body</div>
+<div data-bbox="822 60 862 78" data-label="Page-Header">§32</div>
+<div data-bbox="140 95 862 165" data-label="Text">
+<p>rotate with angular velocities <math>\Omega</math> which are equal in magnitude and parallel in direction. This enables us to call <math>\Omega</math> the <i>angular velocity of the body</i>. The velocity of the translational motion, however, does not have this "absolute" property.</p>
+</div>
+<div data-bbox="139 165 861 289" data-label="Text">
+<p>It is seen from the first formula (31.3) that, if <math>\mathbf{V}</math> and <math>\Omega</math> are, at any given instant, perpendicular for some choice of the origin <math>O</math>, then <math>\mathbf{V}'</math> and <math>\Omega'</math> are perpendicular for any other origin <math>O'</math>. Formula (31.2) shows that in this case the velocities <math>\mathbf{v}</math> of all points in the body are perpendicular to <math>\Omega</math>. It is then always possible† to choose an origin <math>O'</math> whose velocity <math>\mathbf{V}'</math> is zero, so that the motion of the body at the instant considered is a pure rotation about an axis through <math>O'</math>. This axis is called the <i>instantaneous axis of rotation</i>.‡</p>
+</div>
+<div data-bbox="138 288 860 359" data-label="Text">
+<p>In what follows we shall always suppose that the origin of the moving system is taken to be at the centre of mass of the body, and so the axis of rotation passes through the centre of mass. In general both the magnitude and the direction of <math>\Omega</math> vary during the motion.</p>
+</div>
+<div data-bbox="140 376 389 394" data-label="Section-Header">
+<h3>§32. The inertia tensor</h3>
+</div>
+<div data-bbox="138 397 859 468" data-label="Text">
+<p>To calculate the kinetic energy of a rigid body, we may consider it as a discrete system of particles and put <math>T = \sum \frac{1}{2}mv^2</math>, where the summation is taken over all the particles in the body. Here, and in what follows, we simplify the notation by omitting the suffix which denumerates the particles.</p>
+</div>
+<div data-bbox="160 468 421 486" data-label="Text">
+<p>Substitution of (31.2) gives</p>
+</div>
+<div data-bbox="196 489 808 511" data-label="Equation-Block">
+<math display="block">T = \sum \frac{1}{2}m(\mathbf{V} + \Omega \times \mathbf{r})^2 = \sum \frac{1}{2}mV^2 + \sum m\mathbf{V} \cdot \Omega \times \mathbf{r} + \sum \frac{1}{2}m(\Omega \times \mathbf{r})^2.</math>
+</div>
+<div data-bbox="136 513 859 635" data-label="Text">
+<p>The velocities <math>\mathbf{V}</math> and <math>\Omega</math> are the same for every point in the body. In the first term, therefore, <math>\frac{1}{2}V^2</math> can be taken outside the summation sign, and <math>\sum m</math> is just the mass of the body, which we denote by <math>\mu</math>. In the second term we put <math>\sum m\mathbf{V} \cdot \Omega \times \mathbf{r} = \sum m\mathbf{r} \cdot \mathbf{V} \times \Omega = \mathbf{V} \times \Omega \cdot \sum m\mathbf{r}</math>. Since we take the origin of the moving system to be at the centre of mass, this term is zero, because <math>\sum m\mathbf{r} = 0</math>. Finally, in the third term we expand the squared vector product. The result is</p>
+</div>
+<div data-bbox="327 635 858 656" data-label="Equation-Block">
+<math display="block">T = \frac{1}{2}\mu V^2 + \frac{1}{2} \sum m[\Omega^2 \mathbf{r}^2 - (\Omega \cdot \mathbf{r})^2]. \quad (32.1)</math>
+</div>
+<div data-bbox="136 662 859 802" data-label="Text">
+<p>Thus the kinetic energy of a rigid body can be written as the sum of two parts. The first term in (32.1) is the kinetic energy of the translational motion, and is of the same form as if the whole mass of the body were concentrated at the centre of mass. The second term is the kinetic energy of the rotation with angular velocity <math>\Omega</math> about an axis passing through the centre of mass. It should be emphasised that this division of the kinetic energy into two parts is possible only because the origin of the co-ordinate system fixed in the body has been taken to be at its centre of mass.</p>
+</div>
+<div data-bbox="154 821 487 837" data-label="Footnote">
+<p>† <math>O'</math> may, of course, lie outside the body.</p>
+</div>
+<div data-bbox="136 835 858 876" data-label="Footnote">
+<p>‡ In the general case where <math>\mathbf{V}</math> and <math>\Omega</math> are not perpendicular, the origin may be chosen so as to make <math>\mathbf{V}</math> and <math>\Omega</math> parallel, i.e. so that the motion consists (at the instant in question) of a rotation about some axis together with a translation along that axis.</p>
+</div>

@@ -1,0 +1,36 @@
+<div data-bbox="137 61 166 78" data-label="Page-Header">26</div>
+<div data-bbox="318 61 671 80" data-label="Page-Header">Integration of the Equations of Motion</div>
+<div data-bbox="817 61 856 79" data-label="Page-Header">§11</div>
+<div data-bbox="136 96 858 186" data-label="Text">
+<p>A finite motion in one dimension is oscillatory, the particle moving repeatedly back and forth between two points (in Fig. 6, in the <i>potential well AB</i> between the points <math>x_1</math> and <math>x_2</math>). The period <math>T</math> of the oscillations, i.e. the time during which the particle passes from <math>x_1</math> to <math>x_2</math> and back, is twice the time from <math>x_1</math> to <math>x_2</math> (because of the reversibility property, §5) or, by (11.3),</p>
+</div>
+<div data-bbox="333 187 857 247" data-label="Equation-Block">
+<math display="block">T(E) = \sqrt{(2m)} \int_{x_1(E)}^{x_2(E)} \frac{dx}{\sqrt{[E - U(x)]}}, \quad (11.5)</math>
+</div>
+<div data-bbox="136 260 856 313" data-label="Text">
+<p>where <math>x_1</math> and <math>x_2</math> are roots of equation (11.4) for the given value of <math>E</math>. This formula gives the period of the motion as a function of the total energy of the particle.</p>
+</div>
+<div data-bbox="299 322 696 481" data-label="Figure"><img/></div>
+<div data-bbox="468 489 524 503" data-label="Caption">FIG. 6</div>
+<div data-bbox="434 519 557 533" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="137 540 859 581" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the period of oscillations of a simple pendulum (a particle of mass <math>m</math> suspended by a string of length <math>l</math> in a gravitational field) as a function of the amplitude of the oscillations.</p>
+</div>
+<div data-bbox="137 588 859 630" data-label="Text">
+<p><b>SOLUTION.</b> The energy of the pendulum is <math>E = \frac{1}{2}ml^2\phi^2 - mgl \cos \phi = -mgl \cos \phi_0</math>, where <math>\phi</math> is the angle between the string and the vertical, and <math>\phi_0</math> the maximum value of <math>\phi</math>. Calculating the period as the time required to go from <math>\phi = 0</math> to <math>\phi = \phi_0</math>, multiplied by four, we find</p>
+</div>
+<div data-bbox="354 639 640 747" data-label="Equation-Block">
+<math display="block">\begin{aligned} T &amp;= 4\sqrt{\frac{l}{2g}} \int_0^{\phi_0} \frac{d\phi}{\sqrt{(\cos \phi - \cos \phi_0)}} \\ &amp;= 2\sqrt{\frac{l}{g}} \int_0^{\phi_0} \frac{d\phi}{\sqrt{(\sin^2 \frac{1}{2}\phi_0 - \sin^2 \frac{1}{2}\phi)}}. \end{aligned}</math>
+</div>
+<div data-bbox="139 752 824 769" data-label="Text">
+<p>The substitution <math>\sin \xi = \sin \frac{1}{2}\phi/\sin \frac{1}{2}\phi_0</math> converts this to <math>T = 4\sqrt{l/g}K(\sin \frac{1}{2}\phi_0)</math>, where</p>
+</div>
+<div data-bbox="387 774 600 822" data-label="Equation-Block">
+<math display="block">K(k) = \int_0^{\frac{1}{2}\pi} \frac{d\xi}{\sqrt{(1-k^2 \sin^2 \xi)}}</math>
+</div>
+<div data-bbox="139 831 859 861" data-label="Text">
+<p>is the complete elliptic integral of the first kind. For <math>\sin \frac{1}{2}\phi_0 \approx \frac{1}{2}\phi_0 \ll 1</math> (small oscillations), an expansion of the function <math>K</math> gives</p>
+</div>
+<div data-bbox="382 863 617 881" data-label="Equation-Block">
+<math display="block">T = 2\pi\sqrt{l/g}(1 + \frac{1}{18}\phi_0^2 + \dots).</math>
+</div>

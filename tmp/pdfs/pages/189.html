@@ -1,0 +1,37 @@
+<div data-bbox="137 61 177 78" data-label="Page-Header">160</div>
+<div data-bbox="381 61 614 79" data-label="Page-Header">The Canonical Equations</div>
+<div data-bbox="816 61 857 79" data-label="Page-Header">§51</div>
+<div data-bbox="137 94 860 166" data-label="Text">
+<p>accuracy with which the adiabatic invariant is conserved. The question may be stated as follows: let the parameter <math>\lambda(t)</math> tend to constant limits <math>\lambda_-</math> and <math>\lambda_+</math> as <math>t \rightarrow -\infty</math> and <math>t \rightarrow +\infty</math>; given the initial (<math>t \rightarrow -\infty</math>) value <math>I_-</math> of the adiabatic invariant, find the change in it, <math>\Delta I = I_+ - I_-</math> as <math>t \rightarrow +\infty</math>.</p>
+</div>
+<div data-bbox="159 165 294 183" data-label="Text">
+<p>From (50.10),</p>
+</div>
+<div data-bbox="398 184 859 238" data-label="Equation-Block">
+<math display="block">\Delta I = - \int_{-\infty}^{\infty} \frac{\partial A}{\partial w} \lambda \, dt. \quad (51.2)</math>
+</div>
+<div data-bbox="137 246 859 282" data-label="Text">
+<p>As shown above, <math>A</math> is a periodic function of <math>w</math>, with period <math>2\pi</math>; let us expand it as a Fourier series</p>
+</div>
+<div data-bbox="412 283 859 319" data-label="Equation-Block">
+<math display="block">A = \sum_{l=-\infty}^{\infty} e^{ilw} A_l. \quad (51.3)</math>
+</div>
+<div data-bbox="137 326 859 346" data-label="Text">
+<p>Since <math>A</math> is real, the expansion coefficients are such that <math>A_{-l} = A_l^*</math>. Hence</p>
+</div>
+<div data-bbox="412 353 859 438" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial A}{\partial w} &amp;= \sum_{l=-\infty}^{\infty} ile^{ilw} A_l \\ &amp;= 2 \operatorname{re} \sum_{l=1}^{\infty} ile^{ilw} A_l. \end{aligned} \quad (51.4)</math>
+</div>
+<div data-bbox="137 444 859 515" data-label="Text">
+<p>When <math>\lambda</math> is sufficiently small, <math>\dot{w}</math> is positive (its sign being the same as that of <math>\omega</math>; see (50.11)), i.e. <math>w</math> is a monotonic function of the time <math>t</math>. When we change from integration over <math>t</math> to integration over <math>w</math> in (51.2), the limits are unaltered:</p>
+</div>
+<div data-bbox="374 528 857 583" data-label="Equation-Block">
+<math display="block">\Delta I = - \int_{-\infty}^{\infty} \frac{\partial A}{\partial w} \frac{d\lambda}{dt} \frac{dt}{dw} \, dw. \quad (51.5)</math>
+</div>
+<div data-bbox="135 591 857 698" data-label="Text">
+<p>Substituting (51.4), we can transform the integral by formally treating <math>w</math> as a complex variable. We assume that the integrand has no singularities for real <math>w</math>, and displace the path of integration off the real axis into the upper half-plane of this complex variable. The contour is then "caught up" at the singularities of the integrand, and forms loops round them, as shown schematically in Fig. 56. Let <math>w_0</math> be the singularity nearest the real axis, i.e.</p>
+</div>
+<div data-bbox="368 731 625 855" data-label="Image"><img/></div>
+<div data-bbox="462 863 524 879" data-label="Caption">
+<p>FIG. 56</p>
+</div>

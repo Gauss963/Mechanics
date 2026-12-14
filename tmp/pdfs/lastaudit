@@ -1,0 +1,15 @@
+img 50 [('List-Group', '137 824 860 880', 337)]
+img 56 [('List-Group', '169 151 822 167', 89), ('List-Group', '156 408 408 437', 79), ('Figure', '334 695 642 847', 0)]
+img 69 [('List-Group', '151 181 738 283', 460)]
+img 94 [('Figure', '386 426 618 516', 0), ('Figure', '379 631 609 745', 0)]
+small 94 362 133 647 310
+foot 101 1 0
+foot 113 2 1
+foot 126 0 1
+img 160 [('Table', '192 811 747 904', 222)]
+foot 177 2 1
+506 506 Counter() Counter()
+147 ['rname{dn} \\tau = \\sqrt{(']
+147 ['rname{dn} \\tau. \\end{ali']
+148 ['rname{dn} \\tau \\rightarr']
+148 ['rname{dn} \\tau, \\\\ \\tan ']

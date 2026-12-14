@@ -1,0 +1,300 @@
+
+% Source PDF 87
+\chapter{Small Oscillations}
+\origpage{58}%
+\section{Free oscillations in one dimension}
+
+A VERY common form of motion of mechanical systems is what are called \emph{small oscillations} of a system about a position of stable equilibrium. We shall consider first of all the simplest case, that of a system with only one degree of freedom.
+
+Stable equilibrium corresponds to a position of the system in which its potential energy $U(q)$ is a minimum. A movement away from this position results in the setting up of a force $-\dd U/\dd q$ which tends to return the system to equilibrium. Let the equilibrium value of the generalised co-ordinate $q$ be $q_0$. For small deviations from the equilibrium position, it is sufficient to retain the first non-vanishing term in the expansion of the difference $U(q) - U(q_0)$ in powers of $q - q_0$. In general this is the second-order term: $U(q) - U(q_0) \cong \frac{1}{2}k(q - q_0)^2$, where $k$ is a positive coefficient, the value of the second derivative $U''(q)$ for $q = q_0$. We shall measure the potential energy from its minimum value, i.e.~put $U(q_0) = 0$, and use the symbol
+\[x = q - q_0\tag{21.1}\]
+for the deviation of the co-ordinate from its equilibrium value. Thus
+\[U(x) = \frac{1}{2}kx^2.\tag{21.2}\]
+The kinetic energy of a system with one degree of freedom is in general of the form $\frac{1}{2}a(q)\dot{q}^2 = \frac{1}{2}a(q)\ddot{x}^2$. In the same approximation, it is sufficient to replace the function $a(q)$ by its value at $q = q_0$. Putting for brevity $\dot{a}(q_0) = m$, we have the following expression for the Lagrangian of a system executing small oscillations in one dimension:\fn{It should be noticed that $m$ is the mass only if $x$ is the Cartesian co-ordinate.}
+\[L = \frac{1}{2}m\dot{x}^2 - \frac{1}{2}kx^2.\tag{21.3}\]
+The corresponding equation of motion is
+\[m\ddot{x} + kx = 0,\tag{21.4}\]
+or
+\[\ddot{x} + \omega^2x = 0,\tag{21.5}\]
+where
+\[\omega = \sqrt{(k/m)}.\tag{21.6}\]\fn{Such a system is often called a \emph{one-dimensional oscillator}.}
+
+% Source PDF 88
+\origpage{59}%
+Two independent solutions of the linear differential equation (21.5) are $\cos \omega t$ and $\sin \omega t$, and its general solution is therefore
+\[x = c_1 \cos \omega t + c_2 \sin \omega t.\tag{21.7}\]
+This expression can also be written
+\[x = a \cos(\omega t + \alpha).\tag{21.8}\]
+Since $\cos(\omega t + \alpha) = \cos \omega t \cos \alpha - \sin \omega t \sin \alpha$, a comparison with (21.7) shows that the arbitrary constants $a$ and $\alpha$ are related to $c_1$ and $c_2$ by
+\[a = \sqrt{c_1^2 + c_2^2}, \quad \tan \alpha = -c_2/c_1.\tag{21.9}\]
+Thus, near a position of stable equilibrium, a system executes harmonic oscillations. The coefficient $a$ of the periodic factor in (21.8) is called the \emph{amplitude} of the oscillations, and the argument of the cosine is their \emph{phase}; $\alpha$ is the initial value of the phase, and evidently depends on the choice of the origin of time. The quantity $\omega$ is called the \emph{angular frequency} of the oscillations; in theoretical physics, however, it is usually called simply the \emph{frequency}, and we shall use this name henceforward.
+
+The frequency is a fundamental characteristic of the oscillations, and is independent of the initial conditions of the motion. According to formula (21.6) it is entirely determined by the properties of the mechanical system itself. It should be emphasised, however, that this property of the frequency depends on the assumption that the oscillations are small, and ceases to hold in higher approximations. Mathematically, it depends on the fact that the potential energy is a quadratic function of the co-ordinate.\fn{It therefore does not hold good if the function $U(x)$ has at $x = 0$ a minimum of higher order, i.e.~$U \sim x^n$ with $n > 2$; see \S{}11, Problem 2(a).}
+
+The energy of a system executing small oscillations is $E = \frac{1}{2}mx^2 + \frac{1}{2}kx^2 = \frac{1}{2}m(\dot{x}^2 + \omega^2 x^2)$ or, substituting (21.8),
+\[E = \frac{1}{2}m\omega^2 a^2.\tag{21.10}\]
+It is proportional to the square of the amplitude.
+
+The time dependence of the co-ordinate of an oscillating system is often conveniently represented as the real part of a complex expression:
+\[x = \text{re} [A \exp(i\omega t)],\tag{21.11}\]
+where $A$ is a complex constant; putting
+\[A = a \exp(i\alpha),\tag{21.12}\]
+we return to the expression (21.8). The constant $A$ is called the \emph{complex amplitude}; its modulus is the ordinary amplitude, and its argument is the initial phase.
+
+The use of exponential factors is mathematically simpler than that of trigonometrical ones because they are unchanged in form by differentiation.
+
+% Source PDF 89
+\origpage{60}%
+So long as all the operations concerned are linear (addition, multiplication by constants, differentiation, integration), we may omit the sign re throughout and take the real part of the final result.
+
+\problems
+
+\problem Express the amplitude and initial phase of the oscillations in terms of the initial co-ordinate $x_0$ and velocity $v_0$.
+
+\solution $a = \sqrt{(x_0^2 + v_0^2/\omega^2)}$, $\tan \alpha = -v_0/\omega x_0$.
+
+\problem Find the ratio of frequencies $\omega$ and $\omega'$ of the oscillations of two diatomic molecules consisting of atoms of different isotopes, the masses of the atoms being $m_1$, $m_2$ and $m_1'$, $m_2'$.
+
+\solution Since the atoms of the isotopes interact in the same way, we have $k = k'$. The coefficients $m$ in the kinetic energies of the molecules are their reduced masses. According to (21.6) we therefore have
+\[\frac{\omega'}{\omega} = \sqrt{\frac{m_1 m_2 (m_1' + m_2')}{m_1' m_2' (m_1 + m_2)}}.\]
+\problem Find the frequency of oscillations of a particle of mass $m$ which is free to move along a line and is attached to a spring whose other end is fixed at a point $A$ (Fig.~22) at a distance $l$ from the line. A force $F$ is required to extend the spring to length $l$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig22}
+  \caption{}\label{fig:22}
+\end{figure}
+
+\solution The potential energy of the spring is (to within higher-order terms) equal to the force $F$ multiplied by the extension $\delta l$ of the spring. For $x \ll l$ we have $\delta l = \sqrt{(l^2 + x^2)} - l = x^2/2l$, so that $U = Fx^2/2l$. Since the kinetic energy is $\frac{1}{2}mx^2$, we have $\omega = \sqrt{F/ml}$.
+
+\problem The same as Problem 3, but for a particle of mass $m$ moving on a circle of radius $r$ (Fig.~23).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig23}
+  \caption{}\label{fig:23}
+\end{figure}
+
+% Source PDF 90
+\origpage{61}%
+\solution In this case the extension of the spring is (if $\phi \ll 1$)
+\[\delta l = \sqrt{[r^2 + (l+r)^2 - 2r(l+r) \cos \phi] - l \approx r(l+r)\phi^2/2l}.\]
+The kinetic energy is $T = \frac{1}{2}mr^2\phi^2$, and the frequency is therefore $\omega = \sqrt{[F(r+l)/mrl]}$.
+
+\problem Find the frequency of oscillations of the pendulum shown in Fig.~2 (\S{}5), whose point of support carries a mass $m_1$ and is free to move horizontally.
+
+\solution For $\phi \ll 1$ the formula derived in \S{}14, Problem 3, gives
+\[T = \frac{1}{2}m_1m_2l^2\phi^2/(m_1+m_2), \quad U = \frac{1}{2}m_2gl\phi^2.\]
+Hence
+\[\omega = \sqrt{[g(m_1+m_2)/m_1l]}.\]
+\problem Determine the form of a curve such that the frequency of oscillations of a particle on it under the force of gravity is independent of the amplitude.
+
+\solution The curve satisfying the given condition is one for which the potential energy of a particle moving on it is $U = \frac{1}{2}ks^2$, where $s$ is the length of the arc from the position of equilibrium. The kinetic energy $T = \frac{1}{2}ms^2$, where $m$ is the mass of the particle, and the frequency is then $\omega = \sqrt{(k/m)}$ whatever the initial value of $s$.
+
+In a gravitational field $U = mgy$, where $y$ is the vertical co-ordinate. Hence we have $\frac{1}{2}ks^2 = mgy$ or $y = \omega^2 s^2/2g$. But $\dd s^2 = \dd x^2 + \dd y^2$, whence
+\[x = \int \sqrt{[(\dd s/\dd y)^2 - 1]} \dd y = \int \sqrt{[(g/2\omega^2 y) - 1]} \dd y.\]
+The integration is conveniently effected by means of the substitution $y = g(1 - \cos \xi)/4\omega^2$, which yields $x = g(\xi + \sin \xi)/4\omega^2$. These two equations give, in parametric form, the equation of the required curve, which is a cycloid.
+
+\section{Forced oscillations}
+
+Let us now consider oscillations of a system on which a variable external force acts. These are called \emph{forced} oscillations, whereas those discussed in \S{}21 are \emph{free} oscillations. Since the oscillations are again supposed small, it is implied that the external field is weak, because otherwise it could cause the displacement $x$ to take too large values.
+
+The system now has, besides the potential energy $\frac{1}{2}kx^2$, the additional potential energy $U_e(x, t)$ resulting from the external field. Expanding this additional term as a series of powers of the small quantity $x$, we have $U_e(x, t) \cong U_e(0, t) + x[\partial U_e/\partial x]_{x=0}$. The first term is a function of time only, and may therefore be omitted from the Lagrangian, as being the total time derivative of another function of time. In the second term $-[\partial U_e/\partial x]_{x=0}$ is the external ``force'' acting on the system in the equilibrium position, and is a given function of time, which we denote by $F(t)$. Thus the potential energy involves a further term $-xF(t)$, and the Lagrangian of the system is
+\[L = \frac{1}{2}m\ddot{x}^2 - \frac{1}{2}kx^2 + xF(t).\tag{22.1}\]
+The corresponding equation of motion is $m\ddot{x} + kx = F(t)$ or
+\[\ddot{x} + \omega^2 x = F(t)/m,\tag{22.2}\]
+where we have again introduced the frequency $\omega$ of the free oscillations.
+
+The general solution of this inhomogeneous linear differential equation with constant coefficients is $x = x_0 + x_1$, where $x_0$ is the general solution of
+
+% Source PDF 91
+\origpage{62}%
+the corresponding homogeneous equation and $x_1$ is a particular integral of the inhomogeneous equation. In the present case $x_0$ represents the free oscillations discussed in \S{}21.
+
+Let us consider a case of especial interest, where the external force is itself a simple periodic function of time, of some frequency $\gamma$:
+\[F(t) = f \cos(\gamma t + \beta).\tag{22.3}\]
+We seek a particular integral of equation (22.2) in the form $x_1 = b \cos(\gamma t + \beta)$, with the same periodic factor. Substitution in that equation gives $b = f/m(\omega^2 - \gamma^2)$; adding the solution of the homogeneous equation, we obtain the general integral in the form
+\[x = a \cos(\omega t + \alpha) + [f/m(\omega^2 - \gamma^2)] \cos(\gamma t + \beta).\tag{22.4}\]
+The arbitrary constants $a$ and $\alpha$ are found from the initial conditions.
+
+Thus a system under the action of a periodic force executes a motion which is a combination of two oscillations, one with the intrinsic frequency $\omega$ of the system and one with the frequency $\gamma$ of the force.
+
+The solution (22.4) is not valid when \emph{resonance} occurs, i.e.~when the frequency $\gamma$ of the external force is equal to the intrinsic frequency $\omega$ of the system. To find the general solution of the equation of motion in this case, we rewrite (22.4) as
+\[x = a \cos(\omega t + \alpha) + [f/m(\omega^2 - \gamma^2)][\cos(\gamma t + \beta) - \cos(\omega t + \beta)],\]
+where $a$ now has a different value. As $\gamma \rightarrow \omega$, the second term is indeterminate, of the form 0/0. Resolving the indeterminacy by L'Hospital's rule, we have
+\[x = a \cos(\omega t + \alpha) + (f/2m\omega) t \sin(\omega t + \beta).\tag{22.5}\]
+Thus the amplitude of oscillations in resonance increases linearly with the time (until the oscillations are no longer small and the whole theory given above becomes invalid).
+
+Let us also ascertain the nature of small oscillations near resonance, when $\gamma = \omega + \epsilon$ with $\epsilon$ a small quantity. We put the general solution in the complex form
+\[x = A \exp(i\omega t) + B \exp[i(\omega + \epsilon)t] = [A + B \exp(i\epsilon t)] \exp(i\omega t).\tag{22.6}\]
+Since the quantity $A + B \exp(i\epsilon t)$ varies only slightly over the period $2\pi/\omega$ of the factor $\exp(i\omega t)$, the motion near resonance may be regarded as small oscillations of variable amplitude.\fn{The ``constant'' term in the phase of the oscillation also varies.} Denoting this amplitude by $C$, we have $C = |A + B \exp(i\epsilon t)|$. Writing $A$ and $B$ in the form $a \exp(i\alpha)$ and $b \exp(i\beta)$ respectively, we obtain
+\[C^2 = a^2 + b^2 + 2ab \cos(\epsilon t + \beta - \alpha).\tag{22.7}\]
+
+% Source PDF 92
+\origpage{63}%
+Thus the amplitude varies periodically with frequency $\epsilon$ between the limits $|a-b| \leq C \leq a+b$. This phenomenon is called \emph{beats}.
+
+The equation of motion (22.2) can be integrated in a general form for an arbitrary external force $F(t)$. This is easily done by rewriting the equation as
+\[\frac{\dd}{\dd t}(\dot{x} + i\omega x) - i\omega(\dot{x} + i\omega x) = \frac{1}{m}F(t)\]
+or
+\[\dd \xi/\dd t - i\omega\xi = F(t)/m,\tag{22.8}\]
+where
+\[\xi = \dot{x} + i\omega x\tag{22.9}\]
+is a complex quantity. Equation (22.8) is of the first order. Its solution when the right-hand side is replaced by zero is $\xi = A \exp(i\omega t)$ with constant $A$. As before, we seek a solution of the inhomogeneous equation in the form $\xi = A(t) \exp(i\omega t)$, obtaining for the function $A(t)$ the equation $\dot{A}(t) = F(t) \exp(-i\omega t)/m$. Integration gives the solution of (22.9):
+\[\xi = \exp(i\omega t) \left\{ \int_0^t \frac{1}{m} F(t) \exp(-i\omega t) \dd t + \xi_0 \right\},\tag{22.10}\]
+where the constant of integration $\xi_0$ is the value of $\xi$ at the instant $t = 0$. This is the required general solution; the function $x(t)$ is given by the imaginary part of (22.10), divided by $\omega$.\fn{The force $F(t)$ must, of course, be written in real form.}
+
+The energy of a system executing forced oscillations is naturally not conserved, since the system gains energy from the source of the external field. Let us determine the total energy transmitted to the system during all time, assuming its initial energy to be zero. According to formula (22.10), with the lower limit of integration $-\infty$ instead of zero and with $\xi(-\infty) = 0$, we have for $t \rightarrow \infty$
+\[|\xi(\infty)|^2 = \frac{1}{m^2} \left| \int_{-\infty}^{\infty} F(t) \exp(-i\omega t) \dd t \right|^2.\]
+The energy of the system is
+\[E = \frac{1}{2}m(\dot{x}^2 + \omega^2 x^2) = \frac{1}{2}m|\xi|^2.\tag{22.11}\]
+Substituting $|\xi(\infty)|^2$, we obtain the energy transferred:
+\[E = \frac{1}{2m} \left| \int_{-\infty}^{\infty} F(t) \exp(-i\omega t) \dd t \right|^2;\tag{22.12}\]
+
+% Source PDF 93
+\origpage{64}%
+it is determined by the squared modulus of the Fourier component of the force $F(t)$ whose frequency is the intrinsic frequency of the system.
+
+In particular, if the external force acts only during a time short in comparison with $1/\omega$, we can put $\exp(-i\omega t) \cong 1$. Then
+\[E = \frac{1}{2m} \left( \int_{-\infty}^{\infty} F(t) \dd t \right)^2.\]
+This result is obvious: it expresses the fact that a force of short duration gives the system a momentum $\int F \dd t$ without bringing about a perceptible displacement.
+
+\problems
+
+\problem Determine the forced oscillations of a system under a force $F(t)$ of the following forms, if at time $t = 0$ the system is at rest in equilibrium ($x = \dot{x} = 0$): (a) $F = F_0$, a constant, (b) $F = at$, (c) $F = F_0 \exp(-\alpha t)$, (d) $F = F_0 \exp(-\alpha t) \cos \beta t$.
+
+\solution (a) $x = (F_0/m\omega^2)(1 - \cos \omega t)$. The action of the constant force results in a displacement of the position of equilibrium about which the oscillations take place.
+\[(b) \quad x = (a/m\omega^3)(\omega t - \sin \omega t).\]
+\[(c) \quad x = [F_0/m(\omega^2 + \alpha^2)][\exp(-\alpha t) - \cos \omega t + (\alpha/\omega) \sin \omega t].\]
+\[(d) \quad x = F_0 \{ -(\omega^2 + \alpha^2 - \beta^2) \cos \omega t + (\alpha/\omega)(\omega^2 + \alpha^2 + \beta^2) \sin \omega t + \exp(-\alpha t) [(\omega^2 + \alpha^2 - \beta^2) \cos \beta t - 2\alpha\beta \sin \beta t] \} / m[(\omega^2 + \alpha^2 - \beta^2)^2 + 4\alpha^2\beta^2].\]
+This last case is conveniently treated by writing the force in the complex form
+\[F = F_0 \exp[(-\alpha + i\beta)t].\]
+\problem Determine the final amplitude for the oscillations of a system under a force which is zero for $t < 0$, $F_0 t/T$ for $0 < t < T$, and $F_0$ for $t > T$ (Fig.~24), if up to time $t = 0$ the system is at rest in equilibrium.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig24}
+  \caption{}\label{fig:24}
+\end{figure}
+
+\solution During the interval $0 < t < T$ the oscillations are determined by the initial condition as $x = (F_0/mT\omega^3)(\omega t - \sin \omega t)$. For $t > T$ we seek a solution in the form
+\[x = c_1 \cos \omega(t - T) + c_2 \sin \omega(t - T) + F_0/m\omega^2.\]
+The continuity of $x$ and $\dot{x}$ at $t = T$ gives $c_1 = -(F_0/mT\omega^3) \sin \omega T$, $c_2 = (F_0/mT\omega^3) \times x(1 - \cos \omega T)$. The amplitude is $a = \sqrt{(c_1^2 + c_2^2)} = (2F_0/mT\omega^3) \sin \frac{1}{2} \omega T$. This is the smaller, the more slowly the force $F_0$ is applied (i.e.~the greater $T$).
+
+\problem The same as Problem 2, but for a constant force $F_0$ which acts for a finite time $T$ (Fig.~25).
+
+% Source PDF 94
+\origpage{65}%
+\solution As in Problem 2, or more simply by using formula (22.10). For $t > T$ we have free oscillations about $x = 0$, and
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig25}
+  \caption{}\label{fig:25}
+\end{figure}
+
+The squared modulus of $\xi$ gives the amplitude from the relation $|\xi|^2 = a^2\omega^2$. The result is
+\[a = (2F_0/m\omega^2) \sin \frac{1}{2}\omega T.\]
+\problem The same as Problem 2, but for a force $F_0t/T$ which acts between $t = 0$ and $t = T$ (Fig.~26).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig26}
+  \caption{}\label{fig:26}
+\end{figure}
+
+\solution By the same method we obtain
+\[a = (F_0/Tm\omega^2) \sqrt{[\omega^2T^2 - 2\omega T \sin \omega T + 2(1 - \cos \omega T)]}.\]
+\problem The same as Problem 2, but for a force $F_0 \sin \omega t$ which acts between $t = 0$ and $t = T \equiv 2\pi/\omega$ (Fig.~27).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig27}
+  \caption{}\label{fig:27}
+\end{figure}
+
+\solution Substituting in (22.10) $F(t) = F_0 \sin \omega t = F_0[\exp(i\omega t) - \exp(-i\omega t)]/2i$ and integrating from 0 to $T$, we obtain $a = F_0\pi/m\omega^2$.
+
+\section{Oscillations of systems with more than one degree of freedom}
+
+The theory of free oscillations of systems with $s$ degrees of freedom is analogous to that given in \S{}21 for the case $s = 1$.
+
+% Source PDF 95
+\origpage{66}%
+Let the potential energy of the system $U$ as a function of the generalised co-ordinates $q_i$ ($i = 1, 2, \dots, s$) have a minimum for $q_i = q_{i0}$. Putting
+\[x_i = q_i - q_{i0}\tag{23.1}\]
+for the small displacements from equilibrium and expanding $U$ as a function of the $x_i$ as far as the quadratic terms, we obtain the potential energy as a positive definite quadratic form
+\[U = \frac{1}{2} \sum_{i,k} k_{ik} x_i x_k,\tag{23.2}\]
+where we again take the minimum value of the potential energy as zero. Since the coefficients $k_{ik}$ and $k_{ki}$ in (23.2) multiply the same quantity $x_i x_k$, it is clear that they may always be considered equal: $k_{ik} = k_{ki}$.
+
+In the kinetic energy, which has the general form $\frac{1}{2} \sum a_{ik}(q) \dot{q}_i \dot{q}_k$ (see (5.5)), we put $q_i = q_{i0}$ in the coefficients $a_{ik}$ and, denoting $a_{ik}(q_0)$ by $m_{ik}$, obtain the kinetic energy as a positive definite quadratic form
+\[\frac{1}{2} \sum_{i,k} m_{ik} \dot{x}_i \dot{x}_k.\tag{23.3}\]
+The coefficients $m_{ik}$ also may always be regarded as symmetrical: $m_{ik} = m_{ki}$. Thus the Lagrangian of a system executing small free oscillations is
+\[L = \frac{1}{2} \sum_{i,k} (m_{ik} \dot{x}_i \dot{x}_k - k_{ik} x_i x_k).\tag{23.4}\]
+Let us now derive the equations of motion. To determine the derivatives involved, we write the total differential of the Lagrangian:
+\[\dd L = \frac{1}{2} \sum_{i,k} (m_{ik} \dot{x}_i \dd \dot{x}_k + m_{ik} \dot{x}_k \dd \dot{x}_i - k_{ik} x_i \dd x_k - k_{ik} x_k \dd x_i).\]
+Since the value of the sum is obviously independent of the naming of the suffixes, we can interchange $i$ and $k$ in the first and third terms in the parentheses. Using the symmetry of $m_{ik}$ and $k_{ik}$, we have
+\[\dd L = \sum (m_{ik} \dot{x}_k \dd \dot{x}_i - k_{ik} x_k \dd x_i).\]
+Hence
+\[\partial L / \partial \dot{x}_i = \sum_k m_{ik} \dot{x}_k, \quad \partial L / \partial x_i = - \sum_k k_{ik} x_k.\]
+Lagrange's equations are therefore
+\[\sum_k m_{ik} \ddot{x}_k + \sum_k k_{ik} x_k = 0 \quad (i = 1, 2, \dots, s);\tag{23.5}\]
+they form a set of $s$ linear homogeneous differential equations with constant coefficients.
+
+As usual, we seek the $s$ unknown functions $x_k(t)$ in the form
+\[x_k = A_k \exp(i\omega t),\tag{23.6}\]
+where $A_k$ are some constants to be determined. Substituting (23.6) in the
+
+% Source PDF 96
+\origpage{67}%
+equations (23.5) and cancelling $\exp(i\omega t)$, we obtain a set of linear homogeneous algebraic equations to be satisfied by the $A_k$:
+\[\sum_k (-\omega^2 m_{ik} + k_{ik}) A_k = 0.\tag{23.7}\]
+If this system has non-zero solutions, the determinant of the coefficients must vanish:
+\[|k_{ik} - \omega^2 m_{ik}| = 0.\tag{23.8}\]
+This is the \emph{characteristic equation} and is of degree $s$ in $\omega^2$. In general, it has $s$ different real positive roots $\omega_\alpha^2$ ($\alpha = 1, 2, \dots, s$); in particular cases, some of these roots may coincide. The quantities $\omega_\alpha$ thus determined are the \emph{characteristic frequencies} or \emph{eigenfrequencies} of the system.
+
+It is evident from physical arguments that the roots of equation (23.8) are real and positive. For the existence of an imaginary part of $\omega$ would mean the presence, in the time dependence of the co-ordinates $x_k$ (23.6), and so of the velocities $\dot{x}_k$, of an exponentially decreasing or increasing factor. Such a factor is inadmissible, since it would lead to a time variation of the total energy $E = U + T$ of the system, which would therefore not be conserved.
+
+The same result may also be derived mathematically. Multiplying equation (23.7) by $A_i^*$ and summing over $i$, we have $\sum (-\omega^2 m_{ik} + k_{ik}) A_i^* A_k = 0$, whence $\omega^2 = \sum k_{ik} A_i^* A_k / \sum m_{ik} A_i^* A_k$. The quadratic forms in the numerator and denominator of this expression are real, since the coefficients $k_{ik}$ and $m_{ik}$ are real and symmetrical: $(\sum k_{ik} A_i^* A_k)^* = \sum k_{ik} A_i A_k^* = \sum k_{ki} A_i A_k^* = \sum k_{ik} A_k A_i^*$. They are also positive, and therefore $\omega^2$ is positive. \fn{The fact that a quadratic form with the coefficients $k_{ik}$ is positive definite is seen from their definition (23.2) for real values of the variables. If the complex quantities $A_k$ are written explicitly as $a_k + ib_k$, we have, again using the symmetry of $k_{ik}$, $\sum k_{ik} A_i^* A_k = \sum k_{ik} (a_i - ib_i) \times x(a_k + ib_k) = \sum k_{ik} a_i a_k + \sum k_{ik} b_i b_k$, which is the sum of two positive definite forms.}
+
+The frequencies $\omega_\alpha$ having been found, we substitute each of them in equations (23.7) and find the corresponding coefficients $A_k$. If all the roots $\omega_\alpha$ of the characteristic equation are different, the coefficients $A_k$ are proportional to the minors of the determinant (23.8) with $\omega = \omega_\alpha$. Let these minors be $\Delta_{k\alpha}$. A particular solution of the differential equations (23.5) is therefore $x_k = \Delta_{k\alpha} C_\alpha \exp(i\omega_\alpha t)$, where $C_\alpha$ is an arbitrary complex constant.
+
+The general solution is the sum of $s$ particular solutions. Taking the real part, we write
+\[x_k = \text{re} \sum_{\alpha=1}^s \Delta_{k\alpha} C_\alpha \exp(i\omega_\alpha t) \equiv \sum_\alpha \Delta_{k\alpha} \Theta_\alpha,\tag{23.9}\]
+where
+\[\Theta_\alpha = \text{re}[C_\alpha \exp(i\omega_\alpha t)].\tag{23.10}\]
+Thus the time variation of each co-ordinate of the system is a superposition of $s$ simple periodic oscillations $\Theta_1, \Theta_2, \dots, \Theta_s$ with arbitrary amplitudes and phases but definite frequencies.
+
+% Source PDF 97
+\origpage{68}%
+The question naturally arises whether the generalised co-ordinates can be chosen in such a way that each of them executes only one simple oscillation. The form of the general integral (23.9) points to the answer. For, regarding the $s$ equations (23.9) as a set of equations for $s$ unknowns $\Theta_\alpha$, we can express $\Theta_1, \Theta_2, \dots, \Theta_s$ in terms of the co-ordinates $x_1, x_2, \dots, x_s$. The quantities $\Theta_\alpha$ may therefore be regarded as new generalised co-ordinates, called \emph{normal co-ordinates}, and they execute simple periodic oscillations, called \emph{normal oscillations} of the system.
+
+The normal co-ordinates $\Theta_\alpha$ are seen from their definition to satisfy the equations
+\[\dot{\Theta}_\alpha + \omega_\alpha^2 \Theta_\alpha = 0.\tag{23.11}\]
+This means that in normal co-ordinates the equations of motion become $s$ independent equations. The acceleration in each normal co-ordinate depends only on the value of that co-ordinate, and its time dependence is entirely determined by the initial values of the co-ordinate and of the corresponding velocity. In other words, the normal oscillations of the system are completely independent.
+
+It is evident that the Lagrangian expressed in terms of normal co-ordinates is a sum of expressions each of which corresponds to oscillation in one dimension with one of the frequencies $\omega_\alpha$, i.e.~it is of the form
+\[L = \sum_\alpha \frac{1}{2} m_\alpha (\dot{\Theta}_\alpha^2 - \omega_\alpha^2 \Theta_\alpha^2),\tag{23.12}\]
+where the $m_\alpha$ are positive constants. Mathematically, this means that the transformation (23.9) simultaneously puts both quadratic forms---the kinetic energy (23.3) and the potential energy (23.2)---in diagonal form.
+
+The normal co-ordinates are usually chosen so as to make the coefficients of the squared velocities in the Lagrangian equal to one-half. This can be achieved by simply defining new normal co-ordinates $Q_x$ by
+\[Q_\alpha = \sqrt{m_\alpha} \Theta_\alpha.\tag{23.13}\]
+Then
+\[L = \frac{1}{2} \sum_\alpha (Q_\alpha^2 - \omega_\alpha^2 Q_\alpha^2).\]
+The above discussion needs little alteration when some roots of the characteristic equation coincide. The general form (23.9), (23.10) of the integral of the equations of motion remains unchanged, with the same number $s$ of terms, and the only difference is that the coefficients $\Delta_{k\alpha}$ corresponding to multiple roots are not the minors of the determinant, which in this case vanish.\fn{The impossibility of terms in the general integral which contain powers of the time as well as the exponential factors is seen from the same argument as that which shows that the frequencies are real: such terms would violate the law of conservation of energy.}
+
+% Source PDF 98
+\origpage{69}%
+Each multiple (or, as we say, \emph{degenerate}) frequency corresponds to a number of normal co-ordinates equal to its multiplicity, but the choice of these co-ordinates is not unique. The normal co-ordinates with equal $\omega_\alpha$ enter the kinetic and potential energies as sums $\sum Q_\alpha^2$ and $\sum Q_\alpha^2$ which are transformed in the same way, and they can be linearly transformed in any manner which does not alter these sums of squares.
+
+The normal co-ordinates are very easily found for three-dimensional oscillations of a single particle in a constant external field. Taking the origin of Cartesian co-ordinates at the point where the potential energy $U(x, y, z)$ is a minimum, we obtain this energy as a quadratic form in the variables $x, y, z$, and the kinetic energy $T = \frac{1}{2}m(\dot{x}^2 + \dot{y}^2 + \dot{z}^2)$ (where $m$ is the mass of the particle) does not depend on the orientation of the co-ordinate axes. We therefore have only to reduce the potential energy to diagonal form by an appropriate choice of axes. Then
+\[L = \frac{1}{2}m(\dot{x}^2 + \dot{y}^2 + \dot{z}^2) - \frac{1}{2}(k_1x^2 + k_2y^2 + k_3z^2),\tag{23.14}\]
+and the normal oscillations take place in the $x, y$ and $z$ directions with frequencies $\omega_1 = \sqrt{(k_1/m)}$, $\omega_2 = \sqrt{(k_2/m)}$, $\omega_3 = \sqrt{(k_3/m)}$. In the particular case of a central field ($k_1 = k_2 = k_3 \equiv k$, $U = \frac{1}{2}kr^2$) the three frequencies are equal (see Problem 3).
+
+The use of normal co-ordinates makes possible the reduction of a problem of forced oscillations of a system with more than one degree of freedom to a series of problems of forced oscillation in one dimension. The Lagrangian of the system, including the variable external forces, is
+\[L = L_0 + \sum_k F_k(t)x_k,\tag{23.15}\]
+where $L_0$ is the Lagrangian for free oscillations. Replacing the co-ordinates $x_k$ by normal co-ordinates, we have
+\[L = \frac{1}{2} \sum_\alpha (Q_\alpha^2 - \omega_\alpha^2 Q_\alpha^2) + \sum_\alpha f_\alpha(t)Q_\alpha,\tag{23.16}\]
+where we have put
+\[f_\alpha(t) = \sum_k F_k(t) \Delta_{k\alpha} / \sqrt{m_\alpha}.\]
+The corresponding equations of motion
+\[Q_\alpha + \omega_\alpha^2 Q_\alpha = f_\alpha(t)\tag{23.17}\]
+each involve only one unknown function $Q_\alpha(t)$.
+
+\problems
+
+\problem Determine the oscillations of a system with two degrees of freedom whose Lagrangian is $L = \frac{1}{2}(\dot{x}^2 + \dot{y}^2) - \frac{1}{2}\omega_0^2(x^2 + y^2) + \alpha xy$ (two identical one-dimensional systems of eigenfrequency $\omega_0$ coupled by an interaction $-\alpha xy$).

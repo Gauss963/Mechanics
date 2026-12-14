@@ -1,0 +1,370 @@
+% Source PDF 54
+\chapter{Integration of the Equations of Motion}
+\origpage{25}%
+\section{Motion in one dimension}
+
+\lead{The} motion of a system having one degree of freedom is said to take place \emph{in one dimension}. The most general form of the Lagrangian of such a system in fixed external conditions is
+\[L = \frac{1}{2}a(q)\dot{q}^2 - U(q),\tag{11.1}\]
+where $a(q)$ is some function of the generalised co-ordinate $q$. In particular, if $q$ is a Cartesian co-ordinate $(x, \text{say})$ then
+\[L = \frac{1}{2}m\dot{x}^2 - U(x).\tag{11.2}\]
+The equations of motion corresponding to these Lagrangians can be integrated in a general form. It is not even necessary to write down the equation of motion; we can start from the first integral of this equation, which gives the law of conservation of energy. For the Lagrangian (11.2) (e.g.) we have $\frac{1}{2}m\dot{x}^2 + U(x) = E$. This is a first-order differential equation, and can be integrated immediately. Since $\dd x/\dd t = \sqrt{\{2[E - U(x)]/m\}}$, it follows that
+\[t = \sqrt{(\frac{1}{2}m)} \int \frac{\dd x}{\sqrt{[E - U(x)]}} + \text{constant}.\tag{11.3}\]
+The two arbitrary constants in the solution of the equations of motion are here represented by the total energy $E$ and the constant of integration.
+
+Since the kinetic energy is essentially positive, the total energy always exceeds the potential energy, i.e.~the motion can take place only in those regions of space where $U(x) < E$. For example, let the function $U(x)$ be of the form shown in Fig.~6 (p. 26). If we draw in the figure a horizontal line corresponding to a given value of the total energy, we immediately find the possible regions of motion. In the example of Fig.~6, the motion can occur only in the range $AB$ or in the range to the right of $C$.
+
+The points at which the potential energy equals the total energy,
+\[U(x) = E,\tag{11.4}\]
+give the limits of the motion. They are \emph{turning points}, since the velocity there is zero. If the region of the motion is bounded by two such points, then the motion takes place in a finite region of space, and is said to be \emph{finite}. If the region of the motion is limited on only one side, or on neither, then the motion is \emph{infinite} and the particle goes to infinity.
+
+% Source PDF 55
+\origpage{26}%
+A finite motion in one dimension is oscillatory, the particle moving repeatedly back and forth between two points (in Fig.~6, in the \emph{potential well AB} between the points $x_1$ and $x_2$). The period $T$ of the oscillations, i.e.~the time during which the particle passes from $x_1$ to $x_2$ and back, is twice the time from $x_1$ to $x_2$ (because of the reversibility property, \S{}5) or, by (11.3),
+\[T(E) = \sqrt{(2m)} \int_{x_1(E)}^{x_2(E)} \frac{\dd x}{\sqrt{[E - U(x)]}},\tag{11.5}\]
+where $x_1$ and $x_2$ are roots of equation (11.4) for the given value of $E$. This formula gives the period of the motion as a function of the total energy of the particle.
+
+\begin{figure}[H]
+  \centering\input{figures/fig06}
+  \caption{}\label{fig:6}
+\end{figure}
+
+\problems
+
+\problem Determine the period of oscillations of a simple pendulum (a particle of mass $m$ suspended by a string of length $l$ in a gravitational field) as a function of the amplitude of the oscillations.
+
+\solution The energy of the pendulum is $E = \frac{1}{2}ml^2\dot{\phi}^2 - mgl \cos \phi = -mgl \cos \phi_0$, where $\phi$ is the angle between the string and the vertical, and $\phi_0$ the maximum value of $\phi$. Calculating the period as the time required to go from $\phi = 0$ to $\phi = \phi_0$, multiplied by four, we find
+\[\begin{aligned} T &= 4\sqrt{\frac{l}{2g}} \int_0^{\phi_0} \frac{\dd \phi}{\sqrt{(\cos \phi - \cos \phi_0)}} \\ &= 2\sqrt{\frac{l}{g}} \int_0^{\phi_0} \frac{\dd \phi}{\sqrt{(\sin^2 \frac{1}{2}\phi_0 - \sin^2 \frac{1}{2}\phi)}}. \end{aligned}\]
+The substitution $\sin \xi = \sin \frac{1}{2}\phi/\sin \frac{1}{2}\phi_0$ converts this to $T = 4\sqrt{l/g}K(\sin \frac{1}{2}\phi_0)$, where
+\[K(k) = \int_0^{\frac{1}{2}\pi} \frac{\dd \xi}{\sqrt{(1-k^2 \sin^2 \xi)}}\]
+is the complete elliptic integral of the first kind. For $\sin \frac{1}{2}\phi_0 \approx \frac{1}{2}\phi_0 \ll 1$ (small oscillations), an expansion of the function $K$ gives
+\[T = 2\pi\sqrt{l/g}(1 + \frac{1}{16}\phi_0^2 + \dots).\]
+
+% Source PDF 56
+\origpage{27}%
+The first term corresponds to the familiar formula.
+
+\problem Determine the period of oscillation, as a function of the energy, when a particle of mass $m$ moves in fields for which the potential energy is
+
+(a) $U = A|x|^n$, (b) $U = -U_0/\cosh^2 \alpha x$, $-U_0 < E < 0$, (c) $U = U_0 \tan^2 \alpha x$.
+
+\solution (a):
+\[\begin{aligned} T &= 2\sqrt{(2m)} \int_0^{(E/A)^{1/n}} \frac{\dd x}{\sqrt{(E-Ax^n)}} \\ &= 2\sqrt{\frac{2m}{E}} \cdot \left(\frac{E}{A}\right)^{1/n} \int_0^1 \frac{\dd y}{\sqrt{(1-y^n)}}. \end{aligned}\]
+By the substitution $y^n = u$ the integral is reduced to a beta function, which can be expressed in terms of gamma functions:
+\[T = \frac{2}{n} \sqrt{\frac{2\pi m}{E}} \cdot \left(\frac{E}{A}\right)^{1/n} \frac{\Gamma(1/n)}{\Gamma(\frac{1}{2}+1/n)}.\]
+The dependence of $T$ on $E$ is in accordance with the law of mechanical similarity (10.2), (10.3).
+
+(b) $T = (\pi/\alpha)\sqrt{(2m/|E|)}$.
+  (c) $T = (\pi/\alpha)\sqrt{[2m/(E+U_0)]}$.
+
+\section{Determination of the potential energy from the period of oscillation}
+
+Let us consider to what extent the form of the potential energy $U(x)$ of a field in which a particle is oscillating can be deduced from a knowledge of the period of oscillation $T$ as a function of the energy $E$. Mathematically, this involves the solution of the integral equation (11.5), in which $U(x)$ is regarded as unknown and $T(E)$ as known.
+
+We shall assume that the required function $U(x)$ has only one minimum in the region of space considered, leaving aside the question whether there exist solutions of the integral equation which do not meet this condition. For convenience, we take the origin at the position of minimum potential energy, and take this minimum energy to be zero (Fig.~7).
+
+\begin{figure}[H]
+  \centering\input{figures/fig07}
+  \caption{}\label{fig:7}
+\end{figure}
+
+% Source PDF 57
+\origpage{28}%
+In the integral (11.5) we regard the co-ordinate $x$ as a function of $U$. The function $x(U)$ is two-valued: each value of the potential energy corresponds to two different values of $x$. Accordingly, the integral (11.5) must be divided into two parts before replacing $\dd x$ by $(\dd x/\dd U) \dd U$: one from $x = x_1$ to $x = 0$ and the other from $x = 0$ to $x = x_2$. We shall write the function $x(U)$ in these two ranges as $x = x_1(U)$ and $x = x_2(U)$ respectively.
+
+The limits of integration with respect to $U$ are evidently $E$ and $0$, so that we have
+\[\begin{aligned} T(E) &= \sqrt{(2m)} \int_0^E \frac{\dd x_2(U)}{\dd U} \frac{\dd U}{\sqrt{(E-U)}} + \sqrt{(2m)} \int_E^0 \frac{\dd x_1(U)}{\dd U} \frac{\dd U}{\sqrt{(E-U)}} \\ &= \sqrt{(2m)} \int_0^E \left[ \frac{\dd x_2}{\dd U} - \frac{\dd x_1}{\dd U} \right] \frac{\dd U}{\sqrt{(E-U)}}. \end{aligned}\]
+If both sides of this equation are divided by $\sqrt{(\alpha-E)}$, where $\alpha$ is a parameter, and integrated with respect to $E$ from $0$ to $\alpha$, the result is
+\[\int_0^\alpha \frac{T(E) \dd E}{\sqrt{(\alpha-E)}} = \sqrt{(2m)} \int_0^\alpha \int_0^E \left[ \frac{\dd x_2}{\dd U} - \frac{\dd x_1}{\dd U} \right] \frac{\dd U \dd E}{\sqrt{[(\alpha-E)(E-U)]}}\]
+or, changing the order of integration,
+\[\int_0^\alpha \frac{T(E) \dd E}{\sqrt{(\alpha-E)}} = \sqrt{(2m)} \int_0^\alpha \left[ \frac{\dd x_2}{\dd U} - \frac{\dd x_1}{\dd U} \right] \dd U \int_U^\alpha \frac{\dd E}{\sqrt{[(\alpha-E)(E-U)]}}.\]
+The integral over $E$ is elementary; its value is $\pi$. The integral over $U$ is thus trivial, and we have
+\[\int_0^\alpha \frac{T(E) \dd E}{\sqrt{(\alpha-E)}} = \pi \sqrt{(2m)} [x_2(\alpha) - x_1(\alpha)],\]
+since $x_2(0) = x_1(0) = 0$. Writing $U$ in place of $\alpha$, we obtain the final result:
+\[x_2(U) - x_1(U) = \frac{1}{\pi \sqrt{(2m)}} \int_0^U \frac{T(E) \dd E}{\sqrt{(U-E)}}.\tag{12.1}\]
+Thus the known function $T(E)$ can be used to determine the difference $x_2(U) - x_1(U)$. The functions $x_2(U)$ and $x_1(U)$ themselves remain indeterminate. This means that there is not one but an infinity of curves $U = U(x)$
+% Source PDF 58
+\origpage{29}%
+which give the prescribed dependence of period on energy, and differ in such a way that the difference between the two values of $x$ corresponding to each value of $U$ is the same for every curve.
+
+The indeterminacy of the solution is removed if we impose the condition that the curve $U = U(x)$ must be symmetrical about the $U$-axis, i.e.~that $x_2(U) = -x_1(U) \equiv x(U)$. In this case, formula (12.1) gives for $x(U)$ the unique expression
+\[x(U) = \frac{1}{2\pi\sqrt{(2m)}} \int_0^U \frac{T(E) \dd E}{\sqrt{(U-E)}}.\tag{12.2}\]
+\section{The reduced mass}
+
+A complete general solution can be obtained for an extremely important problem, that of the motion of a system consisting of two interacting particles (the \emph{two-body problem}).
+
+As a first step towards the solution of this problem, we shall show how it can be considerably simplified by separating the motion of the system into the motion of the centre of mass and that of the particles relative to the centre of mass.
+
+The potential energy of the interaction of two particles depends only on the distance between them, i.e.~on the magnitude of the difference in their radius vectors. The Lagrangian of such a system is therefore
+\[L = \frac{1}{2}m_1\dot{\mathbf{r}}_1^2 + \frac{1}{2}m_2\dot{\mathbf{r}}_2^2 - U(|\mathbf{r}_1 - \mathbf{r}_2|).\tag{13.1}\]
+Let $\mathbf{r} \equiv \mathbf{r}_1 - \mathbf{r}_2$ be the relative position vector, and let the origin be at the centre of mass, i.e.~$m_1\mathbf{r}_1 + m_2\mathbf{r}_2 = 0$. These two equations give
+\[\mathbf{r}_1 = m_2\mathbf{r}/(m_1 + m_2), \quad \mathbf{r}_2 = -m_1\mathbf{r}/(m_1 + m_2).\tag{13.2}\]
+Substitution in (13.1) gives
+\[L = \frac{1}{2}m\dot{\mathbf{r}}^2 - U(r),\tag{13.3}\]
+where
+\[m = m_1m_2/(m_1 + m_2)\tag{13.4}\]
+is called the \emph{reduced mass}. The function (13.3) is formally identical with the Lagrangian of a particle of mass $m$ moving in an external field $U(r)$ which is symmetrical about a fixed origin.
+
+Thus the problem of the motion of two interacting particles is equivalent to that of the motion of one particle in a given external field $U(r)$. From the solution $\mathbf{r} = \mathbf{r}(t)$ of this problem, the paths $\mathbf{r}_1 = \mathbf{r}_1(t)$ and $\mathbf{r}_2 = \mathbf{r}_2(t)$ of the two particles separately, relative to their common centre of mass, are obtained by means of formulae (13.2).
+
+% Source PDF 59
+\origpage{30}%
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+A system consists of one particle of mass $M$ and $n$ particles with equal masses $m$. Eliminate the motion of the centre of mass and so reduce the problem to one involving $n$ particles.
+
+\solution Let $\mathbf{R}$ be the radius vector of the particle of mass $M$, and $\mathbf{R}_a$ ($a = 1, 2, \dots, n$) those of the particles of mass $m$. We put $\mathbf{r}_a \equiv \mathbf{R}_a - \mathbf{R}$ and take the origin to be at the centre of mass: $M\mathbf{R} + m\sum \mathbf{R}_a = 0$. Hence $\mathbf{R} = -(m/\mu)\sum \mathbf{r}_a$, where $\mu \equiv M + nm$; $\mathbf{R}_a = \mathbf{R} + \mathbf{r}_a$. Substitution in the Lagrangian $L = \frac{1}{2}M\dot{\mathbf{R}}^2 + \frac{1}{2}m\sum \dot{\mathbf{R}}_a^2 - U$ gives
+\[L = \frac{1}{2}m \sum_a \mathbf{v}_a^2 - \frac{1}{2}(m^2/\mu) \left( \sum_a \mathbf{v}_a \right)^2 - U, \text{ where } \mathbf{v}_a \equiv \dot{\mathbf{r}}_a.\]
+The potential energy depends only on the distances between the particles, and so can be written as a function of the $\mathbf{r}_a$.
+
+\section{Motion in a central field}
+
+On reducing the two-body problem to one of the motion of a single body, we arrive at the problem of determining the motion of a single particle in an external field such that its potential energy depends only on the distance $r$ from some fixed point. This is called a \emph{central field}. The force acting on the particle is $\mathbf{F} = -\partial U(r)/\partial \mathbf{r} = -(\dd U/\dd r)\mathbf{r}/r$; its magnitude is likewise a function of $r$ only, and its direction is everywhere that of the radius vector.
+
+As has already been shown in \S{}9, the angular momentum of any system relative to the centre of such a field is conserved. The angular momentum of a single particle is $\mathbf{M} = \mathbf{r} \times \mathbf{p}$. Since $\mathbf{M}$ is perpendicular to $\mathbf{r}$, the constancy of $\mathbf{M}$ shows that, throughout the motion, the radius vector of the particle lies in the plane perpendicular to $\mathbf{M}$.
+
+Thus the path of a particle in a central field lies in one plane. Using polar co-ordinates $r, \phi$ in that plane, we can write the Lagrangian as
+\[L = \frac{1}{2}m(\dot{r}^2 + r^2\dot{\phi}^2) - U(r);\tag{14.1}\]
+see (4.5). This function does not involve the co-ordinate $\phi$ explicitly. Any generalised co-ordinate $q_i$ which does not appear explicitly in the Lagrangian is said to be \emph{cyclic}. For such a co-ordinate we have, by Lagrange's equation, $(\dd/\dd t) \partial L / \partial \dot{q}_i = \partial L / \partial q_i = 0$, so that the corresponding generalised momentum $p_i = \partial L / \partial \dot{q}_i$ is an integral of the motion. This leads to a considerable simplification of the problem of integrating the equations of motion when there are cyclic co-ordinates.
+
+In the present case, the generalised momentum $p_\phi = mr^2\dot{\phi}$ is the same as the angular momentum $M_z = M$ (see (9.6)), and we return to the known law of conservation of angular momentum:
+\[M = mr^2\dot{\phi} = \text{constant.}\tag{14.2}\]
+This law has a simple geometrical interpretation in the plane motion of a single particle in a central field. The expression $\frac{1}{2}r \cdot r\,\dd\phi$ is the area of the sector bounded by two neighbouring radius vectors and an element of the path
+% Source PDF 60
+\origpage{31}%
+(Fig.~8). Calling this area $\dd f$, we can write the angular momentum of the particle as
+\[M = 2m\dot f,\tag{14.3}\]
+where the derivative $\dot f$ is called the \emph{sectorial velocity}. Hence the conservation of angular momentum implies the constancy of the sectorial velocity: in equal times the radius vector of the particle sweeps out equal areas (\emph{Kepler's second law}).\fn{The law of conservation of angular momentum for a particle moving in a central field is sometimes called the \emph{area integral}.}
+
+\begin{figure}[H]
+  \centering\input{figures/fig08}
+  \caption{}\label{fig:8}
+\end{figure}
+
+The complete solution of the problem of the motion of a particle in a central field is most simply obtained by starting from the laws of conservation of energy and angular momentum, without writing out the equations of motion themselves. Expressing $\dot{\phi}$ in terms of $M$ from (14.2) and substituting in the expression for the energy, we obtain
+\[E = \frac{1}{2}m(\dot{r}^2 + r^2\dot{\phi}^2) + U(r) = \frac{1}{2}m\dot{r}^2 + \frac{1}{2}M^2/mr^2 + U(r).\tag{14.4}\]
+Hence
+\[\dot{r} \equiv \frac{\dd r}{\dd t} = \sqrt{\left\{ \frac{2}{m}[E - U(r)] - \frac{M^2}{m^2r^2} \right\}}\tag{14.5}\]
+or, integrating,
+\[t = \int \frac{\dd r}{\sqrt{\frac{2}{m}[E-U(r)]-\frac{M^2}{m^2r^2}}} + \text{constant}.\tag{14.6}\]
+Writing (14.2) as $\dd \phi = M \dd t/mr^2$, substituting $\dd t$ from (14.5) and integrating, we find
+\[\phi = \int \frac{M \dd r/r^2}{\sqrt{\{2m[E - U(r)] - M^2/r^2\}}} + \text{constant}.\tag{14.7}\]
+Formulae (14.6) and (14.7) give the general solution of the problem. The latter formula gives the relation between $r$ and $\phi$, i.e.~the equation of the path. Formula (14.6) gives the distance $r$ from the centre as an implicit function of time. The angle $\phi$, it should be noted, always varies monotonically with time, since (14.2) shows that $\phi$ can never change sign.
+
+% Source PDF 61
+\origpage{32}%
+The expression (14.4) shows that the radial part of the motion can be regarded as taking place in one dimension in a field where the ``effective potential energy'' is
+\[U_{\text{eff}} = U(r) + M^2/2mr^2.\tag{14.8}\]
+The quantity $M^2/2mr^2$ is called the \emph{centrifugal energy}. The values of $r$ for which
+\[U(r) + M^2/2mr^2 = E\tag{14.9}\]
+determine the limits of the motion as regards distance from the centre. When equation (14.9) is satisfied, the radial velocity $\dot{r}$ is zero. This does not mean that the particle comes to rest as in true one-dimensional motion, since the angular velocity $\dot{\phi}$ is not zero. The value $\dot{r} = 0$ indicates a \emph{turning point} of the path, where $r(t)$ begins to decrease instead of increasing, or \emph{vice versa}.
+
+If the range in which $r$ may vary is limited only by the condition $r \geq r_{\text{min}}$, the motion is infinite: the particle comes from, and returns to, infinity.
+
+If the range of $r$ has two limits $r_{\text{min}}$ and $r_{\text{max}}$, the motion is finite and the path lies entirely within the annulus bounded by the circles $r = r_{\text{max}}$ and $r = r_{\text{min}}$. This does not mean, however, that the path must be a closed curve. During the time in which $r$ varies from $r_{\text{max}}$ to $r_{\text{min}}$ and back, the radius vector turns through an angle $\Delta\phi$ which, according to (14.7), is given by
+\[\Delta\phi = 2 \int_{r_{\text{min}}}^{r_{\text{max}}} \frac{M \dd r/r^2}{\sqrt{[2m(E - U) - M^2/r^2]}}\tag{14.10}\]
+The condition for the path to be closed is that this angle should be a rational fraction of $2\pi$, i.e.~that $\Delta\phi = 2\pi m/n$, where $m$ and $n$ are integers. In that case, after $n$ periods, the radius vector of the particle will have made $m$ complete revolutions and will occupy its original position, so that the path is closed.
+
+Such cases are exceptional, however, and when the form of $U(r)$ is arbitrary the angle $\Delta\phi$ is not a rational fraction of $2\pi$. In general, therefore, the path of a particle executing a finite motion is not closed. It passes through the minimum and maximum distances an infinity of times, and after infinite time it covers the entire annulus between the two bounding circles. The path shown in Fig.~9 is an example.
+
+There are only two types of central field in which all finite motions take place in closed paths. They are those in which the potential energy of the particle varies as $1/r$ or as $r^2$. The former case is discussed in \S{}15; the latter is that of the \emph{space oscillator} (see \S{}23, Problèm 3).
+
+At a turning point the square root in (14.5), and therefore the integrands in (14.6) and (14.7), change sign. If the angle $\phi$ is measured from the direction of the radius vector to the turning point, the parts of the path on each side of that point differ only in the sign of $\phi$ for each value of $r$, i.e.~the path is symmetrical about the line $\phi = 0$. Starting, say, from a point where $r = r_{\text{max}}$ the particle traverses a segment of the path as far as a point with $r = r_{\text{min}}$,
+% Source PDF 62
+\origpage{33}%
+then follows a symmetrically placed segment to the next point where $r = r_{\max}$, and so on. Thus the entire path is obtained by repeating identical segments forwards and backwards. This applies also to infinite paths, which consist of two symmetrical branches extending from the turning point ($r = r_{\min}$) to infinity.
+
+\begin{figure}[H]
+  \centering\input{figures/fig09}
+  \caption{}\label{fig:9}
+\end{figure}
+
+The presence of the centrifugal energy when $M \neq 0$, which becomes infinite as $1/r^2$ when $r \rightarrow 0$, generally renders it impossible for the particle to reach the centre of the field, even if the field is an attractive one. A ``fall'' of the particle to the centre is possible only if the potential energy tends sufficiently rapidly to $-\infty$ as $r \rightarrow 0$. From the inequality
+\[\frac{1}{2}m\dot r^2 = E - U(r) - M^2/2mr^2 > 0,\]
+or $r^2U(r) + M^2/2m < Er^2$, it follows that $r$ can take values tending to zero only if
+\[[r^2U(r)]_{r \rightarrow 0} < -M^2/2m,\tag{14.11}\]
+i.e.~$U(r)$ must tend to $-\infty$ either as $-\alpha/r^2$ with $\alpha > M^2/2m$, or proportionally to $-1/r^n$ with $n > 2$.
+
+\problems
+
+\problem Integrate the equations of motion for a \emph{spherical pendulum} (a particle of mass $m$ moving on the surface of a sphere of radius $l$ in a gravitational field).
+
+\solution In spherical co-ordinates, with the origin at the centre of the sphere and the polar axis vertically downwards, the Lagrangian of the pendulum is
+\[\frac{1}{2}ml^2(\dot{\theta}^2 + \dot{\phi}^2 \sin^2\theta) + mgl \cos\theta.\]
+
+% Source PDF 63
+\origpage{34}%
+The co-ordinate $\phi$ is cyclic, and hence the generalised momentum $p_\phi$, which is the same as the $z$-component of angular momentum, is conserved:
+\[ml^2\dot{\phi} \sin^2\theta = M_z = \text{constant.}\tag{1}\]
+The energy is
+\[\begin{aligned} E &= \frac{1}{2}ml^2(\dot{\theta}^2 + \dot{\phi}^2 \sin^2\theta) - mgl \cos\theta \\ &= \frac{1}{2}ml^2\dot{\theta}^2 + \frac{M_z^2}{2ml^2\sin^2\theta} - mgl \cos\theta. \end{aligned}\tag{2}\]
+Hence
+\[t = \int \frac{\dd \theta}{\sqrt{2[E - U_{\text{eff}}(\theta)]/ml^2}},\tag{3}\]
+where the ``effective potential energy'' is
+\[U_{\text{eff}}(\theta) = \frac{M_z^2}{2ml^2\sin^2\theta} - mgl \cos\theta.\]
+For the angle $\phi$ we find, using (1),
+\[\phi = \frac{M_z}{l\sqrt{(2m)}} \int \frac{\dd \theta}{\sin^2\theta \sqrt{[E - U_{\text{eff}}(\theta)]}}.\tag{4}\]
+The integrals (3) and (4) lead to elliptic integrals of the first and third kinds respectively.
+
+The range of $\theta$ in which the motion takes place is that where $E > U_{\text{eff}}$, and its limits are given by the equation $E = U_{\text{eff}}$. This is a cubic equation for $\cos\theta$, having two roots between $-1$ and $+1$; these define two circles of latitude on the sphere, between which the path lies.
+
+\problem Integrate the equations of motion for a particle moving on the surface of a cone (of vertical angle $2\alpha$) placed vertically and with vertex downwards in a gravitational field.
+
+\solution In spherical co-ordinates, with the origin at the vertex of the cone and the polar axis vertically upwards, the Lagrangian is $\frac{1}{2}m(\dot{r}^2 + r^2\dot{\phi}^2 \sin^2\alpha) - mgr \cos\alpha$. The co-ordinate $\phi$ is cyclic, and $M_z = mr^2\dot{\phi} \sin^2\alpha$ is again conserved. The energy is
+\[E = \frac{1}{2}m\dot{r}^2 + \frac{M_z^2}{2mr^2\sin^2\alpha} + mgr \cos\alpha.\]
+By the same method as in Problem 1, we find
+\[\begin{aligned} t &= \int \frac{\dd r}{\sqrt{2[E - U_{\text{eff}}(r)]/m}}, \\ \phi &= \frac{M_z}{\sqrt{(2m)} \sin^2\alpha} \int \frac{\dd r}{r^2 \sqrt{[E - U_{\text{eff}}(r)]}}, \\ U_{\text{eff}}(r) &= \frac{M_z^2}{2mr^2 \sin^2\alpha} + mgr \cos\alpha. \end{aligned}\]
+The condition $E = U_{\text{eff}}(r)$ is (if $M_z \neq 0$) a cubic equation for $r$, having two positive roots; these define two horizontal circles on the cone, between which the path lies.
+
+\problem Integrate the equations of motion for a pendulum of mass $m_2$, with a mass $m_1$ at the point of support which can move on a horizontal line lying in the plane in which $m_2$ moves (Fig.~2, \S{}5).
+
+\solution In the Lagrangian derived in \S{}5, Problem 2, the co-ordinate $x$ is cyclic. The generalised momentum $P_x$, which is the horizontal component of the total momentum of the system, is therefore conserved:
+\[P_x = (m_1 + m_2)\dot{x} + m_2l\dot{\phi} \cos\phi = \text{constant.}\tag{1}\]
+The system may always be taken to be at rest as a whole. Then the constant in (1) is zero and integration gives
+\[(m_1 + m_2)x + m_2l \sin\phi = \text{constant,}\tag{2}\]
+which expresses the fact that the centre of mass of the system does not move horizontally.
+
+% Source PDF 64
+\origpage{35}%
+Using (1), we find the energy in the form
+\[E = \frac{1}{2}m_2l^2\dot{\phi}^2\left(1 - \frac{m_2}{m_1+m_2} \cos^2\phi\right) - m_2gl \cos \phi.\tag{3}\]
+Hence
+\[t = l\sqrt{\frac{m_2}{2(m_1+m_2)}} \int \sqrt{\frac{m_1+m_2\sin^2\phi}{E+m_2gl\cos\phi}} \dd \phi.\]
+Expressing the co-ordinates $x_2 = x + l \sin \phi$, $y = l \cos \phi$ of the particle $m_2$ in terms of $\phi$ by means of (2), we find that its path is an arc of an ellipse with horizontal semi-axis $lm_1/(m_1+m_2)$ and vertical semi-axis $l$. As $m_1 \rightarrow \infty$ we return to the familiar simple pendulum, which moves in an arc of a circle.
+
+\section{Kepler's problem}
+
+An important class of central fields is formed by those in which the potential energy is inversely proportional to $r$, and the force accordingly inversely proportional to $r^2$. They include the fields of Newtonian gravitational attraction and of Coulomb electrostatic interaction; the latter may be either attractive or repulsive.
+
+Let us first consider an attractive field, where
+\[U = -\alpha/r\tag{15.1}\]
+with $\alpha$ a positive constant. The ``effective'' potential energy
+\[U_{\text{eff}} = -\frac{\alpha}{r} + \frac{M^2}{2mr^2}\tag{15.2}\]
+is of the form shown in Fig.~10. As $r \rightarrow 0$, $U_{\text{eff}}$ tends to $+\infty$, and as $r \rightarrow \infty$ it tends to zero from negative values; for $r = M^2/m\alpha$ it has a minimum value
+\[U_{\text{eff}, \min} = -m\alpha^2/2M^2.\tag{15.3}\]
+\begin{figure}[H]
+  \centering\input{figures/fig10}
+  \caption{}\label{fig:10}
+\end{figure}
+
+It is seen at once from Fig.~10 that the motion is finite for $E < 0$ and infinite for $E > 0$.
+
+% Source PDF 65
+\origpage{36}%
+The shape of the path is obtained from the general formula (14.7). Substituting there $U = -\alpha/r$ and effecting the elementary integration, we have
+\[\phi = \cos^{-1} \frac{(M/r) - (m\alpha/M)}{\sqrt{\left(2mE + \frac{m^2\alpha^2}{M^2}\right)}} + \text{constant}.\]
+Taking the origin of $\phi$ such that the constant is zero, and putting
+\[p = M^2/m\alpha, \quad e = \sqrt{[1 + (2EM^2/m\alpha^2)]},\tag{15.4}\]
+we can write the equation of the path as
+\[p/r = 1 + e \cos \phi.\tag{15.5}\]
+This is the equation of a conic section with one focus at the origin; $2p$ is called the \emph{latus rectum} of the orbit and $e$ the \emph{eccentricity}. Our choice of the origin of $\phi$ is seen from (15.5) to be such that the point where $\phi = 0$ is the point nearest to the origin (called the \emph{perihelion}).
+
+In the equivalent problem of two particles interacting according to the law (15.1), the orbit of each particle is a conic section, with one focus at the centre of mass of the two particles.
+
+It is seen from (15.4) that, if $E < 0$, then the eccentricity $e < 1$, i.e.~the orbit is an ellipse (Fig.~11) and the motion is finite, in accordance with what has been said earlier in this section. According to the formulae of analytical geometry, the major and minor semi-axes of the ellipse are
+\[a = p/(1-e^2) = \alpha/2|E|, \quad b = p/\sqrt{(1-e^2)} = M/\sqrt{(2m|E|)}.\tag{15.6}\]
+\begin{figure}[H]
+  \centering\input{figures/fig11}
+  \caption{}\label{fig:11}
+\end{figure}
+
+The least possible value of the energy is (15.3), and then $e = 0$, i.e.~the ellipse becomes a circle. It may be noted that the major axis of the ellipse depends only on the energy of the particle, and not on its angular momentum. The least and greatest distances from the centre of the field (the focus of the ellipse) are
+\[r_{\min} = p/(1+e) = a(1-e), \quad r_{\max} = p/(1-e) = a(1+e).\tag{15.7}\]
+These expressions, with $a$ and $e$ given by (15.6) and (15.4), can, of course, also be obtained directly as the roots of the equation $U_{\text{eff}}(r) = E$.
+
+% Source PDF 66
+\origpage{37}%
+The period $T$ of revolution in an elliptical orbit is conveniently found by using the law of conservation of angular momentum in the form of the area integral (14.3). Integrating this equation with respect to time from zero to $T$, we have $2mf = TM$, where $f$ is the area of the orbit. For an ellipse $f = \pi ab$, and by using the formulae (15.6) we find
+\[\begin{aligned} T &= 2\pi a^{3/2} \sqrt{(m/\alpha)} \\ &= \pi \alpha \sqrt{(m/2|E|^3)}. \end{aligned}\tag{15.8}\]
+The proportionality between the square of the period and the cube of the linear dimension of the orbit has already been demonstrated in \S{}10. It may also be noted that the period depends only on the energy of the particle.
+
+For $E \geq 0$ the motion is infinite. If $E > 0$, the eccentricity $e > 1$, i.e.~the the path is a hyperbola with the origin as internal focus (Fig.~12). The distance of the perihelion from the focus is
+\[r_{\min} = p/(e+1) = a(e-1),\tag{15.9}\]
+where $a = p/(e^2-1) = \alpha/2E$ is the ``semi-axis'' of the hyperbola.
+
+\begin{figure}[H]
+  \centering\input{figures/fig12}
+  \caption{}\label{fig:12}
+\end{figure}
+
+If $E = 0$, the eccentricity $e = 1$, and the particle moves in a parabola with perihelion distance $r_{\min} = \frac{1}{2}p$. This case occurs if the particle starts from rest at infinity.
+
+The co-ordinates of the particle as functions of time in the orbit may be found by means of the general formula (14.6). They may be represented in a convenient parametric form as follows.
+
+Let us first consider elliptical orbits. With $a$ and $e$ given by (15.6) and (15.4) we can write the integral (14.6) for the time as
+\[\begin{aligned} t &= \sqrt{\frac{m}{2|E|}} \int \frac{r \, \dd r}{\sqrt{[-r^2 + (\alpha/|E|)r - (M^2/2m|E|)]}} \\ &= \sqrt{\frac{ma}{\alpha}} \int \frac{r \, \dd r}{\sqrt{[a^2e^2 - (r-a)^2]}}. \end{aligned}\]
+% Source PDF 67
+\origpage{38}%
+The obvious substitution $r - a = -ae \cos \xi$ converts the integral to
+\[t = \sqrt{\frac{ma^3}{\alpha}} \int (1 - e \cos \xi) \dd \xi = \sqrt{\frac{ma^3}{\alpha}} (\xi - e \sin \xi) + \text{constant}.\]
+If time is measured in such a way that the constant is zero, we have the following parametric dependence of $r$ on $t$:
+\[r = a(1 - e \cos \xi), \quad t = \sqrt{(ma^3/\alpha)}(\xi - e \sin \xi),\tag{15.10}\]
+the particle being at perihelion at $t = 0$. The Cartesian co-ordinates $x = r \cos \phi$, $y = r \sin \phi$ (the $x$ and $y$ axes being respectively parallel to the major and minor axes of the ellipse) can likewise be expressed in terms of the parameter $\xi$. From (15.5) and (15.10) we have
+\[ex = p - r = a(1 - e^2) - a(1 - e \cos \xi) = ae(\cos \xi - e);\]
+$y$ is equal to $\sqrt{(r^2 - x^2)}$. Thus
+\[x = a(\cos \xi - e), \quad y = a\sqrt{(1 - e^2)} \sin \xi.\tag{15.11}\]
+A complete passage round the ellipse corresponds to an increase of $\xi$ from 0 to $2\pi$.
+
+Entirely similar calculations for the hyperbolic orbits give
+\[\begin{aligned} r &= a(e \cosh \xi - 1), & t &= \sqrt{(ma^3/\alpha)}(e \sinh \xi - \xi), \\ x &= a(e - \cosh \xi), & y &= a\sqrt{(e^2 - 1)} \sinh \xi, \end{aligned}\tag{15.12}\]
+where the parameter $\xi$ varies from $-\infty$ to $+\infty$.
+
+Let us now consider motion in a repulsive field, where
+\[U = \alpha/r \quad (\alpha > 0).\tag{15.13}\]
+Here the effective potential energy is
+\[U_{\text{eff}} = \frac{\alpha}{r} + \frac{M^2}{2mr^2}\]
+and decreases monotonically from $+\infty$ to zero as $r$ varies from zero to infinity. The energy of the particle must be positive, and the motion is always infinite. The calculations are exactly similar to those for the attractive field. The path is a hyperbola:
+\[p/r = -1 + e \cos \phi,\tag{15.14}\]
+where $p$ and $e$ are again given by (15.4). The path passes the centre of the field in the manner shown in Fig.~13. The perihelion distance is
+\[r_{\text{min}} = p/(e - 1) = a(e + 1).\tag{15.15}\]
+The time dependence is given by the parametric equations
+\[\begin{aligned} r &= a(e \cosh \xi + 1), & t &= \sqrt{(ma^3/\alpha)}(e \sinh \xi + \xi), \\ x &= a(\cosh \xi + e), & y &= a\sqrt{(e^2 - 1)} \sinh \xi. \end{aligned}\tag{15.16}\]
+% Source PDF 68
+\origpage{39}%
+To conclude this section, we shall show that there is an integral of the motion which exists only in fields $U = \alpha/r$ (with either sign of $\alpha$). It is easy to verify by direct calculation that the quantity
+\[\mathbf{v} \times \mathbf{M} + \alpha \mathbf{r}/r\tag{15.17}\]
+is constant. For its total time derivative is $\dot{\mathbf{v}} \times \mathbf{M} + \alpha \mathbf{v}/r - \alpha \mathbf{r}(\mathbf{v} \cdot \mathbf{r})/r^3$ or, since $\mathbf{M} = m\mathbf{r} \times \mathbf{v}$,
+\[m\mathbf{r}(\mathbf{v} \cdot \dot{\mathbf{v}}) - m\mathbf{v}(\mathbf{r} \cdot \dot{\mathbf{v}}) + \alpha \mathbf{v}/r - \alpha \mathbf{r}(\mathbf{v} \cdot \mathbf{r})/r^3.\]
+Putting $m\dot{\mathbf{v}} = \alpha \mathbf{r}/r^3$ from the equation of motion, we find that this expression vanishes.
+
+\begin{figure}[H]
+  \centering\input{figures/fig13}
+  \caption{}\label{fig:13}
+\end{figure}
+
+The direction of the conserved vector (15.17) is along the major axis from the focus to the perihelion, and its magnitude is $\alpha e$. This is most simply seen by considering its value at perihelion.
+
+It should be emphasised that the integral (15.17) of the motion, like $M$ and $E$, is a one-valued function of the state (position and velocity) of the particle. We shall see in \S{}50 that the existence of such a further one-valued integral is due to the \emph{degeneracy} of the motion.
+
+\problems
+
+\problem Find the time dependence of the co-ordinates of a particle with energy $E = 0$ moving in a parabola in a field $U = -\alpha/r$.
+
+\solution In the integral
+\[t = \int \frac{r \, \dd r}{\sqrt{[(2\alpha/m)r - (M^2/m^2)]}}\]
+we substitute $r = M^2(1 + \eta^2)/2m\alpha = \frac{1}{2}p(1 + \eta^2)$, obtaining the following parametric form of the required dependence:
+\[\begin{aligned} r &= \frac{1}{2}p(1 + \eta^2), & t &= \frac12\sqrt{mp^3/\alpha} \eta (1 + \frac{1}{3} \eta^2), \\ x &= \frac{1}{2}p(1 - \eta^2), & y &= p\eta. \end{aligned}\]
+% Source PDF 69
+\origpage{40}%
+The parameter $\eta$ varies from $-\infty$ to $+\infty$.
+
+\problem Integrate the equations of motion for a particle in a central field
+\[U = -\alpha/r^2 \quad (\alpha > 0).\]
+\solution From formulae (14.6) and (14.7) we have, if $\phi$ and $t$ are appropriately measured,
+
+(a) for $E > 0$ and $M^2/2m > \alpha$, $\frac{1}{r} = \sqrt{\frac{2mE}{M^2 - 2m\alpha}} \cos\left[\phi \sqrt{\left(1 - \frac{2m\alpha}{M^2}\right)}\right]$,
+  (b) for $E > 0$ and $M^2/2m < \alpha$, $\frac{1}{r} = \sqrt{\frac{2mE}{2m\alpha - M^2}} \sinh\left[\phi \sqrt{\left(\frac{2m\alpha}{M^2} - 1\right)}\right]$,
+  (c) for $E < 0$ and $M^2/2m < \alpha$, $\frac{1}{r} = \sqrt{\frac{2m|E|}{2m\alpha - M^2}} \cosh\left[\phi \sqrt{\left(\frac{2m\alpha}{M^2} - 1\right)}\right]$.
+
+In all three cases
+\[t = \frac{1}{E} \sqrt{\left[\frac{1}{2}m\left(Er^2 - \frac{M^2}{2m} + \alpha\right)\right]}.\]
+In cases (b) and (c) the particle ``falls'' to the centre along a path which approaches the origin as $\phi \rightarrow \infty$. The fall from a given value of $r$ takes place in a finite time, namely
+\[\frac{1}{E} \sqrt{\frac{m}{2}} \left(\sqrt{\left(\alpha - \frac{M^2}{2m} + Er^2\right)} - \sqrt{\left(\alpha - \frac{M^2}{2m}\right)}\right).\]
+\problem When a small correction $\delta U(r)$ is added to the potential energy $U = -\alpha/r$, the paths of finite motion are no longer closed, and at each revolution the perihelion is displaced through a small angle $\delta\phi$. Find $\delta\phi$ when (a) $\delta U = \beta/r^2$, (b) $\delta U = \gamma/r^3$.
+
+\solution When $r$ varies from $r_{\min}$ to $r_{\max}$ and back, the angle $\phi$ varies by an amount (14.10), which we write as
+\[\Delta\phi = -2 \frac{\partial}{\partial M} \int_{r_{\min}}^{r_{\max}} \sqrt{\left[2m(E-U) - \frac{M^2}{r^2}\right]} \dd r,\]
+in order to avoid the occurrence of spurious divergences. We put $U = -\alpha/r + \delta U$, and expand the integrand in powers of $\delta U$; the zero-order term in the expansion gives $2\pi$, and the first-order term gives the required change $\delta\phi$:
+\[\delta\phi = \frac{\partial}{\partial M} \int_{r_{\min}}^{r_{\max}} \frac{2m\delta U \dd r}{\sqrt{\left[2m\left(E + \frac{\alpha}{r}\right) - \frac{M^2}{r^2}\right]}} = \frac{\partial}{\partial M} \left(\frac{2m}{M} \int_0^\pi r^2 \delta U \dd \phi\right),\tag{1}\]
+where we have changed from the integration over $r$ to one over $\phi$, along the path of the ``unperturbed'' motion.
+
+In case (a), the integration in (1) is trivial: $\delta\phi = -2\pi\beta m/M^2 = -2\pi\beta/\alpha p$, where $2p$ (15.4) is the latus rectum of the unperturbed ellipse. In case (b) $r^2 \delta U = \gamma/r$ and, with $1/r$ given by (15.5), we have $\delta\phi = -6\pi\alpha\gamma m^2/M^4 = -6\pi\gamma/\alpha p^2$.

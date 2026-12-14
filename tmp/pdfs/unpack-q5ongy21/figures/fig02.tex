@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\draw[guide](0,.7)--(0,-.7) (2,0)--(2,-2.4);
+\draw[Guide](-.5,0)--(4.1,0);
+\draw[dim](0,.37)--node[above]{$x$}(2,.37);
+\draw[track](2,0)node[pt,label=above right:$m_1$]{}--node[right=2pt]{$l$}++(-55:3.4)node[pt,label=right:$m_2$]{};
+\draw[ang](2,-.78)arc(-90:-55:.78);
+\node[AngleInk]at($(2,0)+(-72:1.23)$){$\phi$};
+\end{tikzpicture}

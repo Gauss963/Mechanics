@@ -1,0 +1,5 @@
+\begin{tikzpicture}[mechanics]
+\coordinate(A)at(-1.83,-1.06);\coordinate(B)at(1.83,-1.06);\coordinate(C)at(0,2.76);
+\draw[track](A)node[pt,label=left:$m_1$]{}--node[below]{$a$}(B)node[pt,label=right:$m_1$]{}--(C)node[pt,label=above:$m_2$]{}--cycle;
+\draw[FieldTeal](A)--node[above]{$a$}(0,0)node[pt,label=above right:$m_1$]{}--node[above]{$a$}(B) (0,0)--(C);
+\end{tikzpicture}

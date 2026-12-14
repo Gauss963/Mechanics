@@ -1,0 +1,4 @@
+from pathlib import Path
+import sys
+for n,code in enumerate(sys.stdin.read().strip().split('\n%%\n'),int(sys.argv[1])):
+ Path(f'figures/fig{n:02}.tex').write_text(r'\begin{tikzpicture}[mechanics]'+'\n'+code.strip()+'\n'+r'\end{tikzpicture}'+'\n')

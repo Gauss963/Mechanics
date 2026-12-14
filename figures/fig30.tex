@@ -1,0 +1,5 @@
+\begin{tikzpicture}[mechanics]
+\draw[track](-2.22,0)--(0,0)--(2.99,0);
+\foreach \x/\k/\a in {-2.22/3/C,0/2/B,2.99/1/A}{\node[pt]at(\x,0){};\node[above]at(\x,0){$\k$};\node[below]at(\x,0){$\a$};}
+\node[above]at(-1.11,0){$l_2$};\node[above]at(1.5,0){$l_1$};
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+<div data-bbox="142 60 180 78" data-label="Page-Header">§35</div>
+<div data-bbox="429 60 573 79" data-label="Page-Header">Eulerian angles</div>
+<div data-bbox="820 60 860 77" data-label="Page-Header">111</div>
+<div data-bbox="138 95 860 254" data-label="Text">
+<p>Let us now express the components of the angular velocity vector <math>\Omega</math> along the moving axes <math>x_1, x_2, x_3</math> in terms of the Eulerian angles and their derivatives. To do this, we must find the components along those axes of the angular velocities <math>\dot{\theta}, \dot{\phi}, \dot{\psi}</math>. The angular velocity <math>\dot{\theta}</math> is along the line of nodes <math>ON</math>, and its components are <math>\dot{\theta}_1 = \dot{\theta} \cos \psi, \dot{\theta}_2 = -\dot{\theta} \sin \psi, \dot{\theta}_3 = 0</math>. The angular velocity <math>\dot{\phi}</math> is along the <math>Z</math>-axis; its component along the <math>x_3</math>-axis is <math>\dot{\phi}_3 = \dot{\phi} \cos \theta</math>, and in the <math>x_1x_2</math>-plane <math>\dot{\phi} \sin \theta</math>. Resolving the latter along the <math>x_1</math> and <math>x_2</math> axes, we have <math>\dot{\phi}_1 = \dot{\phi} \sin \theta \sin \psi, \dot{\phi}_2 = \dot{\phi} \sin \theta \cos \psi</math>. Finally, the angular velocity <math>\dot{\psi}</math> is along the <math>x_3</math>-axis.</p>
+</div>
+<div data-bbox="161 254 660 272" data-label="Text">
+<p>Collecting the components along each axis, we have</p>
+</div>
+<div data-bbox="339 280 860 346" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \Omega_1 &amp;= \dot{\phi} \sin \theta \sin \psi + \dot{\theta} \cos \psi, \\ \Omega_2 &amp;= \dot{\phi} \sin \theta \cos \psi - \dot{\theta} \sin \psi, \\ \Omega_3 &amp;= \dot{\phi} \cos \theta + \dot{\psi}. \end{aligned} \right\} \quad (35.1)</math>
+</div>
+<div data-bbox="138 355 860 409" data-label="Text">
+<p>If the axes <math>x_1, x_2, x_3</math> are taken to be the principal axes of inertia of the body, the rotational kinetic energy in terms of the Eulerian angles is obtained by substituting (35.1) in (32.8).</p>
+</div>
+<div data-bbox="161 408 764 427" data-label="Text">
+<p>For a symmetrical top (<math>I_1 = I_2 \neq I_3</math>), a simple reduction gives</p>
+</div>
+<div data-bbox="311 437 860 458" data-label="Equation-Block">
+<math display="block">T_{\text{rot}} = \frac{1}{2} I_1 (\dot{\phi}^2 \sin^2 \theta + \dot{\theta}^2) + \frac{1}{2} I_3 (\dot{\phi} \cos \theta + \dot{\psi})^2. \quad (35.2)</math>
+</div>
+<div data-bbox="138 469 860 540" data-label="Text">
+<p>This expression can also be more simply obtained by using the fact that the choice of directions of the principal axes <math>x_1, x_2</math> is arbitrary for a symmetrical top. If the <math>x_1</math> axis is taken along the line of nodes <math>ON</math>, i.e. <math>\psi = 0</math>, the components of the angular velocity are simply</p>
+</div>
+<div data-bbox="274 551 860 571" data-label="Equation-Block">
+<math display="block">\Omega_1 = \dot{\theta}, \quad \Omega_2 = \dot{\phi} \sin \theta, \quad \Omega_3 = \dot{\phi} \cos \theta + \dot{\psi}. \quad (35.3)</math>
+</div>
+<div data-bbox="138 585 860 744" data-label="Text">
+<p>As a simple example of the use of the Eulerian angles, we shall use them to determine the free motion of a symmetrical top, already found in §33. We take the <math>Z</math>-axis of the fixed system of co-ordinates in the direction of the constant angular momentum <math>\mathbf{M}</math> of the top. The <math>x_3</math>-axis of the moving system is along the axis of the top; let the <math>x_1</math>-axis coincide with the line of nodes at the instant considered. Then the components of the vector <math>\mathbf{M}</math> are, by formulae (35.3), <math>M_1 = I_1 \Omega_1 = I_1 \dot{\theta}</math>, <math>M_2 = I_1 \Omega_2 = I_1 \dot{\phi} \sin \theta</math>, <math>M_3 = I_3 \Omega_3 = I_3 (\dot{\phi} \cos \theta + \dot{\psi})</math>. Since the <math>x_1</math>-axis is perpendicular to the <math>Z</math>-axis, we have <math>M_1 = 0</math>, <math>M_2 = M \sin \theta</math>, <math>M_3 = M \cos \theta</math>. Comparison gives</p>
+</div>
+<div data-bbox="257 755 860 775" data-label="Equation-Block">
+<math display="block">\dot{\theta} = 0, \quad I_1 \dot{\phi} = M, \quad I_3 (\dot{\phi} \cos \theta + \dot{\psi}) = M \cos \theta. \quad (35.4)</math>
+</div>
+<div data-bbox="136 788 858 876" data-label="Text">
+<p>The first of these equations gives <math>\theta = \text{constant}</math>, i.e. the angle between the axis of the top and the direction of <math>\mathbf{M}</math> is constant. The second equation gives the angular velocity of precession <math>\dot{\phi} = M/I_1</math>, in agreement with (33.5). Finally, the third equation gives the angular velocity with which the top rotates about its own axis: <math>\Omega_3 = (M/I_3) \cos \theta</math>.</p>
+</div>

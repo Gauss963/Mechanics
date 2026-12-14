@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\draw[guide](0,4.46)ellipse(2.64 and .94);
+\draw[Guide](-2.64,4.46)--(0,0)--(2.64,4.46)node[right]{$\Omega_{\rm nu}$};
+\draw[alt](0,0)--(0,6.04)node[right]{$\Omega_{\rm pr}$};
+\begin{scope}[rotate=-31]
+\draw[guide](0,3.03)ellipse(.87 and .29) (0,0)--(0,5.18);
+\draw[Guide](-.87,3.03)--(0,0)--(.87,3.03);
+\begin{scope}[rotate=-12]
+\draw[track,fill=BodyBlue!11](0,0)..controls(-.71,2.04)and(-.44,2.45)..(0,2.45)..controls(.52,2.45)and(.58,1.82)..cycle;
+\end{scope}\end{scope}
+\draw[ang](74:1.61)arc(74:59:1.61);
+\node[AngleInk]at(68:1.94){$\alpha$};
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](0,-2.7)--(0,2.92)node[right]{$y$};
+\draw[axisline](-.7,0)--(5.5,0)node[right]{$x$};
+\node[above left]at(0,0){$O$};
+\draw[track,domain=-2.65:2.65,samples=91,smooth,variable=\t]plot({1.5+1.2*sqrt(1+\t*\t/.81)},\t);
+\draw[guide](2.7,0)--(2.7,-.92);
+\draw[dim](0,-.7)--node[fill=white]{$a(1+e)$}(2.7,-.7);
+\end{tikzpicture}

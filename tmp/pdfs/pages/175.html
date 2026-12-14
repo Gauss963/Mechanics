@@ -1,0 +1,48 @@
+<div data-bbox="142 61 181 78" data-label="Page-Header">146</div>
+<div data-bbox="386 61 617 80" data-label="Page-Header">The Canonical Equations</div>
+<div data-bbox="822 61 862 80" data-label="Page-Header">§46</div>
+<div data-bbox="140 96 862 133" data-label="Text">
+<p>variables at time <math>t</math>, and <math>q_{t+\tau}, p_{t+\tau}</math> their values at another time <math>t+\tau</math>. The latter are some functions of the former (and involve <math>\tau</math> as a parameter):</p>
+</div>
+<div data-bbox="289 134 700 153" data-label="Equation-Block">
+<math display="block">q_{t+\tau} = q(q_t, p_t, t, \tau), \quad p_{t+\tau} = p(q_t, p_t, t, \tau).</math>
+</div>
+<div data-bbox="138 150 862 273" data-label="Text">
+<p>If these formulae are regarded as a transformation from the variables <math>q_t, p_t</math> to <math>q_{t+\tau}, p_{t+\tau}</math>, then this transformation is canonical. This is evident from the expression <math>dS = \sum (p_{t+\tau} dq_{t+\tau} - p_t dq_t) - (H_{t+\tau} - H_t) dt</math> for the differential of the action <math>S(q_{t+\tau}, q_t, t, \tau)</math>, taken along the true path, passing through the points <math>q_t</math> and <math>q_{t+\tau}</math> at times <math>t</math> and <math>t+\tau</math> for a given <math>\tau</math> (cf. (43.7)). A comparison of this formula with (45.6) shows that <math>-S</math> is the generating function of the transformation.</p>
+</div>
+<div data-bbox="140 282 403 301" data-label="Section-Header">
+<h4>§46. Liouville's theorem</h4>
+</div>
+<div data-bbox="136 304 860 409" data-label="Text">
+<p>For the geometrical interpretation of mechanical phenomena, use is often made of <i>phase space</i>. This is a space of <math>2s</math> dimensions, whose co-ordinate axes correspond to the <math>s</math> generalised co-ordinates and <math>s</math> momenta of the system concerned. Each point in phase space corresponds to a definite state of the system. When the system moves, the point representing it describes a curve called the <i>phase path</i>.</p>
+</div>
+<div data-bbox="135 408 860 532" data-label="Text">
+<p>The product of differentials <math>d\Gamma = dq_1 \dots dq_s dp_1 \dots dp_s</math> may be regarded as an element of volume in phase space. Let us now consider the integral <math>\int d\Gamma</math> taken over some region of phase space, and representing the volume of that region. We shall show that this integral is invariant with respect to canonical transformations; that is, if the variables <math>p, q</math> are replaced by <math>P, Q</math> by a canonical transformation, then the volumes of the corresponding regions of the spaces of <math>p, q</math> and <math>P, Q</math> are equal:</p>
+</div>
+<div data-bbox="221 535 859 563" data-label="Equation-Block">
+<math display="block">\int \dots \int dq_1 \dots dq_s dp_1 \dots dp_s = \int \dots \int dQ_1 \dots dQ_s dP_1 \dots dP_s. \quad (46.1)</math>
+</div>
+<div data-bbox="134 565 859 603" data-label="Text">
+<p>The transformation of variables in a multiple integral is effected by the formula <math>\int \dots \int dQ_1 \dots dQ_s dP_1 \dots dP_s = \int \dots \int D dq_1 \dots dq_s dp_1 \dots dp_s</math>,</p>
+</div>
+<div data-bbox="134 605 197 622" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="347 620 859 662" data-label="Equation-Block">
+<math display="block">D = \frac{\partial(Q_1, \dots, Q_s, P_1, \dots, P_s)}{\partial(q_1, \dots, q_s, p_1, \dots, p_s)} \quad (46.2)</math>
+</div>
+<div data-bbox="134 672 859 708" data-label="Text">
+<p>is the Jacobian of the transformation. The proof of (46.1) therefore amounts to proving that the Jacobian of every canonical transformation is unity:</p>
+</div>
+<div data-bbox="454 711 859 730" data-label="Equation-Block">
+<math display="block">D = 1. \quad (46.3)</math>
+</div>
+<div data-bbox="134 732 859 788" data-label="Text">
+<p>We shall use a well-known property of Jacobians whereby they can be treated somewhat like fractions. "Dividing numerator and denominator" by <math>\partial(q_1, \dots, q_s, P_1, \dots, P_s)</math>, we obtain</p>
+</div>
+<div data-bbox="228 791 750 834" data-label="Equation-Block">
+<math display="block">D = \frac{\partial(Q_1, \dots, Q_s, P_1, \dots, P_s)}{\partial(q_1, \dots, q_s, P_1, \dots, P_s)} / \frac{\partial(q_1, \dots, q_s, p_1, \dots, p_s)}{\partial(q_1, \dots, q_s, P_1, \dots, P_s)}.</math>
+</div>
+<div data-bbox="134 837 858 874" data-label="Text">
+<p>Another property of Jacobians is that, when the same quantities appear in both the partial differentials, the Jacobian reduces to one in fewer variables,</p>
+</div>

@@ -1,0 +1,62 @@
+<div data-bbox="139 60 168 77" data-label="Page-Header">80</div>
+<div data-bbox="411 60 584 78" data-label="Page-Header">Small Oscillations</div>
+<div data-bbox="819 60 859 79" data-label="Page-Header">§27</div>
+<div data-bbox="434 95 546 109" data-label="Section-Header">PROBLEM</div>
+<div data-bbox="137 116 859 145" data-label="Text">
+<p>Determine the forced oscillations due to an external force <math>f = f_0 \exp(\alpha t) \cos \gamma t</math> in the presence of friction.</p>
+</div>
+<div data-bbox="156 154 580 170" data-label="Text">
+<p>SOLUTION. We solve the complex equation of motion</p>
+</div>
+<div data-bbox="355 177 640 193" data-label="Equation-Block">
+<math display="block">\ddot{x} + 2\lambda\dot{x} + \omega_0^2 x = (f_0/m) \exp(\alpha t + i\gamma t)</math>
+</div>
+<div data-bbox="137 200 743 217" data-label="Text">
+<p>and then take the real part. The result is a forced oscillation of the form</p>
+</div>
+<div data-bbox="389 217 592 232" data-label="Equation-Block">
+<math display="block">x = b \exp(\alpha t) \cos(\gamma t + \delta),</math>
+</div>
+<div data-bbox="137 233 189 247" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="358 245 754 280" data-label="Equation-Block">
+<math display="block">b = f_0/m \sqrt{[(\omega_0^2 + \alpha^2 - \gamma^2 + 2\alpha\lambda)^2 + 4\gamma^2(\alpha + \lambda)^2]},</math>
+<math display="block">\tan \delta = -2\gamma(\alpha + \lambda)/(\omega_0^2 - \gamma^2 + \alpha^2 + 2\alpha\lambda).</math>
+</div>
+<div data-bbox="139 312 429 331" data-label="Section-Header">
+<h3>§27. Parametric resonance</h3>
+</div>
+<div data-bbox="137 334 859 370" data-label="Text">
+<p>There exist oscillatory systems which are not closed, but in which the external action amounts only to a time variation of the parameters.†</p>
+</div>
+<div data-bbox="137 369 859 421" data-label="Text">
+<p>The parameters of a one-dimensional system are the coefficients <math>m</math> and <math>k</math> in the Lagrangian (21.3). If these are functions of time, the equation of motion is</p>
+</div>
+<div data-bbox="412 433 860 471" data-label="Equation-Block">
+<math display="block">\frac{d}{dt}(m\dot{x}) + kx = 0. \quad (27.1)</math>
+</div>
+<div data-bbox="137 484 859 520" data-label="Text">
+<p>We introduce instead of <math>t</math> a new independent variable <math>\tau</math> such that <math>d\tau = dt/m(t)</math>; this reduces the equation to</p>
+</div>
+<div data-bbox="404 529 589 547" data-label="Equation-Block">
+<math display="block">d^2x/d\tau^2 + mkx = 0.</math>
+</div>
+<div data-bbox="137 559 859 593" data-label="Text">
+<p>There is therefore no loss of generality in considering an equation of motion of the form</p>
+</div>
+<div data-bbox="399 603 860 622" data-label="Equation-Block">
+<math display="block">d^2x/dt^2 + \omega^2(t)x = 0 \quad (27.2)</math>
+</div>
+<div data-bbox="137 633 500 651" data-label="Text">
+<p>obtained from (27.1) if <math>m = \text{constant}</math>.</p>
+</div>
+<div data-bbox="135 650 859 791" data-label="Text">
+<p>The form of the function <math>\omega(t)</math> is given by the conditions of the problem. Let us assume that this function is periodic with some frequency <math>\gamma</math> and period <math>T = 2\pi/\gamma</math>. This means that <math>\omega(t+T) = \omega(t)</math>, and so the equation (27.2) is invariant under the transformation <math>t \rightarrow t+T</math>. Hence, if <math>x(t)</math> is a solution of the equation, so is <math>x(t+T)</math>. That is, if <math>x_1(t)</math> and <math>x_2(t)</math> are two independent integrals of equation (27.2), they must be transformed into linear combinations of themselves when <math>t</math> is replaced by <math>t+T</math>. It is possible† to choose <math>x_1</math> and <math>x_2</math> in such a way that, when <math>t \rightarrow t+T</math>, they are simply multiplied by</p>
+</div>
+<div data-bbox="135 810 859 838" data-label="Footnote">
+<p>† A simple example is that of a pendulum whose point of support executes a given periodic motion in a vertical direction (see Problem 3).</p>
+</div>
+<div data-bbox="135 836 859 878" data-label="Footnote">
+<p>† This choice is equivalent to reducing to diagonal form the matrix of the linear transformation of <math>x_1(t)</math> and <math>x_2(t)</math>, which involves the solution of the corresponding quadratic secular equation. We shall suppose here that the roots of this equation do not coincide.</p>
+</div>

@@ -1,0 +1,48 @@
+<div data-bbox="139 60 167 76" data-label="Page-Header">56</div>
+<div data-bbox="371 60 628 76" data-label="Page-Header">Collisions Between Particles</div>
+<div data-bbox="821 60 860 78" data-label="Page-Header">§20</div>
+<div data-bbox="137 95 860 184" data-label="Text">
+<p>Finally, we change the integration over <math>x</math> to one over <math>r</math>. Since, for a straight path, <math>r^2 = x^2 + \rho^2</math>, when <math>x</math> varies from <math>-\infty</math> to <math>+\infty</math>, <math>r</math> varies from <math>\infty</math> to <math>\rho</math> and back. The integral over <math>x</math> therefore becomes twice the integral over <math>r</math> from <math>\rho</math> to <math>\infty</math>, and <math>dx = r \, dr/\sqrt{(r^2 - \rho^2)}</math>. The angle of scattering <math>\theta_1</math> is thus given by <math>\dagger</math></p>
+</div>
+<div data-bbox="348 196 860 253" data-label="Equation-Block">
+<math display="block">\theta_1 = -\frac{2\rho}{m_1 v_\infty^2} \int_{\rho}^{\infty} \frac{dU}{dr} \frac{dr}{\sqrt{(r^2 - \rho^2)}}, \quad (20.3)</math>
+</div>
+<div data-bbox="137 268 860 322" data-label="Text">
+<p>and this is the form of the function <math>\theta_1(\rho)</math> for small deflections. The effective cross-section for scattering (in the <math>L</math> system) is obtained from (18.8) with <math>\theta_1</math> instead of <math>\chi</math>, where <math>\sin \theta_1</math> may now be replaced by <math>\theta_1</math>:</p>
+</div>
+<div data-bbox="387 327 859 366" data-label="Equation-Block">
+<math display="block">d\sigma = \left| \frac{d\rho}{d\theta_1} \right| \frac{\rho(\theta_1)}{\theta_1} do_1. \quad (20.4)</math>
+</div>
+<div data-bbox="435 399 558 414" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="154 422 528 437" data-label="Text">
+<p><b>PROBLEM 1.</b> Derive formula (20.3) from (18.4).</p>
+</div>
+<div data-bbox="154 443 785 460" data-label="Text">
+<p><b>SOLUTION.</b> In order to avoid spurious divergences, we write (18.4) in the form</p>
+</div>
+<div data-bbox="327 468 655 519" data-label="Equation-Block">
+<math display="block">\phi_0 = -\frac{\partial}{\partial \rho} \int_{r_{\min}}^R \sqrt{\left[ 1 - \frac{\rho^2}{r^2} - \frac{2U}{mv_\infty^2} \right]} dr,</math>
+</div>
+<div data-bbox="135 527 856 570" data-label="Text">
+<p>and take as the upper limit some large finite quantity <math>R</math>, afterwards taking the value as <math>R \rightarrow \infty</math>. Since <math>U</math> is small, we expand the square root in powers of <math>U</math>, and approximately replace <math>r_{\min}</math> by <math>\rho</math>:</p>
+</div>
+<div data-bbox="301 577 698 625" data-label="Equation-Block">
+<math display="block">\phi_0 = \int_{\rho}^R \frac{\rho \, dr}{r^2 \sqrt{(1 - \rho^2/r^2)}} + \frac{\partial}{\partial \rho} \int_{\rho}^{\infty} \frac{U(r) \, dr}{mv_\infty^2 \sqrt{(1 - \rho^2/r^2)}}.</math>
+</div>
+<div data-bbox="135 640 838 656" data-label="Text">
+<p>The first integral tends to <math>\frac{1}{2}\pi</math> as <math>R \rightarrow \infty</math>. The second integral is integrated by parts, giving</p>
+</div>
+<div data-bbox="351 665 703 767" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp;= \pi - 2\phi_0 = 2 \frac{\partial}{\partial \rho} \int_{\rho}^{\infty} \frac{\sqrt{(r^2 - \rho^2)}}{mv_\infty^2} \frac{dU}{dr} dr \\ &amp;= - \frac{2\rho}{mv_\infty^2} \int_{\rho}^{\infty} \frac{dU}{dr} \frac{dr}{\sqrt{(r^2 - \rho^2)}}. \end{aligned}</math>
+</div>
+<div data-bbox="135 772 358 788" data-label="Text">
+<p>This is equivalent to (20.3).</p>
+</div>
+<div data-bbox="135 794 855 824" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the effective cross-section for small-angle scattering in a field <math>U = \alpha/r^n</math> (<math>n &gt; 0</math>).</p>
+</div>
+<div data-bbox="135 835 855 878" data-label="Footnote">
+<p><math>\dagger</math> If the above derivation is applied in the <math>C</math> system, the expression obtained for <math>\chi</math> is the same with <math>m</math> in place of <math>m_1</math>, in accordance with the fact that the small angles <math>\theta_1</math> and <math>\chi</math> are related by (see (17.4)) <math>\theta_1 = m_2\chi/(m_1 + m_2)</math>.</p>
+</div>

@@ -1,0 +1,844 @@
+% Source PDF 160
+\chapter{The Canonical Equations}
+\origpage{131}%
+\section{Hamilton's equations}
+
+THE formulation of the laws of mechanics in terms of the Lagrangian, and of Lagrange's equations derived from it, presupposes that the mechanical state of a system is described by specifying its generalised co-ordinates and velocities. This is not the only possible mode of description, however. A number of advantages, especially in the study of certain general problems of mechanics, attach to a description in terms of the generalised co-ordinates and momenta of the system. The question therefore arises of the form of the equations of motion corresponding to that formulation of mechanics.
+
+The passage from one set of independent variables to another can be effected by means of what is called in mathematics \emph{Legendre's transformation}. In the present case this transformation is as follows. The total differential of the Lagrangian as a function of co-ordinates and velocities is
+\[\dd L = \sum_i \frac{\partial L}{\partial q_i} \dd q_i + \sum_i \frac{\partial L}{\partial \dot{q}_i} \dd \dot{q}_i.\]
+This expression may be written
+\[\dd L = \sum \dot{p}_i \dd q_i + \sum p_i \dd \dot{q}_i,\tag{40.1}\]
+since the derivatives $\partial L / \partial \dot{q}_i$ are, by definition, the generalised momenta, and $\partial L / \partial q_i = \dot{p}_i$ by Lagrange's equations. Writing the second term in (40.1) as $\sum p_i \dd \dot{q}_i = \dd (\sum p_i \dot{q}_i) - \sum \dot{q}_i \dd p_i$, taking the differential $\dd (\sum p_i \dot{q}_i)$ to the left-hand side, and reversing the signs, we obtain from (40.1)
+\[\dd (\sum p_i \dot{q}_i - L) = - \sum \dot{p}_i \dd q_i + \sum \dot{q}_i \dd p_i.\]
+The argument of the differential is the energy of the system (cf.~\S{}6); expressed in terms of co-ordinates and momenta, it is called the \emph{Hamilton's function} or \emph{Hamiltonian} of the system:
+\[H(p, q, t) = \sum_i p_i \dot{q}_i - L.\tag{40.2}\]
+\emph{Here}
+\emph{Elsewhere}
+
+
+
+
+Principle of least action
+Hamilton's principle
+
+
+Maupertuis' principle
+{ Principle of least action
+
+
+Action
+Maupertuis' principle
+
+
+Abbreviated action
+Hamilton's principal function
+
+
+---\emph{Translators.}
+Action\fn{The reader may find useful the following table showing certain differences between the nomenclature used in this book and that which is generally used in the English literature.}
+
+% Source PDF 161
+\origpage{132}%
+From the equation in differentials
+\[\dd H = -\sum \dot{p}_i \dd q_i + \sum \dot{q}_i \dd p_i,\tag{40.3}\]
+in which the independent variables are the co-ordinates and momenta, we have the equations
+\[\dot{q}_i = cH_i cp_i, \quad \dot{p}_i = -\partial H / \partial q_i.\tag{40.4}\]
+These are the required equations of motion in the variables $p$ and $q$, and are called \emph{Hamilton's equations}. They form a set of $2s$ first-order differential equations for the $2s$ unknown functions $p_i(t)$ and $q_i(t)$, replacing the $s$ second-order equations in the Lagrangian treatment. Because of their simplicity and symmetry of form, they are also called \emph{canonical equations}.
+
+The total time derivative of the Hamiltonian is
+\[\frac{\dd H}{\dd t} = \frac{\partial H}{\partial t} + \sum \frac{\partial H}{\partial q_i} \dot{q}_i + \sum \frac{\partial H}{\partial p_i} \dot{p}_i.\]
+Substitution of $\dot{q}_i$ and $\dot{p}_i$ from equations (40.4) shows that the last two terms cancel, and so
+\[\dd H/\dd t = cH/\partial t.\tag{40.5}\]
+In particular, if the Hamiltonian does not depend explicitly on time, then $\dd H/\dd t = 0$, and we have the law of conservation of energy.
+
+As well as the dynamical variables $q$, $\dot{q}$ or $q$, $p$, the Lagrangian and the Hamiltonian involve various parameters which relate to the properties of the mechanical system itself, or to the external forces on it. Let $\lambda$ be one such parameter. Regarding it as a variable, we have instead of (40.1)
+\[\dd L = \sum \dot{p}_i \dd q_i + \sum p_i \dd \dot{q}_i + (cL/\partial \lambda) \dd \lambda,\]
+and (40.3) becomes
+\[\dd H = -\sum \dot{p}_i \dd q_i + \sum \dot{q}_i \dd p_i - (cL/\partial \lambda) \dd \lambda.\]
+Hence
+\[(cH_i c\lambda)_{p,q} = -(cL/\partial \lambda)_{\dot{q},q},\tag{40.6}\]
+which relates the derivatives of the Lagrangian and the Hamiltonian with respect to the parameter $\lambda$. The suffixes to the derivatives show the quantities which are to be kept constant in the differentiation.
+
+This result can be put in another way. Let the Lagrangian be of the form $L = L_0 + L'$, where $L'$ is a small correction to the function $L_0$. Then the corresponding addition $H'$ in the Hamiltonian $H = H_0 + H'$ is related to $L'$ by
+\[(H')_{p,q} = -(L')_{\dot{q},q}.\tag{40.7}\]
+It may be noticed that, in transforming (40.1) into (40.3), we did not include a term in $\dd t$ to take account of a possible explicit time-dependence
+% Source PDF 162
+\origpage{133}%
+of the Lagrangian, since the time would there be only a parameter which would not be involved in the transformation. Analogously to formula (40.6), the partial time derivatives of $L$ and $H$ are related by
+\[(\partial H / \partial t)_{p,q} = -(\partial L / \partial t)_{\dot{q},q}.\tag{40.8}\]
+\problems
+
+\problem Find the Hamiltonian for a single particle in Cartesian, cylindrical and spherical co-ordinates.
+
+\solution In Cartesian co-ordinates $x, y, z$,
+\[H = \frac{1}{2m} (p_x^2 + p_y^2 + p_z^2) + U(x, y, z);\]
+in cylindrical co-ordinates $r, \phi, z$,
+\[H = \frac{1}{2m} \left( p_r^2 + \frac{p_\phi^2}{r^2} + p_z^2 \right) + U(r, \phi, z);\]
+in spherical co-ordinates $r, \theta, \phi$,
+\[H = \frac{1}{2m} \left( p_r^2 + \frac{p_\phi^2}{r^2} + \frac{p_\theta^2}{r^2 \sin^2 \theta} \right) + U(r, \theta, \phi).\]
+\problem Find the Hamiltonian for a particle in a uniformly rotating frame of reference.
+
+\solution Expressing the velocity $\mathbf{v}$ in the energy (39.11) in terms of the momentum $\mathbf{p}$ by (39.10), we have $H = p^2/2m - \Omega \cdot \mathbf{r} \times \mathbf{p} + U$.
+
+\problem Find the Hamiltonian for a system comprising one particle of mass $M$ and $n$ particles each of mass $m$, excluding the motion of the centre of mass (see \S{}13, Problem).
+
+\solution The energy $E$ is obtained from the Lagrangian found in \S{}13, Problem, by changing the sign of $U$. The generalised momenta are
+\[\begin{aligned} \mathbf{p}_a &= \partial L / \partial \mathbf{v}_a \\ &= m \mathbf{v}_a - (m^2/\mu) \sum_a \mathbf{v}_c. \end{aligned}\]
+Hence
+\[\begin{aligned} \sum \mathbf{p}_a &= m \sum \mathbf{v}_a - (mm^2/\mu) \sum \mathbf{v}_a \\ &= (mM/\mu) \sum \mathbf{v}_a, \\ \mathbf{v}_a &= \mathbf{p}_a/m + (1/M) \sum \mathbf{p}_c. \end{aligned}\]
+Substitution in $E$ gives
+\[H = \frac{1}{2m} \sum_a \mathbf{p}_a^2 + \frac{1}{2M} \left( \sum_a \mathbf{p}_a \right)^2 + U.\]
+\section{The Routhian}
+
+In some cases it is convenient, in changing to new variables, to replace only some, and not all, of the generalised velocities by momenta. The transformation is entirely similar to that given in \S{}40.
+
+To simplify the formulae, let us at first suppose that there are only two co-ordinates $q$ and $\xi$, say, and transform from the variables $q, \xi, \dot{q}, \dot{\xi}$ to $q, \xi, p, \dot{\xi}$, where $p$ is the generalised momentum corresponding to the co-ordinate $q$.
+
+% Source PDF 163
+\origpage{134}%
+The differential of the Lagrangian $L(q, \xi, \dot{q}, \dot{\xi})$ is
+\[\begin{aligned} \dd L &= (\partial L/\partial q) \dd q + (\partial L/\partial \dot{q}) \dd \dot{q} + (\partial L/\partial \xi) \dd \xi + (\partial L/\partial \dot{\xi}) \dd \dot{\xi} \\ &= \dot{p} \dd q + p \dd \dot{q} + (\partial L/\partial \xi) \dd \xi + (\partial L/\partial \dot{\xi}) \dd \dot{\xi}, \end{aligned}\]
+whence
+\[\dd (L - p\dot{q}) = \dot{p} \dd q - \dot{q} \dd p + (\partial L/\partial \xi) \dd \xi + (\partial L/\partial \dot{\xi}) \dd \dot{\xi}.\]
+If we define the Routhian as
+\[R(q, p, \xi, \dot{\xi}) = p\dot{q} - L,\tag{41.1}\]
+in which the velocity $\dot{q}$ is expressed in terms of the momentum $p$ by means of the equation $p = \partial L/\partial \dot{q}$, then its differential is
+\[\dd R = -\dot{p} \dd q + \dot{q} \dd p - (\partial L/\partial \xi) \dd \xi - (\partial L/\partial \dot{\xi}) \dd \dot{\xi}.\tag{41.2}\]
+Hence
+\[\dot{q} = \partial R/\partial p, \quad \dot{p} = -\partial R/\partial q,\tag{41.3}\]
+\[\partial L/\partial \xi = -\partial R/\partial \xi, \quad \partial L/\partial \dot{\xi} = -\partial R/\partial \dot{\xi}.\tag{41.4}\]
+Substituting these equations in the Lagrangian for the co-ordinate $\xi$, we have
+\[\frac{\dd}{\dd t} \left( \frac{\partial R}{\partial \dot{\xi}} \right) = \frac{\partial R}{\partial \xi}.\tag{41.5}\]
+Thus the Routhian is a Hamiltonian with respect to the co-ordinate $q$ (equations (41.3)) and a Lagrangian with respect to the co-ordinate $\xi$ (equation (41.5)).
+
+According to the general definition the energy of the system is
+\[E = \dot{q} \partial L/\partial \dot{q} + \dot{\xi} \partial L/\partial \dot{\xi} - L = p\dot{q} + \dot{\xi} \partial L/\partial \dot{\xi} - L.\]
+In terms of the Routhian it is
+\[E = R - \dot{\xi} \partial R/\partial \xi,\tag{41.6}\]
+as we find by substituting (41.1) and (41.4).
+
+The generalisation of the above formulae to the case of several co-ordinates $q$ and $\xi$ is evident.
+
+The use of the Routhian may be convenient, in particular, when some of the co-ordinates are cyclic. If the co-ordinates $q$ are cyclic, they do not appear in the Lagrangian, nor therefore in the Routhian, so that the latter is a function of $p$, $\xi$ and $\dot{\xi}$. The momenta $p$ corresponding to cyclic co-ordinates are constant, as follows also from the second equation (41.3), which in this sense contains no new information. When the momenta $p$ are replaced by their given constant values, equations (41.5) $(d/\dd t) \partial R(p, \xi, \dot{\xi})/\partial \dot{\xi} = \partial R(p, \xi, \dot{\xi})/\partial \xi$ become equations containing only the co-ordinates $\xi$, so that the cyclic co-ordinates are entirely eliminated. If these equations are solved for the functions $\xi(t)$, substitution of the latter on the right-hand sides of the equations $\dot{q} = \partial R(p, \xi, \dot{\xi})/\partial p$ gives the functions $q(t)$ by direct integration.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the Routhian for a symmetrical top in an external field $U(\phi, \theta)$, eliminating the cyclic co-ordinate $\psi$ (where $\psi, \phi, \theta$ are Eulerian angles).
+
+% Source PDF 164
+\origpage{135}%
+\solution The Lagrangian is $L = \frac{1}{2}I'_1(\theta^2 + \phi^2 \sin^2\theta) + \frac{1}{2}I_3(\psi + \phi \cos\theta)^2 - U(\phi, \theta)$; see \S{}35, Problem 1. The Routhian is
+\[R = p_\psi \psi - L = \frac{p_\psi^2}{2I_3} - p_\psi \phi \cos\theta - \frac{1}{2}I'_1(\theta^2 + \phi^2 \sin^2\theta) + U(\phi, \theta);\]
+the first term is a constant and may be omitted.
+
+\section{Poisson brackets}
+
+Let $f(p, q, t)$ be some function of co-ordinates, momenta and time. Its total time derivative is
+\[\frac{\dd f}{\dd t} = \frac{\partial f}{\partial t} + \sum_k \left( \frac{\partial f}{\partial q_k} \dot{q}_k + \frac{\partial f}{\partial p_k} \dot{p}_k \right).\]
+Substitution of the values of $\dot{q}_k$ and $\dot{p}_k$ given by Hamilton's equations (40.4) leads to the expression
+\[\dd f/\dd t = \partial f / \partial t + [H, f],\tag{42.1}\]
+where
+\[[H, f] \equiv \sum_k \left( \frac{\partial H}{\partial p_k} \frac{\partial f}{\partial q_k} - \frac{\partial H}{\partial q_k} \frac{\partial f}{\partial p_k} \right).\tag{42.2}\]
+This expression is called the \emph{Poisson bracket} of the quantities $H$ and $f$.
+
+Those functions of the dynamical variables which remain constant during the motion of the system are, as we know, called \emph{integrals of the motion}. We see from (42.1) that the condition for the quantity $f$ to be an integral of the motion ($\dd f/\dd t = 0$) can be written
+\[\partial f / \partial t + [H, f] = 0.\tag{42.3}\]
+If the integral of the motion is not explicitly dependent on the time, then
+\[[H, f] = 0,\tag{42.4}\]
+i.e.~the Poisson bracket of the integral and the Hamiltonian must be zero.
+
+For any two quantities $f$ and $g$, the Poisson bracket is defined analogously to (42.2):
+\[[f, g] \equiv \sum_k \left( \frac{\partial f}{\partial p_k} \frac{\partial g}{\partial q_k} - \frac{\partial f}{\partial q_k} \frac{\partial g}{\partial p_k} \right).\tag{42.5}\]
+The Poisson bracket has the following properties, which are easily derived from its definition.
+
+If the two functions are interchanged, the bracket changes sign; if one of the functions is a constant $c$, the bracket is zero:
+\[[f, g] = -[g, f],\tag{42.6}\]
+\[[f, c] = 0.\tag{42.7}\]
+Also
+\[[f_1 + f_2, g] = [f_1, g] + [f_2, g],\tag{42.8}\]
+\[[f_1 f_2, g] = f_1 [f_2, g] + f_2 [f_1, g].\tag{42.9}\]
+Taking the partial derivative of (42.5) with respect to time, we obtain
+\[\frac{\partial}{\partial t} [f, g] = \left[ \frac{\partial f}{\partial t}, g \right] + \left[ f, \frac{\partial g}{\partial t} \right].\tag{42.10}\]
+% Source PDF 165
+\origpage{136}%
+If one of the functions $f$ and $g$ is one of the momenta or co-ordinates, the Poisson bracket reduces to a partial derivative:
+\[[f, q_k] = \partial f / \partial p_k,\tag{42.11}\]
+\[[f, p_k] = - \partial f / \partial q_k.\tag{42.12}\]
+Formula (42.11), for example, may be obtained by putting $g = q_k$ in (42.5); the sum reduces to a single term, since $\partial q_k / \partial q_l = \delta_{kl}$ and $\partial q_k / \partial p_l = 0$. Putting in (42.11) and (42.12) the function $f$ equal to $q_i$ and $p_i$ we have, in particular,
+\[[q_i, q_k] = 0, \quad [p_i, p_k] = 0, \quad [p_i, q_k] = \delta_{ik}.\tag{42.13}\]
+The relation
+\[[f, [g, h]] + [g, [h, f]] + [h, [f, g]] = 0,\tag{42.14}\]
+known as \emph{Jacobi's identity}, holds between the Poisson brackets formed from three functions $f$, $g$ and $h$. To prove it, we first note the following result. According to the definition (42.5), the Poisson bracket $[f, g]$ is a bilinear homogeneous function of the first derivatives of $f$ and $g$. Hence the bracket $[h, [f, g]]$, for example, is a linear homogeneous function of the second derivatives of $f$ and $g$. The left-hand side of equation (42.14) is therefore a linear homogeneous function of the second derivatives of all three functions $f$, $g$ and $h$. Let us collect the terms involving the second derivatives of $f$. The first bracket contains no such terms, since it involves only the first derivatives of $f$. The sum of the second and third brackets may be symbolically written in terms of the linear differential operators $D_1$ and $D_2$, defined by $D_1(\phi) = [g, \phi]$, $D_2(\phi) = [h, \phi]$. Then
+\[\begin{aligned} [g, [h, f]] + [h, [f, g]] &= [g, [h, f]] - [h, [g, f]] \\ &= D_1[D_2(f)] - D_2[D_1(f)] \\ &= (D_1 D_2 - D_2 D_1) f. \end{aligned}\]
+It is easy to see that this combination of linear differential operators cannot involve the second derivatives of $f$. The general form of the linear differential operators is
+\[D_1 = \sum_k \xi_k \frac{\partial}{\partial x_k}, \quad D_2 = \sum_k \eta_k \frac{\partial}{\partial x_k},\]
+where $\xi_k$ and $\eta_k$ are arbitrary functions of the variables $x_1, x_2, \dots$. Then
+\[\begin{aligned} D_1 D_2 &= \sum_{k,l} \xi_k \eta_l \frac{\partial^2}{\partial x_k \partial x_l} + \sum_{k,l} \xi_k \frac{\partial \eta_l}{\partial x_k} \frac{\partial}{\partial x_l} \\ D_2 D_1 &= \sum_{k,l} \eta_k \xi_l \frac{\partial^2}{\partial x_k \partial x_l} + \sum_{k,l} \eta_k \frac{\partial \xi_l}{\partial x_k} \frac{\partial}{\partial x_l}, \end{aligned}\]
+and the difference of these,
+% Source PDF 166
+\origpage{137}%
+\[D_1 D_2 - D_2 D_1 = \sum_{k,l} \left( \xi_k \frac{\partial \eta_l}{\partial x_k} - \eta_k \frac{\partial \xi_l}{\partial x_k} \right) \frac{\partial}{\partial x_l},\]
+is again an operator involving only single differentiations. Thus the terms in the second derivatives of $f$ on the left-hand side of equation (42.14) cancel and, since the same is of course true of $g$ and $h$, the whole expression is identically zero.
+
+An important property of the Poisson bracket is that, if $f$ and $g$ are two integrals of the motion, their Poisson bracket is likewise an integral of the motion:
+\[[f, g] = \text{constant.}\tag{42.15}\]
+This is \emph{Poisson's theorem}. The proof is very simple if $f$ and $g$ do not depend explicitly on the time. Putting $h = H$ in Jacobi's identity, we obtain
+\[[H, [f, g]] + [f, [g, H]] + [g, [H, f]] = 0.\]
+Hence, if $[H, g] = 0$ and $[H, f] = 0$, then $[H, [f, g]] = 0$, which is the required result.
+
+If the integrals $f$ and $g$ of the motion are explicitly time-dependent, we put, from (42.1),
+\[\frac{\dd}{\dd t}[f, g] = \frac{\partial}{\partial t}[f, g] + [H, [f, g]].\]
+Using formula (42.10) and expressing the bracket $[H, [f, g]]$ in terms of two others by means of Jacobi's identity, we find
+\[\begin{aligned} \frac{\dd}{\dd t}[f, g] &= \left[ \frac{\partial f}{\partial t}, g \right] + \left[ f, \frac{\partial g}{\partial t} \right] - [f, [g, H]] - [g, [H, f]] \\ &= \left[ \frac{\partial f}{\partial t} + [H, f], g \right] + \left[ f, \frac{\partial g}{\partial t} + [H, g] \right] \\ &= \left[ \frac{\dd f}{\dd t}, g \right] + \left[ f, \frac{\dd g}{\dd t} \right], \end{aligned}\tag{42.16}\]
+which evidently proves Poisson's theorem.
+
+Of course, Poisson's theorem does not always supply further integrals of the motion, since there are only $2s - 1$ of these ($s$ being the number of degrees of freedom). In some cases the result is trivial, the Poisson bracket being a constant. In other cases the integral obtained is simply a function of the original integrals $f$ and $g$. If neither of these two possibilities occurs, however, then the Poisson bracket is a further integral of the motion.
+
+\problems
+
+\problem Determine the Poisson brackets formed from the Cartesian components of the momentum $\mathbf{p}$ and the angular momentum $\mathbf{M} = \mathbf{r} \times \mathbf{p}$ of a particle.
+
+\solution Formula (42.12) gives $[M_x, p_y] = -\partial M_x / \partial y = -\partial(yp_x - xp_y) / \partial y = -p_x$, and similarly $[M_x, p_x] = 0$, $[M_x, p_z] = p_y$. The remaining brackets are obtained by cyclically permuting the suffixes $x, y, z$.
+
+% Source PDF 167
+\origpage{138}%
+\problem Determine the Poisson brackets formed from the components of $\mathbf{M}$.
+
+\solution A direct calculation from formula (42.5) gives $[M_z, M_y] = -M_z$, $[M_y, M_z] = -M_z$, $[M_z, M_z] = -M_y$.
+
+Since the momenta and co-ordinates of different particles are mutually independent variables, it is easy to see that the formulae derived in Problems 1 and 2 are valid also for the total momentum and angular momentum of any system of particles.
+
+\problem Show that $[\phi, M_z] = 0$, where $\phi$ is any function, spherically symmetrical about the origin, of the co-ordinates and momentum of a particle.
+
+\solution Such a function $\phi$ can depend on the components of the vectors $\mathbf{r}$ and $\mathbf{p}$ only through the combinations $\mathbf{r}^2, \mathbf{p}^2, \mathbf{r} \cdot \mathbf{p}$. Hence
+\[\frac{\partial \phi}{\partial \mathbf{r}} = \frac{\partial \phi}{\partial (\mathbf{r}^2)} \cdot 2\mathbf{r} + \frac{\partial \phi}{\partial (\mathbf{p} \cdot \mathbf{r})} \cdot \mathbf{p},\]
+and similarly for $\partial \phi / \partial \mathbf{p}$. The required relation may be verified by direct calculation from formula (42.5), using these formulae for the partial derivatives.
+
+\problem Show that $[\mathbf{f}, M_z] = \mathbf{f} \times \mathbf{n}$, where $\mathbf{f}$ is a vector function of the co-ordinates and momentum of a particle, and $\mathbf{n}$ is a unit vector parallel to the $z$-axis.
+
+\solution An arbitrary vector $\mathbf{f}(\mathbf{r}, \mathbf{p})$ may be written as $\mathbf{f} = \mathbf{r}\phi_1 + \mathbf{p}\phi_2 + \mathbf{r} \times \mathbf{p}\phi_3$, where $\phi_1, \phi_2, \phi_3$ are scalar functions. The required relation may be verified by direct calculation from formulae (42.9), (42.11), (42.12) and the formula of Problem 3.
+
+\section{The action as a function of the co-ordinates}
+
+In formulating the principle of least action, we have considered the integral
+\[S = \int_{t_1}^{t_2} L \, \dd t,\tag{43.1}\]
+taken along a path between two given positions $q^{(1)}$ and $q^{(2)}$ which the system occupies at given instants $t_1$ and $t_2$. In varying the action, we compared the values of this integral for neighbouring paths with the same values of $q(t_1)$ and $q(t_2)$. Only one of these paths corresponds to the actual motion, namely the path for which the integral $S$ has its minimum value.
+
+Let us now consider another aspect of the concept of action, regarding $S$ as a quantity characterising the motion along the actual path, and compare the values of $S$ for paths having a common beginning at $q(t_1) = q^{(1)}$, but passing through different points at time $t_2$. In other words, we consider the action integral for the true path as a function of the co-ordinates at the upper limit of integration.
+
+The change in the action from one path to a neighbouring path is given (if there is one degree of freedom) by the expression (2.5):
+\[\delta S = \left[ \frac{\partial L}{\partial \dot{q}} \delta q \right]_{t_1}^{t_2} + \int_{t_1}^{t_2} \left( \frac{\partial L}{\partial q} - \frac{\dd}{\dd t} \frac{\partial L}{\partial \dot{q}} \right) \delta q \, \dd t.\]
+Since the paths of actual motion satisfy Lagrange's equations, the integral in $\delta S$ is zero. In the first term we put $\delta q(t_1) = 0$, and denote the value of
+% Source PDF 168
+\origpage{139}%
+$\delta q(t_2)$ by $\delta q$ simply. Replacing $\partial L/\partial \dot{q}$ by $p$, we have finally $\delta S = p \delta q$ or, in the general case of any number of degrees of freedom,
+\[\delta S = \sum_i p_i \delta q_i.\tag{43.2}\]
+From this relation it follows that the partial derivatives of the action with respect to the co-ordinates are equal to the corresponding momenta:
+\[\partial S/\partial q_i = p_i.\tag{43.3}\]
+The action may similarly be regarded as an explicit function of time, by considering paths starting at a given instant $t_1$ and at a given point $q^{(1)}$, and ending at a given point $q^{(2)}$ at various times $t_2 = t$. The partial derivative $\partial S/\partial t$ thus obtained may be found by an appropriate variation of the integral. It is simpler, however, to use formula (43.3), proceeding as follows.
+
+From the definition of the action, its total time derivative along the path is
+\[\dd S/\dd t = L.\tag{43.4}\]
+Next, regarding $S$ as a function of co-ordinates and time, in the sense described above, and using formula (43.3), we have
+\[\frac{\dd S}{\dd t} = \frac{\partial S}{\partial t} + \sum_i \frac{\partial S}{\partial q_i} \dot{q}_i = \frac{\partial S}{\partial t} + \sum_i p_i \dot{q}_i.\]
+A comparison gives $\partial S/\partial t = L - \sum p_i \dot{q}_i$ or
+\[\partial S/\partial t = -H.\tag{43.5}\]
+Formulae (43.3) and (43.5) may be represented by the expression
+\[\dd S = \sum_i p_i \dd q_i - H \dd t\tag{43.6}\]
+for the total differential of the action as a function of co-ordinates and time at the upper limit of integration in (43.1). Let us now suppose that the co-ordinates (and time) at the beginning of the motion, as well as at the end, are variable. It is evident that the corresponding change in $S$ will be given by the difference of the expressions (43.6) for the beginning and end of the path, i.e.
+\[\dd S = \sum p_i^{(2)} \dd q_i^{(2)} - H^{(2)} \dd t^{(2)} - \sum p_i^{(1)} \dd q_i^{(1)} + H^{(1)} \dd t^{(1)}.\tag{43.7}\]
+This relation shows that, whatever the external forces on the system during its motion, its final state cannot be an arbitrary function of its initial state; only those motions are possible for which the expression on the right-hand side of equation (43.7) is a perfect differential. Thus the existence of the principle of least action, quite apart from any particular form of the Lagrangian, imposes certain restrictions on the range of possible motions. In particular, it is possible to derive a number of general properties, independent of the external fields, for beams of particles diverging from given points in
+% Source PDF 169
+\origpage{140}%
+space. The study of these properties forms a part of the subject of \emph{geometrical optics}.\fn{See \emph{The Classical Theory of Fields}, Chapter 7, Pergamon Press, Oxford 1975.}
+
+It is of interest to note that Hamilton's equations can be formally derived from the condition of minimum action in the form
+\[S = \int \left( \sum_i p_i \dd q_i - H \dd t \right),\tag{43.8}\]
+which follows from (43.6), if the co-ordinates and momenta are varied independently. Again assuming for simplicity that there is only one co-ordinate and momentum, we write the variation of the action as
+\[\delta S = \int [\delta p \dd q + p \dd \delta q - (\partial H/\partial q)\delta q \dd t - (\partial H/\partial p)\delta p \dd t].\]
+An integration by parts in the second term gives
+\[\delta S = \int \delta p \{ \dd q - (\partial H/\partial p) \dd t \} + [p \delta q] - \int \delta q \{ \dd p + (\partial H/\partial q) \dd t \}.\]
+At the limits of integration we must put $\delta q = 0$, so that the integrated term is zero. The remaining expression can be zero only if the two integrands vanish separately, since the variations $\delta p$ and $\delta q$ are independent and arbitrary: $\dd q = (\partial H/\partial p) \dd t$, $\dd p = -(\partial H/\partial q) \dd t$, which, after division by $\dd t$, are Hamilton's equations.
+
+\section{Maupertuis' principle}
+
+The motion of a mechanical system is entirely determined by the principle of least action: by solving the equations of motion which follow from that principle, we can find both the form of the path and the position on the path as a function of time.
+
+If the problem is the more restricted one of determining only the path, without reference to time, a simplified form of the principle of least action may be used. We assume that the Lagrangian, and therefore the Hamiltonian, do not involve the time explicitly, so that the energy of the system is conserved: $H(p, q) = E = \text{constant}$. According to the principle of least action, the variation of the action, for given initial and final co-ordinates and times ($t_0$ and $t$, say), is zero. If, however, we allow a variation of the final time $t$, the initial and final co-ordinates remaining fixed, we have (cf.(43.7))
+\[\delta S = -H\delta t.\tag{44.1}\]
+We now compare, not all virtual motions of the system, but only those which satisfy the law of conservation of energy. For such paths we can replace $H$ in (44.1) by a constant $E$, which gives
+\[\delta S + E\delta t = 0.\tag{44.2}\]
+% Source PDF 170
+\origpage{141}%
+Writing the action in the form (43.8) and again replacing $H$ by $E$, we have
+\[S = \int \sum_i p_i \dd q_i - E(t - t_0).\tag{44.3}\]
+The first term in this expression,
+\[S_0 = \int \sum_i p_i \dd q_i,\tag{44.4}\]
+is sometimes called the \emph{abbreviated action}.
+
+Substituting (44.3) in (44.2), we find that
+\[\delta S_0 = 0.\tag{44.5}\]
+Thus the abbreviated action has a minimum with respect to all paths which satisfy the law of conservation of energy and pass through the final point at any instant. In order to use such a variational principle, the momenta (and so the whole integrand in (44.4)) must be expressed in terms of the co-ordinates $q$ and their differentials $\dd q$. To do this, we use the definition of momentum:
+\[p_i = \frac{\partial}{\partial \dot{q}_i} L\left(q, \frac{\dd q}{\dd t}\right)\tag{44.6}\]
+and the law of conservation of energy:
+\[E\left(q, \frac{\dd q}{\dd t}\right) = E.\tag{44.7}\]
+Expressing the differential $\dd t$ in terms of the co-ordinates $q$ and their differentials $\dd q$ by means of (44.7) and substituting in (44.6), we have the momenta in terms of $q$ and $\dd q$, with the energy $E$ as a parameter. The variational principle so obtained determines the path of the system, and is usually called \emph{Maupertuis' principle}, although its precise formulation is due to EULER and LAGRANGE.
+
+The above calculations may be carried out explicitly when the Lagrangian takes its usual form (5.5) as the difference of the kinetic and potential energies:
+\[L = \frac{1}{2} \sum_{i,k} a_{ik}(q) \dot{q}_i \dot{q}_k - U(q).\]
+The momenta are
+\[p_i = \partial L / \partial \dot{q}_i = \sum_k a_{ik}(q) \dot{q}_k,\]
+and the energy is
+\[E = \frac{1}{2} \sum_{i,k} a_{ik}(q) \dot{q}_i \dot{q}_k + U(q).\]
+The last equation gives
+\[\dd t = \sqrt{[\sum a_{ik} \dd q_i \dd q_k / 2(E - U)]};\tag{44.8}\]
+% Source PDF 171
+\origpage{142}%
+substituting this in
+\[\sum_i p_i \dd q_i = \sum_{i,k} a_{ik} \frac{\dd q_k}{\dd t} \dd q_i,\]
+we find the abbreviated action:
+\[S_0 = \int \sqrt{[2(E-U) \sum_{i,k} a_{ik} \dd q_i \dd q_k]}.\tag{44.9}\]
+In particular, for a single particle the kinetic energy is $T = \frac{1}{2} m(\dd l/\dd t)^2$, where $m$ is the mass of the particle and $\dd l$ an element of its path; the variational principle which determines the path is
+\[\delta \int \sqrt{[2m(E-U)]} \dd l = 0,\tag{44.10}\]
+where the integral is taken between two given points in space. This form is due to JACOBI.
+
+In free motion of the particle, $U = 0$, and (44.10) gives the trivial result $\delta \int \dd l = 0$, i.e.~the particle moves along the shortest path between the two given points, i.e.~in a straight line.
+
+Let us return now to the expression (44.3) for the action and vary it with respect to the parameter $E$. We have
+\[\delta S = \frac{\partial S_0}{\partial E} \delta E - (t-t_0) \delta E - E \delta t;\]
+substituting in (44.2), we obtain
+\[\partial S_0 / \partial E = t - t_0.\tag{44.11}\]
+When the abbreviated action has the form (44.9), this gives
+\[\int \sqrt{[\sum a_{ik} \dd q_i \dd q_k / 2(E-U)]} = t - t_0,\tag{44.12}\]
+which is just the integral of equation (44.8). Together with the equation of the path, it entirely determines the motion.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Derive the differential equation of the path from the variational principle (44.10).
+
+\solution Effecting the variation, we have
+\[\delta \int \sqrt{(E-U)} \dd l = - \int \left\{ \frac{\partial U}{\partial r} \cdot \frac{\delta r}{2\sqrt{(E-U)}} \dd l - \sqrt{(E-U)} \frac{\dd r}{\dd l} \cdot \dd \delta r \right\}.\]
+In the second term we have used the fact that $\dd l^2 = \dd r^2$ and therefore $\dd l \dd \delta l = \dd r \cdot \dd \delta r$. Integrating this term by parts and then equating to zero the coefficient of $\delta r$ in the integrand, we obtain the differential equation of the path:
+\[2\sqrt{(E-U)} \frac{\dd}{\dd l} \left[ \sqrt{(E-U)} \frac{\dd r}{\dd l} \right] = -\partial U / \partial r.\]
+
+% Source PDF 172
+\origpage{143}%
+Expanding the derivative on the left-hand side and putting the force $\mathbf{F} = -\partial U / \partial \mathbf{r}$ gives
+\[\dd ^2\mathbf{r}/\dd t^2 = [\mathbf{F} - (\mathbf{F} \cdot \mathbf{t})\mathbf{t}]/2(E - U),\]
+where $\mathbf{t} = \dd \mathbf{r}/\dd t$ is a unit vector tangential to the path. The difference $\mathbf{F} - (\mathbf{F} \cdot \mathbf{t})\mathbf{t}$ is the component $\mathbf{F}_n$ of the force normal to the path. The derivative $\dd ^2\mathbf{r}/\dd t^2 = \dd \mathbf{t}/\dd t$ is known from differential geometry to be $\mathbf{n}/R$, where $R$ is the radius of curvature of the path and $\mathbf{n}$ the unit vector along the principal normal. Replacing $E - U$ by $\frac{1}{2}mv^2$, we have $(mv^2/R)\mathbf{n} = \mathbf{F}_n$, in agreement with the familiar expression for the normal acceleration in motion in a curved path.
+
+\section{Canonical transformations}
+
+The choice of the generalised co-ordinates $q$ is subject to no restriction; they may be any $s$ quantities which uniquely define the position of the system in space. The formal appearance of Lagrange's equations (2.6) does not depend on this choice, and in that sense the equations may be said to be invariant with respect to a transformation from the co-ordinates $q_1, q_2, \dots$ to any other independent quantities $Q_1, Q_2, \dots$. The new co-ordinates $Q$ are functions of $q$, and we shall assume that they may explicitly depend on the time, i.e.~that the transformation is of the form
+\[Q_t = Q_t(q, t)\tag{45.1}\]
+(sometimes called a \emph{point transformation}).
+
+Since Lagrange's equations are unchanged by the transformation (45.1), Hamilton's equations (40.4) are also unchanged. The latter equations, however, in fact allow a much wider range of transformations. This is, of course, because in the Hamiltonian treatment the momenta $p$ are variables independent of and on an equal footing with the co-ordinates $q$. Hence the transformation may be extended to include all the $2s$ independent variables $p$ and $q$:
+\[Q_t = Q_t(p, q, t), \quad P_t = P_t(p, q, t).\tag{45.2}\]
+This enlargement of the class of possible transformations is one of the important advantages of the Hamiltonian treatment.
+
+The equations of motion do not, however, retain their canonical form under all transformations of the form (45.2). Let us derive the conditions which must be satisfied if the equations of motion in the new variables $P, Q$ are to be of the form
+\[Q_t = \partial H' / \partial P_t, \quad P_t = -\partial H' / \partial Q_t\tag{45.3}\]
+with some Hamiltonian $H'(P, Q)$. Among these transformations, there is a particularly important class called \emph{canonical transformations}.
+
+The formulae for canonical transformations can be obtained as follows. It has been shown at the end of \S{}43 that Hamilton's equations can be derived from the principle of least action in the form
+\[\delta \int \left( \sum_i p_i \dd q_i - H \dd t \right) = 0,\tag{45.4}\]
+% Source PDF 173
+\origpage{144}%
+in which the variation is applied to all the co-ordinates and momenta independently. If the new variables $P$ and $Q$ also satisfy Hamilton's equations, the principle of least action
+\[\delta \int \left( \sum_i P_i \dd Q_i - H' \dd t \right) = 0\tag{45.5}\]
+must hold. The two forms (45.4) and (45.5) are certainly equivalent if their integrands are the same apart from the total differential of some function $F$ of co-ordinates, momenta and time. The difference between the two integrals is then a constant, namely the difference of the values of $F$ at the limits of integration, which does not affect the variation. Thus we will take
+\[\sum p_i \dd q_i - H \dd t = \sum P_i \dd Q_i - H' \dd t + \dd F.\]
+Transformations which satisfy this condition are said to be canonical. \fn{The canonical form of the equations of motion is preserved not only by the canonical transformations but also by transformations in which the integrands in (45.4) and (45.5) differ by a constant factor. An example is the transformation $P_i = ap_i$, $Q_i = q_i$, $H' = aH$, with any constant $a$.} Each canonical transformation is characterised by a particular function $F$, called the \emph{generating function} of the transformation.
+
+Writing this relation as
+\[\dd F = \sum p_i \dd q_i - \sum P_i \dd Q_i + (H' - H) \dd t,\tag{45.6}\]
+we see that
+\[p_i = \partial F / \partial q_i, \quad P_i = - \partial F / \partial Q_i, \quad H' = H + \partial F / \partial t;\tag{45.7}\]
+here it is assumed that the generating function is given as a function of the old and new co-ordinates and the time: $F = F(q, Q, t)$. When $F$ is known, formulae (45.7) give the relation between $p, q$ and $P, Q$ as well as the new Hamiltonian.
+
+It may be convenient to express the generating function not in terms of the variables $q$ and $Q$ but in terms of the old co-ordinates $q$ and the new momenta $P$. To derive the formulae for canonical transformations in this case, we must effect the appropriate Legendre's transformation in (45.6), rewriting it as
+\[\dd (F + \sum P_i Q_i) = \sum p_i \dd q_i + \sum Q_i \dd P_i + (H' - H) \dd t.\]
+The argument of the differential on the left-hand side, expressed in terms of the variables $q$ and $P$, is a new generating function $\Phi(q, P, t)$, say. Then \fn{If the generating function is $\Phi = \sum f_i(q, t)P_i$, where the $f_i$ are arbitrary functions, we obtain a transformation in which the new co-ordinates are $Q_i = f_i(q, t)$, i.e.~are expressed in terms of the old co-ordinates only (and not the momenta). This is a point transformation, and is of course a particular canonical transformation.}
+\[p_i = \partial \Phi / \partial q_i, \quad Q_i = \partial \Phi / \partial P_i, \quad H' = H + \partial \Phi / \partial t.\tag{45.8}\]
+We can similarly obtain the formulae for canonical transformations involving generating functions which depend on the variables $p$ and $Q$, or $p$ and $P$.
+
+% Source PDF 174
+\origpage{145}%
+The relation between the two Hamiltonians is always of the same form: the difference $H' - H$ is the partial derivative of the generating function with respect to time. In particular, if the generating function is independent of time, then $H' = H$, i.e.~the new Hamiltonian is obtained by simply substituting for $p, q$ in $H$ their values in terms of the new variables $P, Q$.
+
+The wide range of the canonical transformations in the Hamiltonian treatment deprives the generalised co-ordinates and momenta of a considerable part of their original meaning. Since the transformations (45.2) relate each of the quantities $P, Q$ to both the co-ordinates $q$ and the momenta $p$, the variables $Q$ are no longer purely spatial co-ordinates, and the distinction between $Q$ and $P$ becomes essentially one of nomenclature. This is very clearly seen, for example, from the transformation\fn{Whose generating function is $F = \Sigma q_t Q_t$.} $Q_t = p_t, P_t = -q_t$, which obviously does not affect the canonical form of the equations and amounts simply to calling the co-ordinates momenta and \emph{vice versa}.
+
+On account of this arbitrariness of nomenclature, the variables $p$ and $q$ in the Hamiltonian treatment are often called simply \emph{canonically conjugate} quantities. The conditions relating such quantities can be expressed in terms of Poisson brackets. To do this, we shall first prove a general theorem on the invariance of Poisson brackets with respect to canonical transformations.
+
+Let $[f, g]_{p,q}$ be the Poisson bracket, for two quantities $f$ and $g$, in which the differentiation is with respect to the variables $p$ and $q$, and $[f, g]_{P,Q}$ that in which the differentiation is with respect to $P$ and $Q$. Then
+\[[f, g]_{p,q} = [f, g]_{P,Q}.\tag{45.9}\]
+The truth of this statement can be seen by direct calculation, using the formulae of the canonical transformation. It can also be demonstrated by the following argument.
+
+First of all, it may be noticed that the time appears as a parameter in the canonical transformations (45.7) and (45.8). It is therefore sufficient to prove (45.9) for quantities which do not depend explicitly on time. Let us now formally regard $g$ as the Hamiltonian of some fictitious system. Then, by formula (42.1), $[f, g]_{p,q} = -\dd f/\dd t$. The derivative $\dd f/\dd t$ can depend only on the properties of the motion of the fictitious system, and not on the particular choice of variables. Hence the Poisson bracket $[f, g]$ is unaltered by the passage from one set of canonical variables to another.
+
+Formulae (42.13) and (45.9) give
+\[[Q_t, Q_k]_{p,q} = 0, \quad [P_t, P_k]_{p,q} = 0, \quad [P_t, Q_k]_{p,q} = \delta_{tk}.\tag{45.10}\]
+These are the conditions, written in terms of Poisson brackets, which must be satisfied by the new variables if the transformation $p, q \rightarrow P, Q$ is canonical.
+
+It is of interest to observe that the change in the quantities $p, q$ during the motion may itself be regarded as a series of canonical transformations. The meaning of this statement is as follows. Let $q_t, p_t$ be the values of the canonical
+% Source PDF 175
+\origpage{146}%
+variables at time $t$, and $q_{t+\tau}, p_{t+\tau}$ their values at another time $t+\tau$. The latter are some functions of the former (and involve $\tau$ as a parameter):
+\[q_{t+\tau} = q(q_t, p_t, t, \tau), \quad p_{t+\tau} = p(q_t, p_t, t, \tau).\]
+If these formulae are regarded as a transformation from the variables $q_t, p_t$ to $q_{t+\tau}, p_{t+\tau}$, then this transformation is canonical. This is evident from the expression $\dd S = \sum (p_{t+\tau} \dd q_{t+\tau} - p_t \dd q_t) - (H_{t+\tau} - H_t) \dd t$ for the differential of the action $S(q_{t+\tau}, q_t, t, \tau)$, taken along the true path, passing through the points $q_t$ and $q_{t+\tau}$ at times $t$ and $t+\tau$ for a given $\tau$ (cf.~(43.7)). A comparison of this formula with (45.6) shows that $-S$ is the generating function of the transformation.
+
+\section{Liouville's theorem}
+
+For the geometrical interpretation of mechanical phenomena, use is often made of \emph{phase space}. This is a space of $2s$ dimensions, whose co-ordinate axes correspond to the $s$ generalised co-ordinates and $s$ momenta of the system concerned. Each point in phase space corresponds to a definite state of the system. When the system moves, the point representing it describes a curve called the \emph{phase path}.
+
+The product of differentials $\dd \Gamma = \dd q_1 \dots \dd q_s \dd p_1 \dots \dd p_s$ may be regarded as an element of volume in phase space. Let us now consider the integral $\int \dd \Gamma$ taken over some region of phase space, and representing the volume of that region. We shall show that this integral is invariant with respect to canonical transformations; that is, if the variables $p, q$ are replaced by $P, Q$ by a canonical transformation, then the volumes of the corresponding regions of the spaces of $p, q$ and $P, Q$ are equal:
+\[\int \dots \int \dd q_1 \dots \dd q_s \dd p_1 \dots \dd p_s = \int \dots \int \dd Q_1 \dots \dd Q_s \dd P_1 \dots \dd P_s.\tag{46.1}\]
+The transformation of variables in a multiple integral is effected by the formula $\int \dots \int \dd Q_1 \dots \dd Q_s \dd P_1 \dots \dd P_s = \int \dots \int D \dd q_1 \dots \dd q_s \dd p_1 \dots \dd p_s$,
+
+where
+\[D = \frac{\partial(Q_1, \dots, Q_s, P_1, \dots, P_s)}{\partial(q_1, \dots, q_s, p_1, \dots, p_s)}\tag{46.2}\]
+is the Jacobian of the transformation. The proof of (46.1) therefore amounts to proving that the Jacobian of every canonical transformation is unity:
+\[D = 1.\tag{46.3}\]
+We shall use a well-known property of Jacobians whereby they can be treated somewhat like fractions. ``Dividing numerator and denominator'' by $\partial(q_1, \dots, q_s, P_1, \dots, P_s)$, we obtain
+\[D = \frac{\partial(Q_1, \dots, Q_s, P_1, \dots, P_s)}{\partial(q_1, \dots, q_s, P_1, \dots, P_s)} / \frac{\partial(q_1, \dots, q_s, p_1, \dots, p_s)}{\partial(q_1, \dots, q_s, P_1, \dots, P_s)}.\]
+Another property of Jacobians is that, when the same quantities appear in both the partial differentials, the Jacobian reduces to one in fewer variables,
+% Source PDF 176
+\origpage{147}%
+in which these repeated quantities are regarded as constant in carrying out the differentiations. Hence
+\[D = \left\{ \frac{\partial(Q_1, \dots, Q_s)}{\partial(q_1, \dots, q_s)} \right\}_{P=\text{constant}} / \left\{ \frac{\partial(p_1, \dots, p_s)}{\partial(P_1, \dots, P_s)} \right\}_{q=\text{constant}}.\tag{46.4}\]
+The Jacobian in the numerator is, by definition, a determinant of order $s$ whose element in the $i$th row and $k$th column is $\partial Q_i / \partial q_k$. Representing the canonical transformation in terms of the generating function $\Phi(q, P)$ as in (45.8), we have $\partial Q_i / \partial q_k = \partial^2 \Phi / \partial q_k \partial P_i$. In the same way we find that the $ik$-element of the determinant in the denominator of (46.4) is $\partial^2 \Phi / \partial q_i \partial P_k$. This means that the two determinants differ only by the interchange of rows and columns; they are therefore equal, so that the ratio (46.4) is equal to unity. This completes the proof.
+
+Let us now suppose that each point in the region of phase space considered moves in the course of time in accordance with the equations of motion of the mechanical system. The region as a whole therefore moves also, but its volume remains unchanged:
+\[\int \dd \Gamma = \text{constant}.\tag{46.5}\]
+This result, known as \emph{Liouville's theorem}, follows at once from the invariance of the volume in phase space under canonical transformations and from the fact that the change in $p$ and $q$ during the motion may, as we showed at the end of \S{}45, be regarded as a canonical transformation.
+
+In an entirely similar manner the integrals
+\[\iint \sum_i \dd q_i \dd p_i, \quad \iint \iint \sum_{i \neq k} \dd q_i \dd p_i \dd q_k \dd p_k, \dots,\]
+in which the integration is over manifolds of two, four, etc. dimensions in phase space, may be shown to be invariant.
+
+\section{The Hamilton-Jacobi equation}
+
+In \S{}43 the action has been considered as a function of co-ordinates and time, and it has been shown that the partial derivative with respect to time of this function $S(q, t)$ is related to the Hamiltonian by
+\[\partial S / \partial t + H(q, p, t) = 0,\]
+and its partial derivatives with respect to the co-ordinates are the momenta. Accordingly replacing the momenta $p$ in the Hamiltonian by the derivatives $\partial S / \partial q$, we have the equation
+\[\frac{\partial S}{\partial t} + H(q_1, \dots, q_s; \frac{\partial S}{\partial q_1}, \dots, \frac{\partial S}{\partial q_s}; t) = 0\tag{47.1}\]
+which must be satisfied by the function $S(q, t)$. This first-order partial differential equation is called the \emph{Hamilton-Jacobi equation}.
+
+% Source PDF 177
+\origpage{148}%
+Like Lagrange's equations and the canonical equations, the Hamilton-Jacobi equation is the basis of a general method of integrating the equations of motion.
+
+Before describing this method, we should recall the fact that every first-order partial differential equation has a solution depending on an arbitrary function; such a solution is called the \emph{general integral} of the equation. In mechanical applications, the general integral of the Hamilton-Jacobi equation is less important than a \emph{complete integral}, which contains as many independent arbitrary constants as there are independent variables.
+
+The independent variables in the Hamilton-Jacobi equation are the time and the co-ordinates. For a system with $s$ degrees of freedom, therefore, a complete integral of this equation must contain $s+1$ arbitrary constants. Since the function $S$ enters the equation only through its derivatives, one of these constants is additive, so that a complete integral of the Hamilton-Jacobi equation is
+\[S = f(t, q_1, \dots, q_s; \alpha_1, \dots, \alpha_s) + A,\tag{47.2}\]
+where $\alpha_1, \dots, \alpha_s$ and $A$ are arbitrary constants.\fn{Although the general integral of the Hamilton-Jacobi equation is not needed here, we may show how it can be found from a complete integral. To do this, we regard $A$ as an arbitrary function of the remaining constants: $S = f(t, q_1, \dots, q_s; \alpha_1, \dots, \alpha_s) + A(\alpha_1, \dots, \alpha_s)$. Replacing the $\alpha_t$ by functions of co-ordinates and time given by the $s$ conditions $\partial S / \partial \alpha_t = 0$, we obtain the general integral in terms of the arbitrary function $A(\alpha_1, \dots, \alpha_s)$. For, when the function $S$ is obtained in this manner, we have}
+
+Let us now ascertain the relation between a complete integral of the Hamilton-Jacobi equation and the solution of the equations of motion which is of interest. To do this, we effect a canonical transformation from the variables $q$, $p$ to new variables, taking the function $f(t, q; \alpha)$ as the generating function, and the quantities $\alpha_1, \alpha_2, \dots, \alpha_s$ as the new momenta. Let the new co-ordinates be $\beta_1, \beta_2, \dots, \beta_s$. Since the generating function depends on the old co-ordinates and the new momenta, we use formulae (45.8): $p_t = \partial f / \partial q_t$, $\beta_t = \partial f / \partial \alpha_t$, $H' = H + \partial f / \partial t$. But since the function $f$ satisfies the Hamilton-Jacobi equation, we see that the new Hamiltonian is zero: $H' = H + \partial f / \partial t = H + \partial S / \partial t = 0$. Hence the canonical equations in the new variables are $\dot{\alpha}_t = 0$, $\dot{\beta}_t = 0$, whence
+\[\alpha_t = \text{constant}, \quad \beta_t = \text{constant}.\tag{47.3}\]
+By means of the $s$ equations $\partial f / \partial \alpha_t = \beta_t$, the $s$ co-ordinates $q$ can be expressed in terms of the time and the $2s$ constants $\alpha$ and $\beta$. This gives the general integral of the equations of motion.
+\[\frac{\partial S}{\partial q_t} = \left( \frac{\partial S}{\partial q_t} \right)_\alpha + \sum_k \left( \frac{\partial S}{\partial \alpha_k} \right)_q \frac{\partial \alpha_k}{\partial q_t} = \left( \frac{\partial S}{\partial q_t} \right)_\alpha.\]\fn{The quantities $(\partial S / \partial q_t)_\alpha$ satisfy the Hamilton-Jacobi equation, since the function $S(t, q; \alpha)$ is assumed to be a complete integral of that equation. The quantities $\partial S / \partial q_t$ therefore satisfy the same equation.}
+
+% Source PDF 178
+\origpage{149}%
+Thus the solution of the problem of the motion of a mechanical system by the Hamilton-Jacobi method proceeds as follows. From the Hamiltonian, we form the Hamilton-Jacobi equation, and find its complete integral (47.2). Differentiating this with respect to the arbitrary constants $\alpha$ and equating the derivatives to new constants $\beta$, we obtain $s$ algebraic equations
+\[\partial S / \partial \alpha_i = \beta_i,\tag{47.4}\]
+whose solution gives the co-ordinates $q$ as functions of time and of the 2$s$ arbitrary constants. The momenta as functions of time may then be found from the equations $p_i = \partial S / \partial q_i$.
+
+If we have an incomplete integral of the Hamilton-Jacobi equation, depending on fewer than $s$ arbitrary constants, it cannot give the general integral of the equations of motion, but it can be used to simplify the finding of the general integral. For example, if a function $S$ involving one arbitrary constant $\alpha$ is known, the relation $\partial S / \partial \alpha =$ constant gives one equation between $q_1, \dots, q_s$ and $t$.
+
+The Hamilton-Jacobi equation takes a somewhat simpler form if the function $H$ does not involve the time explicitly, i.e.~if the system is conservative. The time-dependence of the action is given by a term $-Et$:
+\[S = S_0(q) - Et\tag{47.5}\]
+(see \S{}44), and substitution in (47.1) gives for the abbreviated action $S_0(q)$ the Hamilton-Jacobi equation in the form
+\[H\left(q_1, \dots, q_s; \frac{\partial S_0}{\partial q_1}, \dots, \frac{\partial S_0}{\partial q_s}\right) = E.\tag{47.6}\]
+\section{Separation of the variables}
+
+In a number of important cases, a complete integral of the Hamilton-Jacobi equation can be found by ``separating the variables'', a name given to the following method.
+
+Let us assume that some co-ordinate, $q_1$ say, and the corresponding derivative $\partial S / \partial q_1$ appear in the Hamilton-Jacobi equation only in some combination $\phi(q_1, \partial S / \partial q_1)$ which does not involve the other co-ordinates, time, or derivatives, i.e.~the equation is of the form
+\[\Phi\left(q_i, t, \frac{\partial S}{\partial q_i}, \frac{\partial S}{\partial t}, \phi\left(q_1, \frac{\partial S}{\partial q_1}\right)\right) = 0,\tag{48.1}\]
+where $q_i$ denotes all the co-ordinates except $q_1$.
+
+We seek a solution in the form of a sum:
+\[S = S'(q_i, t) + S_1(q_1);\tag{48.2}\]
+% Source PDF 179
+\origpage{150}%
+substituting this in equation (48.1), we obtain
+\[\Phi\left\{q_t, t, \frac{\partial S'}{\partial q_t}, \frac{\partial S'}{\partial t}, \phi\left(q_t, \frac{\dd S_1}{\dd q_1}\right)\right\} = 0.\tag{48.3}\]
+Let us suppose that the solution (48.2) has been found. Then, when it is substituted in equation (48.3), the latter must become an identity, valid (in particular) for any value of the co-ordinate $q_1$. When $q_1$ changes, only the function $\phi$ is affected, and so, if equation (48.3) is an identity, $\phi$ must be a constant. Thus equation (48.3) gives the two equations
+\[\phi(q_1, \dd S_1/\dd q_1) = \alpha_1,\tag{48.4}\]
+\[\Phi\{q_t, t, \partial S'/\partial q_t, \partial S'/\partial t, \alpha_1\} = 0,\tag{48.5}\]
+where $\alpha_1$ is an arbitrary constant. The first of these is an ordinary differential equation, and the function $S_1(q_1)$ is obtained from it by simple integration. The remaining partial differential equation (48.5) involves fewer independent variables.
+
+If we can successively separate in this way all the $s$ co-ordinates and the time, the finding of a complete integral of the Hamilton-Jacobi equation is reduced to quadratures. For a conservative system we have in practice to separate only $s$ variables (the co-ordinates) in equation (47.6), and when this separation is complete the required integral is
+\[S = \sum_k S_k(q_k; \alpha_1, \alpha_2, \dots, \alpha_s) - E(\alpha_1, \dots, \alpha_s)t,\tag{48.6}\]
+where each of the functions $S_k$ depends on only one co-ordinate; the energy $E$, as a function of the arbitrary constants $\alpha_1, \dots, \alpha_s$, is obtained by substituting $S_0 = \sum S_k$ in equation (47.6).
+
+A particular case is the separation of a cyclic variable. A cyclic co-ordinate $q_1$ does not appear explicitly in the Hamiltonian, nor therefore in the Hamilton-Jacobi equation. The function $\phi(q_1, \partial S/\partial q_1)$ reduces to $\partial S/\partial q_1$ simply, and from equation (48.4) we have simply $S_1 = \alpha_1 q_1$, so that
+\[S = S'(q_t, t) + \alpha_1 q_1.\tag{48.7}\]
+The constant $\alpha_1$ is just the constant value of the momentum $p_1 = \partial S/\partial q_1$ corresponding to the cyclic co-ordinate.
+
+The appearance of the time in the term $-Et$ for a conservative system corresponds to the separation of the ``cyclic variable'' $t$.
+
+Thus all the cases previously considered of the simplification of the integration of the equations of motion by the use of cyclic variables are embraced by the method of separating the variables in the Hamilton-Jacobi equation. To those cases are added others in which the variables can be separated even though they are not cyclic. The Hamilton-Jacobi treatment is consequently the most powerful method of finding the general integral of the equations of motion.
+
+% Source PDF 180
+\origpage{151}%
+To make the variables separable in the Hamilton-Jacobi equation the co-ordinates must be appropriately chosen. We shall consider some examples of separating the variables in different co-ordinates, which may be of physical interest in connection with problems of the motion of a particle in various external fields.
+
+(1) \emph{Spherical co-ordinates.} In these co-ordinates $(r, \theta, \phi)$, the Hamiltonian is
+\[H = \frac{1}{2m} \left( p_r^2 + \frac{p_\theta^2}{r^2} + \frac{p_\phi^2}{r^2 \sin^2 \theta} \right) + U(r, \theta, \phi),\]
+and the variables can be separated if
+\[U = a(r) + \frac{b(\theta)}{r^2} + \frac{c(\phi)}{r^2 \sin^2 \theta},\]
+where $a(r)$, $b(\theta)$, $c(\phi)$ are arbitrary functions. The last term in this expression for $U$ is unlikely to be of physical interest, and we shall therefore take
+\[U = a(r) + b(\theta)/r^2.\tag{48.8}\]
+In this case the Hamilton-Jacobi equation for the function $S_0$ is
+\[\frac{1}{2m} \left( \frac{\partial S_0}{\partial r} \right)^2 + a(r) + \frac{1}{2mr^2} \left[ \left( \frac{\partial S_0}{\partial \theta} \right)^2 + 2mb(\theta) \right] + \frac{1}{2mr^2 \sin^2 \theta} \left( \frac{\partial S_0}{\partial \phi} \right)^2 = E.\]
+Since the co-ordinate $\phi$ is cyclic, we seek a solution in the form $S_0 = p_\phi \phi + S_1(r) + S_2(\theta)$, obtaining for the functions $S_1(r)$ and $S_2(\theta)$ the equations
+\[\begin{aligned} \left( \frac{\dd S_2}{\dd \theta} \right)^2 + 2mb(\theta) + \frac{p_\phi^2}{\sin^2 \theta} &= \beta, \\ \frac{1}{2m} \left( \frac{\dd S_1}{\dd r} \right)^2 + a(r) + \frac{\beta}{2mr^2} &= E. \end{aligned}\]
+Integration gives finally
+\[\begin{aligned} S = & -Et + p_\phi \phi + \int \sqrt{\beta - 2mb(\theta) - p_\phi^2/\sin^2 \theta} \dd \theta + \\ & + \int \sqrt{\{2m[E - a(r)] - \beta/r^2\}} \dd r. \end{aligned}\tag{48.9}\]
+The arbitrary constants in (48.9) are $p_\phi$, $\beta$ and $E$; on differentiating with respect to these and equating the results to other constants, we have the general solution of the equations of motion.
+
+(2) \emph{Parabolic co-ordinates.} The passage from cylindrical co-ordinates (here denoted by $\rho, \phi, z$) to parabolic co-ordinates $\xi, \eta, \phi$ is effected by the formulae
+\[z = \frac{1}{2}(\xi - \eta), \quad \rho = \sqrt{(\xi \eta)}.\tag{48.10}\]
+The co-ordinates $\xi$ and $\eta$ take values from 0 to $\infty$; the surfaces of constant $\xi$ and $\eta$ are easily seen to be two families of paraboloids of revolution, with
+% Source PDF 181
+\origpage{152}%
+the $z$-axis as the axis of symmetry. The equations (48.10) can also be written, in terms of
+\[r = \sqrt{(z^2 + \rho^2)} = \frac{1}{2}(\xi + \eta)\tag{48.11}\]
+(i.e.~the radius in spherical co-ordinates), as
+\[\xi = r + z, \quad \eta = r - z.\tag{48.12}\]
+Let us now derive the Lagrangian of a particle in the co-ordinates $\xi, \eta, \phi$. Differentiating the expressions (48.10) with respect to time and substituting in the Lagrangian in cylindrical co-ordinates
+\[L = \frac{1}{2}m(\rho^2 + \rho^2\phi^2 + z^2) - U(\rho, \phi, z),\]
+we obtain
+\[L = \frac{1}{2}m(\xi + \eta) \left( \frac{\dot{\xi}^2}{\xi} + \frac{\dot{\eta}^2}{\eta} \right) + \frac{1}{2}m\xi\eta\phi^2 - U(\xi, \eta, \phi).\tag{48.13}\]
+The momenta are $p_\xi = \frac{1}{2}m(\xi + \eta)\dot{\xi}/\xi$, $p_\eta = \frac{1}{2}m(\xi + \eta)\dot{\eta}/\eta$, $p_\phi = m\xi\eta\phi$, and the Hamiltonian is
+\[H = \frac{2}{m} \frac{\xi p_\xi^2 + \eta p_\eta^2}{\xi + \eta} + \frac{p_\phi^2}{2m\xi\eta} + U(\xi, \eta, \phi).\tag{48.14}\]
+The physically interesting cases of separable variables in these co-ordinates correspond to a potential energy of the form
+\[U = \frac{a(\xi) + b(\eta)}{\xi + \eta} = \frac{a(r + z) + b(r - z)}{2r}.\tag{48.15}\]
+The equation for $S_0$ is
+\[\frac{2}{m(\xi + \eta)} \left[ \xi \left( \frac{\partial S_0}{\partial \xi} \right)^2 + \eta \left( \frac{\partial S_0}{\partial \eta} \right)^2 \right] + \frac{1}{2m\xi\eta} \left( \frac{\partial S_0}{\partial \phi} \right)^2 + \frac{a(\xi) + b(\eta)}{\xi + \eta} = E.\]
+The cyclic co-ordinate $\phi$ can be separated as a term $p_\phi\phi$. Multiplying the equation by $m(\xi + \eta)$ and rearranging, we then have
+\[2\xi \left( \frac{\partial S_0}{\partial \xi} \right)^2 + ma(\xi) - mE\xi + \frac{p_\phi^2}{2\xi} + 2\eta \left( \frac{\partial S_0}{\partial \eta} \right)^2 + mb(\eta) - mE\eta + \frac{p_\phi^2}{2\eta} = 0.\]
+Putting $S_0 = p_\phi\phi + S_1(\xi) + S_2(\eta)$, we obtain the two equations
+\[2\xi \left( \frac{\dd S_1}{\dd \xi} \right)^2 + ma(\xi) - mE\xi + \frac{p_\phi^2}{2\xi} = \beta,\]
+\[2\eta \left( \frac{\dd S_2}{\dd \eta} \right)^2 + mb(\eta) - mE\eta + \frac{p_\phi^2}{2\eta} = -\beta,\]
+% Source PDF 182
+\origpage{153}%
+integration of which gives finally
+\[S = -Et + p_\phi \phi + \int \sqrt{\left[ \frac{1}{2}mE + \frac{\beta}{2\xi} - \frac{ma(\xi)}{2\xi} - \frac{p_\phi^2}{4\xi^2} \right]} \dd \xi + \\ + \int \sqrt{\left[ \frac{1}{2}mE - \frac{\beta}{2\eta} - \frac{mb(\eta)}{2\eta} - \frac{p_\phi^2}{4\eta^2} \right]} \dd \eta.\tag{48.16}\]
+Here the arbitrary constants are $p_\phi$, $\beta$ and $E$.
+
+(3) \emph{Elliptic co-ordinates.} These are $\xi$, $\eta$, $\phi$, defined by
+\[\rho = \sigma \sqrt{[(\xi^2 - 1)(1 - \eta^2)]}, \quad z = \sigma \xi \eta.\tag{48.17}\]
+The constant $\sigma$ is a parameter of the transformation. The co-ordinate $\xi$ takes values from 1 to $\infty$, and $\eta$ from $-1$ to $+1$. The definitions which are geometrically clearest are obtained in terms of the distances $r_1$ and $r_2$ to points $A_1$ and $A_2$ on the $z$-axis for which $z = \pm \sigma$: $r_1 = \sqrt{[(z - \sigma)^2 + \rho^2]}$, $r_2 = \sqrt{[(z + \sigma)^2 + \rho^2]}$. Substitution of (48.17) gives
+\[r_1 = \sigma(\xi - \eta), \quad r_2 = \sigma(\xi + \eta),\tag{48.18}\]
+\[\xi = (r_2 + r_1)/2\sigma, \quad \eta = (r_2 - r_1)/2\sigma.\]
+Transforming the Lagrangian from cylindrical to elliptic co-ordinates, we find
+\[L = \frac{1}{2}m\sigma^2(\xi^2 - \eta^2) \left( \frac{\xi^2}{\xi^2 - 1} + \frac{\eta^2}{1 - \eta^2} \right) + \\ + \frac{1}{2}m\sigma^2(\xi^2 - 1)(1 - \eta^2)\phi^2 - U(\xi, \eta, \phi).\tag{48.19}\]
+The Hamiltonian is therefore
+\[H = \frac{1}{2m\sigma^2(\xi^2 - \eta^2)} \left[ (\xi^2 - 1)p_\xi^2 + (1 - \eta^2)p_\eta^2 + \left( \frac{1}{\xi^2 - 1} + \frac{1}{1 - \eta^2} \right) p_\phi^2 \right] + \\ + U(\xi, \eta, \phi).\tag{48.20}\]
+The physically interesting cases of separable variables correspond to a potential energy
+\[U = \frac{a(\xi) + b(\eta)}{\xi^2 - \eta^2} = \frac{\sigma^2}{r_1 r_2} \left( a \left( \frac{r_2 + r_1}{2\sigma} \right) + b \left( \frac{r_2 - r_1}{2\sigma} \right) \right),\tag{48.21}\]
+where $a(\xi)$ and $b(\eta)$ are arbitrary functions. The result of separating the variables in the Hamilton-Jacobi equation is
+\[S = -Et + p_\phi \phi + \int \sqrt{\left[ 2m\sigma^2 E + \frac{\beta - 2m\sigma^2 a(\xi)}{\xi^2 - 1} - \frac{p_\phi^2}{(\xi^2 - 1)^2} \right]} \dd \xi + \\ + \int \sqrt{\left[ 2m\sigma^2 E - \frac{\beta + 2m\sigma^2 b(\eta)}{1 - \eta^2} - \frac{p_\phi^2}{(1 - \eta^2)^2} \right]} \dd \eta.\tag{48.22}\]\fn{The surfaces of constant $\xi$ are the ellipsoids $x^2/\sigma^2\xi^2 + \rho^2/\sigma^2(\xi^2 - 1) = 1$, of which $A_1$ and $A_2$ are the foci; the surfaces of constant $\eta$ are the hyperboloids $x^2/\sigma^2\eta^2 - \rho^2/\sigma^2(1 - \eta^2) = 1$, also with foci $A_1$ and $A_2$.}
+
+% Source PDF 183
+\origpage{154}%
+\problems
+
+\problem Find a complete integral of the Hamilton-Jacobi equation for motion of a particle in a field $U = \alpha/r - Fz$ (a combination of a Coulomb field and a uniform field), and find a conserved function of the co-ordinates and momenta that is specific to this motion.
+
+\solution The field is of the type (48.15), with $a(\xi) = \alpha - \frac{1}{2}F\xi^2$, $b(\eta) = \alpha + \frac{1}{2}F\eta^2$. The complete integral of the Hamilton-Jacobi equation is given by (48.16) with these functions $a(\xi)$ and $b(\eta)$. To determine the significance of the constant $\beta$, we write the equations
+\[2\xi p_z^2 + ma(\xi) - mE\xi + \frac{1}{2}p_z^2/\xi = \beta,\]
+\[2\eta p_z^2 + mb(\eta) - mE\eta + \frac{1}{2}p_z^2/\eta = -\beta.\]
+Subtracting, and expressing the momenta $p_z = \partial S/\partial \xi$ and $p_\eta = \partial S/\partial \eta$ in terms of the momenta $p_r = \partial S/\partial \rho$ and $p_z = \partial S/\partial z$ in cylindrical co-ordinates, we obtain after a simple calculation
+\[\beta = -m \left[ \frac{\alpha z}{r} + \frac{p_z}{m}(z p_r - \rho p_z) + \frac{p_z^2}{m \rho^2} z \right] - \frac{1}{2}mE\rho^2.\]
+The expression in the brackets is an integral of the motion that is specific to the pure Coulomb field (the $z$-component of the vector (15.17)).
+
+\problem The same as Problem 1, but for a field $U = \alpha_1/r_1 + \alpha_2/r_2$ (the Coulomb field of two fixed points at a distance $2\sigma$ apart).
+
+\solution This field is of the type (48.21), with $a(\xi) = (\alpha_1 + \alpha_2)\xi/\sigma$, $b(\eta) = (\alpha_1 - \alpha_2)\eta/\sigma$. The action $S(\xi, \eta, \varphi, t)$ is obtained by substituting these expressions in (48.22). The significance of the constant $\beta$ is found in a manner similar to that in Problem 1; in this case it expresses the conservation of the quantity
+\[\beta = \sigma^2 \left( p^2 + \frac{p_z^2}{\rho^2} \right) - M^2 + 2m\sigma(\alpha_1 \cos \theta_1 + \alpha_2 \cos \theta_2),\]
+\[M^2 = (\mathbf{r} \times \mathbf{p})^2\]
+\[= p^2 z^2 + p_z^2 \rho^2 + \frac{r^2 p_z^2}{\rho^2} - 2z \rho p_z p_r,\]
+and $\theta_1$ and $\theta_2$ are the angles shown in Fig.~55.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig55}
+  \caption{}\label{fig:55}
+\end{figure}
+
+\section{Adiabatic invariants}
+
+Let us consider a mechanical system executing a finite motion in one dimension and characterised by some parameter $\lambda$ which specifies the properties of the system or of the external field in which it is placed, \fn{To simplify the formulae, we assume that there is only one such parameter, but all the results remain valid for any number of parameters.} and let us suppose that $\lambda$ varies slowly (\emph{adiabatically}) with time as the result of some external action; by a ``slow'' variation we mean one in which $\lambda$ varies only slightly during the period $T$ of the motion:
+\[T \dd \lambda/\dd t \ll \lambda.\tag{49.1}\]
+% Source PDF 184
+\origpage{155}%
+If $\lambda$ were constant, the system would be closed and would execute a strictly periodic motion with a constant energy $E$ and a fixed period $T(E)$. When the parameter $\lambda$ is variable, the system is not closed and its energy is not conserved. However, since $\lambda$ is assumed to vary only slowly, the rate of change $\dot{E}$ of the energy will also be small. If this rate is averaged over the period $T$ and the ``rapid'' oscillations of its value are thereby smoothed out, the resulting value $\dot{E}$ determines the rate of steady slow variation of the energy of the system, and this rate will be proportional to the rate of change $\dot{\lambda}$ of the parameter. In other words, the slowly varying quantity $E$, taken in this sense, will behave as some function of $\lambda$. The dependence of $E$ on $\lambda$ can be expressed as the constancy of some combination of $E$ and $\lambda$. This quantity, which remains constant during the motion of a system with slowly varying parameters, is called an \emph{adiabatic invariant}.
+
+Let $H(q, p; \lambda)$ be the Hamiltonian of the system, which depends on the parameter $\lambda$. According to formula (40.5), the rate of change of the energy of the system is
+\[\frac{\dd E}{\dd t} = \frac{\partial H}{\partial t} = \frac{\partial H}{\partial \lambda} \frac{\dd \lambda}{\dd t}.\tag{49.2}\]
+The expression on the right depends not only on the slowly varying quantity $\lambda$ but also on the rapidly varying quantities $q$ and $p$. To ascertain the steady variation of the energy we must, according to the above discussion, average (49.2) over the period of the motion. Since $\lambda$ and therefore $\lambda$ vary only slowly, we can take $\dot{\lambda}$ outside the averaging:
+\[\overline{\frac{\dd E}{\dd t}} = \frac{\dd \lambda}{\dd t} \overline{\frac{\partial H}{\partial \lambda}},\tag{49.3}\]
+and in the function $\partial H / \partial \lambda$ being averaged we can regard only $q$ and $p$, and not $\lambda$, as variable. In other words, the averaging is taken over the motion which would occur if $\lambda$ remained constant.
+
+The averaging may be explicitly written
+\[\frac{\partial \overline{H}}{\partial \lambda} = \frac{1}{T} \int_0^T \frac{\partial H}{\partial \lambda} \dd t.\]
+According to Hamilton's equation $\dot{q} = \partial H / \partial p$, or $\dd t = \dd q \\nabla\cdot  (\partial H / \partial p)$. The integration with respect to time can therefore be replaced by one with respect to the co-ordinate, with the period $T$ written as
+\[T = \int_0^T \dd t = \oint \dd q \\nabla\cdot  (\partial H / \partial p);\tag{49.4}\]
+% Source PDF 185
+\origpage{156}%
+here the $\phi$ sign denotes an integration over the complete range of variation (``there and back'') of the co-ordinate during the period. \fn{If the motion of the system is a rotation, and the co-ordinate $q$ is an angle of rotation $\phi$, the integration with respect to $\phi$ must be taken over a ``complete rotation'', i.e.~from 0 to $2\pi$.} Thus (49.3) becomes
+\[\frac{\overline{\dd E}}{\dd t} = \frac{\dd \lambda \phi(\partial H/\partial \lambda) \dd q/(\partial H/\partial p)}{\dd t} \phi \dd q/(\partial H/\partial p).\tag{49.5}\]
+As has already been mentioned, the integrations in this formula must be taken over the path for a given constant value of $\lambda$. Along such a path the Hamiltonian has a constant value $E$, and the momentum is a definite function of the variable co-ordinate $q$ and of the two independent constant parameters $E$ and $\lambda$. Putting therefore $p = p(q; E, \lambda)$ and differentiating with respect to $\lambda$ the equation $H(q, p, \lambda) = E$, we have $\partial H/\partial \lambda + (\partial H/\partial p)(\partial p/\partial \lambda) = 0$, or
+\[\frac{\partial H/\partial \lambda}{\partial H/\partial p} = -\frac{\partial p}{\partial \lambda}.\]
+Substituting this in the numerator of (49.5) and writing the integrand in the denominator as $\partial p/\partial E$, we obtain
+\[\frac{\overline{\dd E}}{\dd t} = -\frac{\dd \lambda \phi(\partial p/\partial \lambda) \dd q}{\dd t \phi(\partial p/\partial E) \dd q}\]
+or
+\[\oint \left( \frac{\partial p}{\partial E} \frac{\overline{\dd E}}{\dd t} + \frac{\partial p \dd \lambda}{\partial \lambda \dd t} \right) \dd q = 0.\]
+Finally, this may be written as
+\[\overline{\dd I/\dd t} = 0,\tag{49.6}\]
+where
+\[I \equiv \oint p \dd q/2\pi,\tag{49.7}\]
+the integral being taken over the path for given $E$ and $\lambda$. This shows that, in the approximation here considered, $I$ remains constant when the parameter $\lambda$ varies, i.e.~$I$ is an adiabatic invariant.
+
+The quantity $I$ is a function of the energy of the system (and of the parameter $\lambda$). The partial derivative with respect to energy determines the period of the motion: from (49.4),
+\[2\pi \frac{\partial I}{\partial E} = \oint \frac{\partial p}{\partial E} \dd q = T\tag{49.8}\]
+% Source PDF 186
+\origpage{157}%
+or
+\[\partial E / \partial I = \omega,\tag{49.9}\]
+where $\omega = 2\pi/T$ is the vibration frequency of the system.
+
+The integral (49.7) has a geometrical significance in terms of the phase path of the system. In the case considered (one degree of freedom), the phase space reduces to a two-dimensional space (i.e.~a plane) with co-ordinates $p$, $q$, and the phase path of a system executing a periodic motion is a closed curve in the plane. The integral (49.7) taken round this curve is the area enclosed. It can be written also as the area integral
+\[I = \iint \dd p \, \dd q / 2\pi.\tag{49.10}\]
+As an example, let us determine the adiabatic invariant for a one-dimensional oscillator. The Hamiltonian is
+\[H = \frac{1}{2}p^2/m + \frac{1}{2}m\omega^2q^2,\tag{49.11}\]
+where $\omega$ is the eigenfrequency of the oscillator. The equation of the phase path is given by the law of conservation of energy $H(p, q) = E$. The path is an ellipse with semi-axes $\sqrt{(2mE)}$ and $\sqrt{(2E/m\omega^2)}$, and its area, divided by $2\pi$, is
+\[I = E/\omega.\tag{49.12}\]
+The adiabatic invariance of $I$ signifies that, when the parameters of the oscillator vary slowly, the energy is proportional to the frequency.
+
+\section{Canonical variables}
+
+Now let the parameter $\lambda$ be constant, so that the system in question is closed. Let us effect a canonical transformation of the variables $q$ and $p$, taking $I$ as the new ``momentum''. The generating function is the abbreviated action $S_0$, expressed as a function of $q$ and $I$. For $S_0$ is defined as the integral
+\[S_0(q, E; \lambda) = \int p(q, E; \lambda) \, \dd q,\tag{50.1}\]
+taken for a given energy $E$ and parameter $\lambda$. For a closed system, however, $I$ is a function of the energy alone, and so $S_0$ can equally well be written as a function $S_0(q, I; \lambda)$, and the partial derivative $(\partial S_0 / \partial q)_E$ is the same as the derivative $(\partial S_0 / \partial q)_I$ for constant $I$. Hence
+\[p = \partial S_0(q, I; \lambda) / \partial q,\tag{50.2}\]
+corresponding to the first of the formulae (45.8) for a canonical transformation. The second of these formulae gives the new ``co-ordinate'', which we denote by $w$:
+\[w = \partial S_0(q, I; \lambda) / \partial I.\tag{50.3}\]
+The variables $I$ and $w$ are called \emph{canonical variables}; $I$ is called the \emph{action variable} and $w$ the \emph{angle variable}.
+
+% Source PDF 187
+\origpage{158}%
+Since the generating function $S_0(q, I; \lambda)$ does not depend explicitly on time, the new Hamiltonian $H'$ is just $H$ expressed in terms of the new variables. In other words, $H'$ is the energy $E(I)$, expressed as a function of the action variable. Accordingly, Hamilton's equations in canonical variables are
+\[\dot{I} = 0, \quad \dot{w} = \dd E(I)/\dd I.\tag{50.4}\]
+The first of these shows that $I$ is constant, as it should be; the energy is constant, and $I$ is so too. From the second equation we see that the angle variable is a linear function of time:
+\[w = \frac{\dd E}{\dd I}t + \text{constant} = \omega(I)t + \text{constant};\tag{50.5}\]
+it is the phase of the oscillations.
+
+The action $S_0(q, I)$ is a many-valued function of the co-ordinates. During each period this function increases by
+\[\Delta S_0 = 2\pi I,\tag{50.6}\]
+as is evident from (50.1) and the definition of $I$ (49.7). During the same time the angle variable increases by
+\[\Delta w = \Delta(\partial S_0/\partial I) = \partial(\Delta S_0)/\partial I = 2\pi.\tag{50.7}\]
+Conversely, if we express $q$ and $p$, or any one-valued function $F(q, p)$ of them, in terms of the canonical variables, then they remain unchanged when $w$ increases by $2\pi$ (with $I$ constant). That is, any one-valued function $F(q, p)$, when expressed in terms of the canonical variables, is a periodic function of $w$ with period $2\pi$.
+
+The equations of motion can also be formulated in canonical variables for a system that is not closed, in which the parameter $\lambda$ is time-dependent. The transformation to these variables is again effected by formulae (50.2), (50.3), with a generating function $S_0$ given by the integral (50.1) and expressed in terms of the variable $I$ given by the integral (49.7). The indefinite integral (50.1) and the definite integral (49.7) are calculated as if the parameter $\lambda(t)$ had a given fixed value; that is, $S_0(q, I; \lambda(t))$ is the previous function with the constant $\lambda$ finally replaced by the specified function $\lambda(t)$.\fn{It must be emphasised, however, that the function $S_0$ thus determined is not the true abbreviated action for a system with a time-dependent Hamiltonian.}
+
+Since the generating function is now, like the parameter $\lambda$, an explicit function of the time, the new Hamiltonian $H'$ is different from the old one, which was the energy $E(I)$. According to the general formulae of the canonical transformation (45.8), we have
+\[\begin{aligned} H' &= E(I; \lambda) + \partial S_0/\partial t \\ &= E(I; \lambda) + \lambda \dot{\lambda}, \end{aligned}\tag{50.8}\]
+% Source PDF 188
+\origpage{159}%
+with the notation
+\[A = (\partial S_0 / \partial \lambda)_{q,I};\tag{50.9}\]
+here $A$ must be expressed in terms of $I$ and $w$ by (50.3) after the differentiation with respect to $\lambda$.
+
+Hamilton's equations now become
+\[\dot{I} = -\frac{\partial H'}{\partial w} = -\left(\frac{\partial A}{\partial w}\right)_{I,\lambda} \dot{\lambda},\tag{50.10}\]
+\[\dot{w} = \frac{\partial H'}{\partial I} = \omega(I; \lambda) + \left(\frac{\partial A}{\partial I}\right)_{w,\lambda} \dot{\lambda},\tag{50.11}\]
+where $\omega = (\partial E / \partial I)_\lambda$ is the oscillation frequency, again calculated as if $\lambda$ were constant.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Write down the equations of motion in canonical variables for a harmonic oscillator (whose Hamiltonian is (49.11)) with time-dependent frequency.
+
+\solution Since all the operations in (50.1)--(50.3) are for constant $\lambda$ ($\lambda$ being in this case the frequency $\omega$ itself), the relation of $q$ and $p$ to $w$ has the same form as for constant frequency with $w = \omega t$:
+\[\begin{aligned} q &= \sqrt{\frac{2E}{m\omega^2}} \sin w = \sqrt{\frac{2I}{m\omega}} \sin w, \\ p &= \sqrt{(2I\omega m)} \cos w. \end{aligned}\]
+Hence
+\[S_0 = \int p \, \dd q = \int p (\dot{c}q \cdot \dot{c}w)_{I,w} \, \dd w = 2I \int \cos^2 w \, \dd w\]
+and
+\[\dot{I} = \left(\frac{\dot{c}S_0}{\dot{c}\omega}\right)_{q,I} = \left(\frac{\dot{c}S_0}{\dot{c}w}\right)_I \left(\frac{\dot{c}w}{\dot{c}\omega}\right)_q = \frac{I}{2\omega} \sin 2w.\]
+Equations (50.10) and (50.11) then become
+\[\dot{I} = -I(\dot{\omega} \omega) \cos 2w, \quad \dot{w} = \omega + (\dot{\omega}/2\omega) \sin 2w.\]
+\section{Accuracy of conservation of the adiabatic invariant}
+
+The equation of motion in the form (50.10) allows a further proof that the action variable is an adiabatic invariant.
+
+The function $S_0(q, I; \lambda)$ is not a single-valued function of $q$: when the co-ordinate returns to its original value, $S_0$ increases by an integral multiple of $2\pi I$. The derivative (50.9), however, is single-valued, since the differentiation is at constant $I$ and the increments of $S_0$ disappear. The function $A$, like any single-valued function, is a periodic function when expressed in terms of the angle variable $w$. The mean value, over the period, of the derivative $\partial A / \partial w$ of a periodic function is zero. Hence, on averaging (50.10) and taking $\dot{\lambda}$ outside the mean value (when $\lambda$ varies only slowly), we have
+\[\bar{I} = -\overline{(\partial A / \partial w)_I} \dot{\lambda} = 0,\tag{51.1}\]
+as was to be proved.
+
+The equations of motion (50.10) and (50.11) enable us to consider the
+% Source PDF 189
+\origpage{160}%
+accuracy with which the adiabatic invariant is conserved. The question may be stated as follows: let the parameter $\lambda(t)$ tend to constant limits $\lambda_-$ and $\lambda_+$ as $t \rightarrow -\infty$ and $t \rightarrow +\infty$; given the initial ($t \rightarrow -\infty$) value $I_-$ of the adiabatic invariant, find the change in it, $\Delta I = I_+ - I_-$ as $t \rightarrow +\infty$.
+
+From (50.10),
+\[\Delta I = - \int_{-\infty}^{\infty} \frac{\partial A}{\partial w} \lambda \, \dd t.\tag{51.2}\]
+As shown above, $A$ is a periodic function of $w$, with period $2\pi$; let us expand it as a Fourier series
+\[A = \sum_{l=-\infty}^{\infty} \e^{ilw} A_l.\tag{51.3}\]
+Since $A$ is real, the expansion coefficients are such that $A_{-l} = A_l^*$. Hence
+\[\begin{aligned} \frac{\partial A}{\partial w} &= \sum_{l=-\infty}^{\infty} ile^{ilw} A_l \\ &= 2 \operatorname{re} \sum_{l=1}^{\infty} ile^{ilw} A_l. \end{aligned}\tag{51.4}\]
+When $\lambda$ is sufficiently small, $\dot{w}$ is positive (its sign being the same as that of $\omega$; see (50.11)), i.e.~$w$ is a monotonic function of the time $t$. When we change from integration over $t$ to integration over $w$ in (51.2), the limits are unaltered:
+\[\Delta I = - \int_{-\infty}^{\infty} \frac{\partial A}{\partial w} \frac{\dd \lambda}{\dd t} \frac{\dd t}{\dd w} \, \dd w.\tag{51.5}\]
+Substituting (51.4), we can transform the integral by formally treating $w$ as a complex variable. We assume that the integrand has no singularities for real $w$, and displace the path of integration off the real axis into the upper half-plane of this complex variable. The contour is then ``caught up'' at the singularities of the integrand, and forms loops round them, as shown schematically in Fig.~56. Let $w_0$ be the singularity nearest the real axis, i.e.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig56}
+  \caption{}\label{fig:56}
+\end{figure}
+
+% Source PDF 190
+\origpage{161}%
+the one with the smallest (positive) imaginary part. The principal contribution to the integral (51.5) comes from the neighbourhood of this point, and each term in the series (51.4) gives a contribution containing a factor $\exp(-l \operatorname{im} w_0)$. Again retaining only the term with the negative exponent of smallest magnitude (i.e.~the term with $l = 1$), we find\fn{In special cases it may happen that the expansion (51.4) does not include a term with $l = 1$ (see, for example, Problem 1 at the end of this section); in every case, we must take the term with the lowest value of $l$ present in the series.}
+\[\Delta I \sim \exp(-l \operatorname{im} w_0).\tag{51.6}\]
+Let $t_0$ be the (complex) ``instant'' corresponding to the singularity $w_0$: $w(t_0) = w_0$. In general, $|t_0|$ has the same order of magnitude as the characteristic time $\tau$ of variation of the parameters of the system.\fn{If the slowness of variation of the parameter $\lambda$ is expressed by its depending on $t$ only through a ratio $\xi = t/\tau$ with $\tau$ large, then $t_0 = \tau \xi_0$, where $\xi_0$ is a singularity of $\lambda(\xi)$ that is independent of $\tau$.} The order of magnitude of the exponent in (51.6) is
+\[\operatorname{im} w_0 \sim \omega \tau \sim \tau/T.\tag{51.7}\]
+Since we assume that $\tau \gg T$, this exponent is large. Thus the difference $I_+ - I_-$ decreases exponentially as the rate of variation of the parameters of the system decreases. ||
+
+To determine $w_0$ in the first approximation with respect to $T/\tau$ (i.e.~retaining only the term $\sim (T/\tau)^{-1}$ in the exponent), we can omit from (50.11) the small term in $\dot{\lambda}$:
+\[\dd w/\dd t = \omega(I, \lambda(t)),\tag{51.8}\]
+and the argument $I$ of the function $\omega(I, \lambda)$ is taken to have a constant value, say $I_-$. Then
+\[w_0 = \int_0^{t_0} \omega(I, \lambda(t)) \dd t;\tag{51.9}\]
+the lower limit may be taken as any real value of $t$, since it does not affect the required imaginary part of $w_0$.\S{}
+
+The integral (51.5) with $w$ from (51.8) (and with one term from the series (51.4) as $\partial I/\partial w$) becomes
+\[\Delta I \sim \operatorname{re} \int i \e^{iw} \frac{\dot{\lambda} \dd w}{\omega(I, \lambda)}.\tag{51.10}\]
+Hence we see that the singularities that are in question as regards the nearest to the real axis are the singularities (poles and branch points) of the functions\fn{|| Note that, if the initial and final values of $\lambda(t)$ are the same ($\lambda_+ = \lambda_-$), then not only the difference $\Delta I$ but also the difference $\Delta E = E_+ - E_-$ of the final and initial energies are exponentially small; from (49.9), $\Delta E = \omega \Delta I$ in that case.}\fn{\S{} A more detailed proof of these statements, and a calculation of the coefficient of the exponential in (51.6), is given by A. A. Slutskin, \emph{Soviet Physics JETP} 18, 676, 1964.}
+
+% Source PDF 191
+\origpage{162}%
+$\lambda(t)$ and $1/\omega(t)$. Here it should be remembered that the conclusion that $\Delta I$ is exponentially small depends on the hypothesis that these functions have no real singularities.
+
+\problems
+
+\problem Estimate $\Delta I$ for a harmonic oscillator with a frequency that varies slowly according to
+\[\omega^2 = \omega_0^2 \frac{1 + ae^{\pi t}}{1 + \e^{\pi t}}\]
+from $\omega_- = \omega_0$ for $t = -\infty$ to $\omega_+ = \sqrt{a\omega_0}$ for $t = \infty$ ($a > 0, \alpha \ll \omega_0$). \fn{The harmonic nature of the oscillator is shown by the fact that the oscillation frequency is independent of the energy.}
+
+\solution Taking as the parameter $\lambda$ the frequency $\omega$ itself, we have
+\[\frac{\dot{\lambda}}{\omega} = \frac{1}{2} \alpha \left( \frac{a}{\e^{-\pi t} + a} - \frac{1}{\e^{-\pi t} + 1} \right).\]
+This function has poles for $\e^{-\alpha t} = -1$ and $\e^{-\alpha t} = -a$. Calculating the integral $\int \omega \dd t$, we find that the smallest value of $\operatorname{im} w_0$ comes from one of the poles $\alpha t_0 = -\log(-a)$, and is
+\[\begin{aligned} \operatorname{im} w_0 &= \omega_0 \pi / \alpha \text{ for } a > 1, \\ &= \omega_0 \pi \sqrt{a} / \alpha \text{ for } a < 1. \end{aligned}\]
+For a harmonic oscillator, $\Lambda \sim \sin 2w$ (see \S{}50, Problem), so that the series (51.3) reduces to two terms (with $l = \pm 2$). Thus, for a harmonic oscillator,
+\[\Delta I \sim \exp(-2 \operatorname{im} w_0).\]
+\problem A particle oscillates in a potential well. Determine how its energy varies under a frictional force $f_e = -\alpha \dot{x}$ with a small coefficient $\alpha$ ($x$ being a Cartesian co-ordinate).
+
+\solution We average (25.13) over the oscillation period, neglecting damping in the first approximation. Then
+\[\frac{\dd \bar{E}}{\dd t} = -\alpha \bar{\chi}^2 = -\frac{\alpha}{T} \int_0^T \dot{\chi}^2 \dd t = -\frac{\alpha}{T} \oint \dot{x} \dd x = -\frac{2\pi\alpha}{mT} I(\bar{E}),\]
+where $I(\bar{E})$ is the adiabatic invariant and $m$ the mass of the particle. Expressing the oscillation period $T$ in terms of $I$ by (49.8) gives
+\[\frac{\dd I}{\dd \bar{E}} = \frac{\dd \bar{E}}{\dd t} = -\alpha I/m.\]
+Integrating, we have
+\[I(\bar{E}) = I(E_0) \exp(-\alpha I/m).\tag{1}\]
+This formula implicitly determines $\bar{E}(t)$. For a harmonic oscillator, it becomes (25.5). The solution is valid if $\alpha T/m \ll 1$.
+
+\section{Conditionally periodic motion}
+
+Let us consider a system with any number of degrees of freedom, executing a motion finite in all the co-ordinates, and assume that the variables can be completely separated in the Hamilton-Jacobi treatment. This means that,
+% Source PDF 192
+\origpage{163}%
+when the co-ordinates are appropriately chosen, the abbreviated action can be written in the form
+\[S_0 = \sum_i S_i \dot{q}_i,\tag{52.1}\]
+as a sum of functions each depending on only one co-ordinate.
+
+Since the generalised momenta are $p_i = \partial S_0 / \partial q_i = \dd S_i / \dd q_i$, each function $S_i$ can be written
+\[S_i = \int p_i \dd q_i.\tag{52.2}\]
+These are many-valued functions. Since the motion is finite, each co-ordinate can take values only in a finite range. When $q_i$ varies ``there and back'' in this range, the action increases by
+\[\Delta S_0 = \Delta S_i = 2\pi I_i,\tag{52.3}\]
+where
+\[I_i \equiv \oint p_i \dd q_i / 2\pi,\tag{52.4}\]
+the integral being taken over the variation of $q_i$ just mentioned \fn{It should be emphasised, however, that this refers to the formal variation of the co-ordinate $q_i$ over the whole possible range of values, not to its variation during the period of the actual motion as in the case of motion in one dimension. An actual finite motion of a system with several degrees of freedom not only is not in general periodic as a whole, but does not even involve a periodic time variation of each co-ordinate separately (see below).}
+
+Let us now effect a canonical transformation similar to that used in \S{}50, for the case of a single degree of freedom. The new variables are ``action variables'' $I_i$ and ``angle variables''
+\[w_i = \partial S_0(q, I) / \partial I_i = \sum_k \partial S_k(q_k, I) / \partial I_k,\tag{52.5}\]
+where the generating function is again the action expressed as a function of the co-ordinates and the $I_i$. The equations of motion in these variables are $\dot{I}_i = 0$, $\dot{w}_i = \partial E(I) / \partial I_i$, which give
+\[I_i = \text{constant},\tag{52.6}\]
+\[w_i = [\partial E(I) / \partial I_i] t + \text{constant}.\tag{52.7}\]
+We also find, analogously to (50.7), that a variation ``there and back'' of the co-ordinate $q_i$ corresponds to a change of $2\pi$ in $w_i$:
+\[\Delta w_i = 2\pi.\tag{52.8}\]
+In other words, the quantities $w_i(q, I)$ are many-valued functions of the co-ordinates: when the latter vary and return to their original values, the $w_i$
+% Source PDF 193
+\origpage{164}%
+may vary by any integral multiple of $2\pi$. This property may also be formulated as a property of the function $w_i(p, q)$, expressed in terms of the co-ordinates and momenta, in the phase space of the system. Since the $I_t$, expressed in terms of $p$ and $q$, are one-valued functions, substitution of $I_t(p, q)$ in $w_i(q, I)$ gives a function $w_i(p, q)$ which may vary by any integral multiple of $2\pi$ (including zero) on passing round any closed path in phase space.
+
+Hence it follows that any one-valued function $\dagger F(p, q)$ of the state of the system, if expressed in terms of the canonical variables, is a periodic function of the angle variables, and its period in each variable is $2\pi$. It can be expanded as a multiple Fourier series:
+\[F = \sum_{l_1=-\infty}^{\infty} \dots \sum_{l_s=-\infty}^{\infty} A_{l_1 l_2 \dots l_s} \exp\{i(l_1 w_1 + \dots + l_s w_s)\},\]
+where $l_1, l_2, \dots, l_s$ are integers. Substituting the angle variables as functions of time, we find that the time dependence of $F$ is given by a sum of the form
+\[F = \sum_{l_1=-\infty}^{\infty} \dots \sum_{l_s=-\infty}^{\infty} A_{l_1 l_2 \dots l_s} \exp\left(it \left( l_1 \frac{\partial E}{\partial I_1} + \dots + l_s \frac{\partial E}{\partial I_s} \right) \right).\tag{52.9}\]
+Each term in this sum is a periodic function of time, with frequency
+\[l_1 \omega_1 + \dots + l_s \omega_s,\tag{52.10}\]
+which is a sum of integral multiples of the fundamental frequencies
+\[\omega_i = \partial E / \partial I_i.\tag{52.11}\]
+Since the frequencies (52.10) are not in general commensurable, the sum itself is not a periodic function, nor, in particular, are the co-ordinates $q$ and momenta $p$ of the system.
+
+Thus the motion of the system is in general not strictly periodic either as a whole or in any co-ordinate. This means that, having passed through a given state, the system does not return to that state in a finite time. We can say, however, that in the course of a sufficient time the system passes arbitrarily close to the given state. For this reason such a motion is said to be \emph{conditionally periodic}.
+
+In certain particular cases, two or more of the fundamental frequencies $\omega_i$ are commensurable for arbitrary values of the $I_i$. This is called \emph{degeneracy}, and if all $s$ frequencies are commensurable, the motion of the system is said to be \emph{completely degenerate}. In the latter case the motion is evidently periodic, and the path of every particle is closed.\fn{Rotational co-ordinates $\phi$ (see the second footnote to \S{}49) are not in one-to-one relation with the state of the system, since the position of the latter is the same for all values of $\phi$ differing by an integral multiple of $2\pi$. If the co-ordinates $q$ include such angles, therefore, these can appear in the function $F(p, q)$ only in such expressions as $\cos \phi$ and $\sin \phi$, which are in one-to-one relation with the state of the system.}
+
+% Source PDF 194
+\origpage{165}%
+The existence of degeneracy leads, first of all, to a reduction in the number of independent quantities $I_t$ on which the energy of the system depends. If two frequencies $\omega_1$ and $\omega_2$ are such that
+\[n_1 \partial E / \partial I_1 = n_2 \partial E / \partial I_2,\tag{52.12}\]
+where $n_1$ and $n_2$ are integers, then it follows that $I_1$ and $I_2$ appear in the energy only as the sum $n_2 I_1 + n_1 I_2$.
+
+A very important property of degenerate motion is the increase in the number of one-valued integrals of the motion over their number for a general non-degenerate system with the same number of degrees of freedom. In the latter case, of the $2s-1$ integrals of the motion, only $s$ functions of the state of the system are one-valued; these may be, for example, the $s$ quantities $I_t$. The remaining $s-1$ integrals may be written as differences
+\[w_t \partial E / \partial I_k - w_k \partial E / \partial I_t.\tag{52.13}\]
+The constancy of these quantities follows immediately from formula (52.7), but they are not one-valued functions of the state of the system, because the angle variables are not one-valued.
+
+When there is degeneracy, the situation is different. For example, the relation (52.12) shows that, although the integral
+\[w_1 n_2 - w_2 n_1\tag{52.14}\]
+is not one-valued, it is so except for the addition of an arbitrary integral multiple of $2\pi$. Hence we need only take a trigonometrical function of this quantity to obtain a further one-valued integral of the motion.
+
+An example of degeneracy is motion in a field $U = -\alpha/r$ (see Problem). There is consequently a further one-valued integral of the motion (15.17) peculiar to this field, besides the two (since the motion is two-dimensional) ordinary one-valued integrals, the angular momentum $M$ and the energy $E$, which hold for motion in any central field.
+
+It may also be noted that the existence of further one-valued integrals leads in turn to another property of degenerate motions: they allow a complete separation of the variables for several (and not only one \fn{We ignore such trivial changes in the co-ordinates as $q_1' = q_1'(q_1)$, $q_2' = q_2'(q_2)$.}) choices of the co-ordinates. For the quantities $I_t$ are one-valued integrals of the motion in co-ordinates which allow separation of the variables. When degeneracy occurs, the number of one-valued integrals exceeds $s$, and so the choice of those which are the desired $I_t$ is no longer unique.
+
+As an example, we may again mention Keplerian motion, which allows separation of the variables in both spherical and parabolic co-ordinates.
+
+% Source PDF 195
+\origpage{166}%
+In \S{}49 it has been shown that, for finite motion in one dimension, the action variable is an adiabatic invariant. This statement holds also for systems with more than one degree of freedom. It can be proved, in the general case, by a direct generalisation of the method given at the beginning of \S{}51.
+
+For a multi-dimensional system with a variable parameter $\lambda(t)$, the equations of motion in canonical variables give for the rate of variation of each action variable $I_i$ an expression analogous to (50.10):
+\[\dot{I}_i = -\frac{\partial A}{\partial w_i} \dot{\lambda}_i,\tag{52.15}\]
+where, as before, $A = (\partial S_0 / \partial \lambda)_I$. This equation is to be averaged over a time interval large compared with the fundamental periods of the system but small compared with the time of variation of $\lambda(t)$. The quantity $\dot{\lambda}$ is again taken outside the mean value, and the derivatives $\partial A / \partial w_i$ are averaged as if the motion took place at constant $\lambda$, as a conditionally periodic motion. Then $A$ is a unique periodic function of the angle variables $w_i$, and the mean values of its derivatives $\partial A / \partial w_i$ are zero.
+
+Finally, we may briefly discuss the properties of finite motion of closed systems with $s$ degrees of freedom in the most general case, where the variables in the Hamilton-Jacobi equation are not assumed to be separable.
+
+The fundamental property of systems with separable variables is that the integrals of the motion $I_i$, whose number is equal to the number of degrees of freedom, are one-valued. In the general case where the variables are not separable, however, the one-valued integrals of the motion include only those whose constancy is derived from the homogeneity and isotropy of space and time, namely energy, momentum and angular momentum.
+
+The phase path of the system traverses those regions of phase space which are defined by the given constant values of the one-valued integrals of the motion. For a system with separable variables and $s$ one-valued integrals, these conditions define an $s$-dimensional manifold in phase space. During a sufficient time, the path of the system passes arbitrarily close to every point on this hypersurface.
+
+In a system where the variables are not separable, however, the number of one-valued integrals is less than $s$, and the phase path occupies, completely or partly, a manifold of more than $s$ dimensions in phase space.
+
+In degenerate systems, on the other hand, which have more than $s$ integrals of the motion, the phase path occupies a manifold of fewer than $s$ dimensions.
+
+If the Hamiltonian of the system differs only by small terms from one which allows separation of the variables, then the properties of the motion are close to those of a conditionally periodic motion, and the difference between the two is of a much higher order of smallness than that of the additional terms in the Hamiltonian.
+
+% Source PDF 196
+\origpage{167}%
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Calculate the action variables for elliptic motion in a field $U = -\alpha/r$.
+
+\solution In polar co-ordinates $r, \phi$ in the plane of the motion we have
+\[I_\phi = \frac{1}{2\pi} \int_0^{2\pi} p_q \, \dd \phi = M,\]
+\[\begin{aligned} I_r &= 2\frac{1}{2\pi} \int_{r_{\min}}^{r_{\max}} \sqrt{\left[ 2m\left(E + \frac{\alpha}{r}\right) - \frac{M^2}{r^2} \right]} \, \dd r \\ &= -M + \alpha\sqrt{(m/2|E|)}. \end{aligned}\]
+Hence the energy, expressed in terms of the action variables, is $E = -m\alpha^2/2(I_r + I_\phi)^2$. It depends only on the sum $I_r + I_\phi$, and the motion is therefore degenerate; the two fundamental frequencies (in $r$ and in $\phi$) coincide.
+
+The parameters $p$ and $e$ of the orbit (see (15.4)) are related to $I_r$ and $I_\phi$ by
+\[p = \frac{I_\phi^2}{m\alpha}, \quad \e^2 = 1 - \left( \frac{I_\phi}{I_\phi + I_r} \right)^2.\]
+Since $I_r$ and $I_\phi$ are adiabatic invariants, when the coefficient $\alpha$ or the mass $m$ varies slowly the eccentricity of the orbit remains unchanged, while its dimensions vary in inverse proportion to $\alpha$ and to $m$.

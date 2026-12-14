@@ -1,0 +1,58 @@
+<div data-bbox="139 61 167 77" data-label="Page-Header">64</div>
+<div data-bbox="414 61 584 78" data-label="Page-Header">Small Oscillations</div>
+<div data-bbox="820 61 860 80" data-label="Page-Header">§22</div>
+<div data-bbox="137 96 859 132" data-label="Text">
+<p>it is determined by the squared modulus of the Fourier component of the force <math>F(t)</math> whose frequency is the intrinsic frequency of the system.</p>
+</div>
+<div data-bbox="137 131 858 168" data-label="Text">
+<p>In particular, if the external force acts only during a time short in comparison with <math>1/\omega</math>, we can put <math>\exp(-i\omega t) \cong 1</math>. Then</p>
+</div>
+<div data-bbox="383 180 610 236" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2m} \left( \int_{-\infty}^{\infty} F(t) dt \right)^2.</math>
+</div>
+<div data-bbox="137 252 858 305" data-label="Text">
+<p>This result is obvious: it expresses the fact that a force of short duration gives the system a momentum <math>\int F dt</math> without bringing about a perceptible displacement.</p>
+</div>
+<div data-bbox="433 334 557 348" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="135 356 858 398" data-label="Text">
+<p><b>PROBLEM 1.</b> Determine the forced oscillations of a system under a force <math>F(t)</math> of the following forms, if at time <math>t = 0</math> the system is at rest in equilibrium (<math>x = \dot{x} = 0</math>): (a) <math>F = F_0</math>, a constant, (b) <math>F = at</math>, (c) <math>F = F_0 \exp(-\alpha t)</math>, (d) <math>F = F_0 \exp(-\alpha t) \cos \beta t</math>.</p>
+</div>
+<div data-bbox="134 404 857 433" data-label="Text">
+<p><b>SOLUTION.</b> (a) <math>x = (F_0/m\omega^2)(1 - \cos \omega t)</math>. The action of the constant force results in a displacement of the position of equilibrium about which the oscillations take place.</p>
+</div>
+<div data-bbox="153 437 395 453" data-label="Equation-Block">
+<math display="block">(b) \quad x = (a/m\omega^3)(\omega t - \sin \omega t).</math>
+</div>
+<div data-bbox="153 455 621 471" data-label="Equation-Block">
+<math display="block">(c) \quad x = [F_0/m(\omega^2 + \alpha^2)][\exp(-\alpha t) - \cos \omega t + (\alpha/\omega) \sin \omega t].</math>
+</div>
+<div data-bbox="153 472 777 505" data-label="Equation-Block">
+<math display="block">(d) \quad x = F_0 \{ -(\omega^2 + \alpha^2 - \beta^2) \cos \omega t + (\alpha/\omega)(\omega^2 + \alpha^2 + \beta^2) \sin \omega t + \exp(-\alpha t) [(\omega^2 + \alpha^2 - \beta^2) \cos \beta t - 2\alpha\beta \sin \beta t] \} / m[(\omega^2 + \alpha^2 - \beta^2)^2 + 4\alpha^2\beta^2].</math>
+</div>
+<div data-bbox="134 509 750 524" data-label="Text">
+<p>This last case is conveniently treated by writing the force in the complex form</p>
+</div>
+<div data-bbox="404 531 598 547" data-label="Equation-Block">
+<math display="block">F = F_0 \exp[(-\alpha + i\beta)t].</math>
+</div>
+<div data-bbox="133 555 858 596" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the final amplitude for the oscillations of a system under a force which is zero for <math>t &lt; 0</math>, <math>F_0 t/T</math> for <math>0 &lt; t &lt; T</math>, and <math>F_0</math> for <math>t &gt; T</math> (Fig. 24), if up to time <math>t = 0</math> the system is at rest in equilibrium.</p>
+</div>
+<div data-bbox="376 606 612 694" data-label="Figure"><img/></div>
+<div data-bbox="463 708 529 722" data-label="Caption">
+<p>FIG. 24</p>
+</div>
+<div data-bbox="135 740 858 769" data-label="Text">
+<p><b>SOLUTION.</b> During the interval <math>0 &lt; t &lt; T</math> the oscillations are determined by the initial condition as <math>x = (F_0/mT\omega^3)(\omega t - \sin \omega t)</math>. For <math>t &gt; T</math> we seek a solution in the form</p>
+</div>
+<div data-bbox="314 776 674 791" data-label="Equation-Block">
+<math display="block">x = c_1 \cos \omega(t - T) + c_2 \sin \omega(t - T) + F_0/m\omega^2.</math>
+</div>
+<div data-bbox="135 798 857 840" data-label="Text">
+<p>The continuity of <math>x</math> and <math>\dot{x}</math> at <math>t = T</math> gives <math>c_1 = -(F_0/mT\omega^3) \sin \omega T</math>, <math>c_2 = (F_0/mT\omega^3) \times x(1 - \cos \omega T)</math>. The amplitude is <math>a = \sqrt{(c_1^2 + c_2^2)} = (2F_0/mT\omega^3) \sin \frac{1}{2} \omega T</math>. This is the smaller, the more slowly the force <math>F_0</math> is applied (i.e. the greater <math>T</math>).</p>
+</div>
+<div data-bbox="135 849 858 877" data-label="Text">
+<p><b>PROBLEM 3.</b> The same as Problem 2, but for a constant force <math>F_0</math> which acts for a finite time <math>T</math> (Fig. 25).</p>
+</div>

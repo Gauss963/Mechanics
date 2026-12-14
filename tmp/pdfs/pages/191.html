@@ -1,0 +1,69 @@
+<div data-bbox="138 60 177 76" data-label="Page-Header">162</div>
+<div data-bbox="385 60 619 78" data-label="Page-Header">The Canonical Equations</div>
+<div data-bbox="822 60 862 79" data-label="Page-Header">§52</div>
+<div data-bbox="138 92 863 145" data-label="Text">
+<p><math>\lambda(t)</math> and <math>1/\omega(t)</math>. Here it should be remembered that the conclusion that <math>\Delta I</math> is exponentially small depends on the hypothesis that these functions have no real singularities.</p>
+</div>
+<div data-bbox="439 159 554 174" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="147 175 859 190" data-label="Text">
+<p><b>PROBLEM 1.</b> Estimate <math>\Delta I</math> for a harmonic oscillator with a frequency that varies slowly according to</p>
+</div>
+<div data-bbox="427 195 567 222" data-label="Equation-Block">
+<math display="block">\omega^2 = \omega_0^2 \frac{1 + ae^{\pi t}}{1 + e^{\pi t}}</math>
+</div>
+<div data-bbox="138 229 715 246" data-label="Text">
+<p>from <math>\omega_- = \omega_0</math> for <math>t = -\infty</math> to <math>\omega_+ = \sqrt{a\omega_0}</math> for <math>t = \infty</math> (<math>a &gt; 0, \alpha \ll \omega_0</math>). <math>\dagger</math></p>
+</div>
+<div data-bbox="155 258 717 273" data-label="Text">
+<p><b>SOLUTION.</b> Taking as the parameter <math>\lambda</math> the frequency <math>\omega</math> itself, we have</p>
+</div>
+<div data-bbox="383 277 613 308" data-label="Equation-Block">
+<math display="block">\frac{\dot{\lambda}}{\omega} = \frac{1}{2} \alpha \left( \frac{a}{e^{-\pi t} + a} - \frac{1}{e^{-\pi t} + 1} \right).</math>
+</div>
+<div data-bbox="136 313 861 361" data-label="Text">
+<p>This function has poles for <math>e^{-\alpha t} = -1</math> and <math>e^{-\alpha t} = -a</math>. Calculating the integral <math>\int \omega dt</math>, we find that the smallest value of <math>\operatorname{im} w_0</math> comes from one of the poles <math>\alpha t_0 = -\log(-a)</math>, and is</p>
+</div>
+<div data-bbox="396 362 603 397" data-label="Equation-Block">
+<math display="block">\begin{aligned} \operatorname{im} w_0 &amp;= \omega_0 \pi / \alpha \text{ for } a &gt; 1, \\ &amp;= \omega_0 \pi \sqrt{a} / \alpha \text{ for } a &lt; 1. \end{aligned}</math>
+</div>
+<div data-bbox="136 403 861 432" data-label="Text">
+<p>For a harmonic oscillator, <math>\Lambda \sim \sin 2w</math> (see §50, Problem), so that the series (51.3) reduces to two terms (with <math>l = \pm 2</math>). Thus, for a harmonic oscillator,</p>
+</div>
+<div data-bbox="422 437 584 453" data-label="Equation-Block">
+<math display="block">\Delta I \sim \exp(-2 \operatorname{im} w_0).</math>
+</div>
+<div data-bbox="133 461 859 490" data-label="Text">
+<p><b>PROBLEM 2.</b> A particle oscillates in a potential well. Determine how its energy varies under a frictional force <math>f_e = -\alpha \dot{x}</math> with a small coefficient <math>\alpha</math> (<math>x</math> being a Cartesian co-ordinate).</p>
+</div>
+<div data-bbox="133 487 859 515" data-label="Text">
+<p><b>SOLUTION.</b> We average (25.13) over the oscillation period, neglecting damping in the first approximation. Then</p>
+</div>
+<div data-bbox="282 525 714 561" data-label="Equation-Block">
+<math display="block">\frac{d\bar{E}}{dt} = -\alpha \bar{\chi}^2 = -\frac{\alpha}{T} \int_0^T \dot{\chi}^2 dt = -\frac{\alpha}{T} \oint \dot{x} dx = -\frac{2\pi\alpha}{mT} I(\bar{E}),</math>
+</div>
+<div data-bbox="135 569 860 598" data-label="Text">
+<p>where <math>I(\bar{E})</math> is the adiabatic invariant and <math>m</math> the mass of the particle. Expressing the oscillation period <math>T</math> in terms of <math>I</math> by (49.8) gives</p>
+</div>
+<div data-bbox="410 606 572 638" data-label="Equation-Block">
+<math display="block">\frac{dI}{d\bar{E}} = \frac{d\bar{E}}{dt} = -\alpha I/m.</math>
+</div>
+<div data-bbox="135 643 290 657" data-label="Text">
+<p>Integrating, we have</p>
+</div>
+<div data-bbox="411 668 858 685" data-label="Equation-Block">
+<math display="block">I(\bar{E}) = I(E_0) \exp(-\alpha I/m). \quad (1)</math>
+</div>
+<div data-bbox="134 695 860 725" data-label="Text">
+<p>This formula implicitly determines <math>\bar{E}(t)</math>. For a harmonic oscillator, it becomes (25.5). The solution is valid if <math>\alpha T/m \ll 1</math>.</p>
+</div>
+<div data-bbox="131 749 519 768" data-label="Section-Header">
+<h2>§52. Conditionally periodic motion</h2>
+</div>
+<div data-bbox="133 772 860 826" data-label="Text">
+<p>Let us consider a system with any number of degrees of freedom, executing a motion finite in all the co-ordinates, and assume that the variables can be completely separated in the Hamilton-Jacobi treatment. This means that,</p>
+</div>
+<div data-bbox="136 851 861 880" data-label="Footnote">
+<p><math>\dagger</math> The harmonic nature of the oscillator is shown by the fact that the oscillation frequency is independent of the energy.</p>
+</div>

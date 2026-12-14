@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\begin{scope}[rotate=32]
+\draw[track,fill=BodyBlue!5](0,0)ellipse(1.97 and .83);
+\draw[guide](0,0)ellipse(.39 and .83) (0,0)ellipse(1.97 and .19);
+\draw[Guide](-2.72,0)node[above left]{$A$}--(2.72,0)node[right=5pt]{$B$};
+\draw[vec](2.44,-.4)arc(-90:212:.17 and .4)node[above,yshift=16pt,xshift=-2pt]{$\dot\phi$};
+\end{scope}
+\draw[guide](0,-2.56)--(0,1.89)node[right]{$D$}(-2.307,-1.441)--(-.55,-1.441);
+\draw[Guide](-2.307,-1.441)--(-2.307,-2.53)--(2.307,-2.53)--(2.307,1.441) (0,-2.53)node[above right]{$C$}--(0,-3.6);
+\draw[ang](-1.7,-1.441)arc(0:32:.607);
+\node[AngleInk]at(-1.51,-1.67){$\alpha$};
+\draw[alt](.47,-3.14)arc(0:305:.47 and .17)node[right]{$\dot\theta$};
+\end{tikzpicture}

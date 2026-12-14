@@ -1,0 +1,45 @@
+<div data-bbox="139 61 178 78" data-label="Page-Header">136</div>
+<div data-bbox="383 61 614 80" data-label="Page-Header">The Canonical Equations</div>
+<div data-bbox="819 61 860 79" data-label="Page-Header">§42</div>
+<div data-bbox="139 96 859 132" data-label="Text">
+<p>If one of the functions <math>f</math> and <math>g</math> is one of the momenta or co-ordinates, the Poisson bracket reduces to a partial derivative:</p>
+</div>
+<div data-bbox="417 138 859 156" data-label="Equation-Block">
+<math display="block">[f, q_k] = \partial f / \partial p_k, \quad (42.11)</math>
+</div>
+<div data-bbox="407 161 859 180" data-label="Equation-Block">
+<math display="block">[f, p_k] = - \partial f / \partial q_k. \quad (42.12)</math>
+</div>
+<div data-bbox="139 186 859 257" data-label="Text">
+<p>Formula (42.11), for example, may be obtained by putting <math>g = q_k</math> in (42.5); the sum reduces to a single term, since <math>\partial q_k / \partial q_l = \delta_{kl}</math> and <math>\partial q_k / \partial p_l = 0</math>. Putting in (42.11) and (42.12) the function <math>f</math> equal to <math>q_i</math> and <math>p_i</math> we have, in particular,</p>
+</div>
+<div data-bbox="294 263 859 282" data-label="Equation-Block">
+<math display="block">[q_i, q_k] = 0, \quad [p_i, p_k] = 0, \quad [p_i, q_k] = \delta_{ik}. \quad (42.13)</math>
+</div>
+<div data-bbox="161 289 281 305" data-label="Text">
+<p>The relation</p>
+</div>
+<div data-bbox="316 311 859 331" data-label="Equation-Block">
+<math display="block">[f, [g, h]] + [g, [h, f]] + [h, [f, g]] = 0, \quad (42.14)</math>
+</div>
+<div data-bbox="138 337 859 549" data-label="Text">
+<p>known as <i>Jacobi's identity</i>, holds between the Poisson brackets formed from three functions <math>f</math>, <math>g</math> and <math>h</math>. To prove it, we first note the following result. According to the definition (42.5), the Poisson bracket <math>[f, g]</math> is a bilinear homogeneous function of the first derivatives of <math>f</math> and <math>g</math>. Hence the bracket <math>[h, [f, g]]</math>, for example, is a linear homogeneous function of the second derivatives of <math>f</math> and <math>g</math>. The left-hand side of equation (42.14) is therefore a linear homogeneous function of the second derivatives of all three functions <math>f</math>, <math>g</math> and <math>h</math>. Let us collect the terms involving the second derivatives of <math>f</math>. The first bracket contains no such terms, since it involves only the first derivatives of <math>f</math>. The sum of the second and third brackets may be symbolically written in terms of the linear differential operators <math>D_1</math> and <math>D_2</math>, defined by <math>D_1(\phi) = [g, \phi]</math>, <math>D_2(\phi) = [h, \phi]</math>. Then</p>
+</div>
+<div data-bbox="285 554 731 618" data-label="Equation-Block">
+<math display="block">\begin{aligned} [g, [h, f]] + [h, [f, g]] &amp;= [g, [h, f]] - [h, [g, f]] \\ &amp;= D_1[D_2(f)] - D_2[D_1(f)] \\ &amp;= (D_1 D_2 - D_2 D_1) f. \end{aligned}</math>
+</div>
+<div data-bbox="139 626 860 679" data-label="Text">
+<p>It is easy to see that this combination of linear differential operators cannot involve the second derivatives of <math>f</math>. The general form of the linear differential operators is</p>
+</div>
+<div data-bbox="315 681 681 727" data-label="Equation-Block">
+<math display="block">D_1 = \sum_k \xi_k \frac{\partial}{\partial x_k}, \quad D_2 = \sum_k \eta_k \frac{\partial}{\partial x_k},</math>
+</div>
+<div data-bbox="139 729 860 749" data-label="Text">
+<p>where <math>\xi_k</math> and <math>\eta_k</math> are arbitrary functions of the variables <math>x_1, x_2, \dots</math>. Then</p>
+</div>
+<div data-bbox="308 753 687 853" data-label="Equation-Block">
+<math display="block">\begin{aligned} D_1 D_2 &amp;= \sum_{k,l} \xi_k \eta_l \frac{\partial^2}{\partial x_k \partial x_l} + \sum_{k,l} \xi_k \frac{\partial \eta_l}{\partial x_k} \frac{\partial}{\partial x_l} \\ D_2 D_1 &amp;= \sum_{k,l} \eta_k \xi_l \frac{\partial^2}{\partial x_k \partial x_l} + \sum_{k,l} \eta_k \frac{\partial \xi_l}{\partial x_k} \frac{\partial}{\partial x_l}, \end{aligned}</math>
+</div>
+<div data-bbox="139 856 410 874" data-label="Text">
+<p>and the difference of these,</p>
+</div>

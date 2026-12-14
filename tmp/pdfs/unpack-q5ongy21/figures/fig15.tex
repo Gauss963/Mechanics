@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\coordinate(A)at(-1.56,0);\coordinate(B)at(1.21,0);\coordinate(C)at(78:2.3);
+\draw[Guide](0,0)circle(2.3);
+\draw[alt](A)node[below]{$A$}--(0,0)node[below]{$O$};
+\draw[alt](0,0)--(B)node[below]{$B$};
+\draw[track,->](A)--node[left=3pt]{$\mathbf p'_1$}(C)node[above]{$C$};
+\draw[track,->](C)--node[right=2pt]{$\mathbf p'_2$}(B);
+\draw[vec](0,0)--node[right]{$\mathbf n_0$}(C);
+\node[right]at(2.64,0){$\begin{aligned}\overrightarrow{OC}&=m\mathbf v,\\[4pt]\overrightarrow{AO}&=\frac{m_1}{m_1+m_2}(\mathbf p_1+\mathbf p_2),\\[4pt]\overrightarrow{OB}&=\frac{m_2}{m_1+m_2}(\mathbf p_1+\mathbf p_2).\end{aligned}$};
+\end{tikzpicture}

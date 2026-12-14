@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\coordinate(A)at(1.53,3.29);\coordinate(B)at(2.4,3);
+\draw[axisline](0,-.52)--(0,4.6)node[right]{$\delta\boldsymbol\phi$};
+\draw[guide](A)--(0,3)--(B);
+\draw[alt](0,0)node[below left]{$O$}--(A);
+\draw[track,->](0,0)--node[right=2pt]{$\mathbf r$}(B);
+\draw[vec](B)--node[above]{$\delta\mathbf r$}(A);
+\draw[ang](0,.86)arc(90:51.34:.86);
+\node[AngleInk]at(79:1.22){$\theta$};
+\draw[ang](.79,3)arc(0:10.73:.79);
+\node[AngleInk]at(.68,3.53){$\delta\phi$};
+\end{tikzpicture}

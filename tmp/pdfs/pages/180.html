@@ -1,0 +1,60 @@
+<div data-bbox="137 61 175 79" data-label="Page-Header">
+<p>§48</p>
+</div>
+<div data-bbox="371 61 620 80" data-label="Page-Header">
+<p><i>Separation of the variables</i></p>
+</div>
+<div data-bbox="816 61 857 78" data-label="Page-Header">
+<p>151</p>
+</div>
+<div data-bbox="135 96 859 183" data-label="Text">
+<p>To make the variables separable in the Hamilton-Jacobi equation the co-ordinates must be appropriately chosen. We shall consider some examples of separating the variables in different co-ordinates, which may be of physical interest in connection with problems of the motion of a particle in various external fields.</p>
+</div>
+<div data-bbox="156 184 859 203" data-label="Text">
+<p>(1) <i>Spherical co-ordinates.</i> In these co-ordinates <math>(r, \theta, \phi)</math>, the Hamiltonian is</p>
+</div>
+<div data-bbox="282 211 703 250" data-label="Equation-Block">
+<math display="block">H = \frac{1}{2m} \left( p_r^2 + \frac{p_\theta^2}{r^2} + \frac{p_\phi^2}{r^2 \sin^2 \theta} \right) + U(r, \theta, \phi),</math>
+</div>
+<div data-bbox="135 260 489 278" data-label="Text">
+<p>and the variables can be separated if</p>
+</div>
+<div data-bbox="360 287 610 325" data-label="Equation-Block">
+<math display="block">U = a(r) + \frac{b(\theta)}{r^2} + \frac{c(\phi)}{r^2 \sin^2 \theta},</math>
+</div>
+<div data-bbox="135 335 860 372" data-label="Text">
+<p>where <math>a(r)</math>, <math>b(\theta)</math>, <math>c(\phi)</math> are arbitrary functions. The last term in this expression for <math>U</math> is unlikely to be of physical interest, and we shall therefore take</p>
+</div>
+<div data-bbox="407 379 860 398" data-label="Equation-Block">
+<math display="block">U = a(r) + b(\theta)/r^2. \quad (48.8)</math>
+</div>
+<div data-bbox="158 408 769 427" data-label="Text">
+<p>In this case the Hamilton-Jacobi equation for the function <math>S_0</math> is</p>
+</div>
+<div data-bbox="159 435 816 475" data-label="Equation-Block">
+<math display="block">\frac{1}{2m} \left( \frac{\partial S_0}{\partial r} \right)^2 + a(r) + \frac{1}{2mr^2} \left[ \left( \frac{\partial S_0}{\partial \theta} \right)^2 + 2mb(\theta) \right] + \frac{1}{2mr^2 \sin^2 \theta} \left( \frac{\partial S_0}{\partial \phi} \right)^2 = E.</math>
+</div>
+<div data-bbox="136 484 863 521" data-label="Text">
+<p>Since the co-ordinate <math>\phi</math> is cyclic, we seek a solution in the form <math>S_0 = p_\phi \phi + S_1(r) + S_2(\theta)</math>, obtaining for the functions <math>S_1(r)</math> and <math>S_2(\theta)</math> the equations</p>
+</div>
+<div data-bbox="334 528 636 613" data-label="Equation-Block">
+<math display="block">\begin{aligned} \left( \frac{dS_2}{d\theta} \right)^2 + 2mb(\theta) + \frac{p_\phi^2}{\sin^2 \theta} &amp;= \beta, \\ \frac{1}{2m} \left( \frac{dS_1}{dr} \right)^2 + a(r) + \frac{\beta}{2mr^2} &amp;= E. \end{aligned}</math>
+</div>
+<div data-bbox="137 624 366 643" data-label="Text">
+<p>Integration gives finally</p>
+</div>
+<div data-bbox="252 646 860 695" data-label="Equation-Block">
+<math display="block">\begin{aligned} S = &amp; -Et + p_\phi \phi + \int \sqrt{\beta - 2mb(\theta) - p_\phi^2/\sin^2 \theta} d\theta + \\ &amp; + \int \sqrt{\{2m[E - a(r)] - \beta/r^2\}} dr. \end{aligned} \quad (48.9)</math>
+</div>
+<div data-bbox="135 705 860 759" data-label="Text">
+<p>The arbitrary constants in (48.9) are <math>p_\phi</math>, <math>\beta</math> and <math>E</math>; on differentiating with respect to these and equating the results to other constants, we have the general solution of the equations of motion.</p>
+</div>
+<div data-bbox="135 758 860 810" data-label="Text">
+<p>(2) <i>Parabolic co-ordinates.</i> The passage from cylindrical co-ordinates (here denoted by <math>\rho, \phi, z</math>) to parabolic co-ordinates <math>\xi, \eta, \phi</math> is effected by the formulae</p>
+</div>
+<div data-bbox="336 815 860 835" data-label="Equation-Block">
+<math display="block">z = \frac{1}{2}(\xi - \eta), \quad \rho = \sqrt{(\xi \eta)}. \quad (48.10)</math>
+</div>
+<div data-bbox="136 842 860 878" data-label="Text">
+<p>The co-ordinates <math>\xi</math> and <math>\eta</math> take values from 0 to <math>\infty</math>; the surfaces of constant <math>\xi</math> and <math>\eta</math> are easily seen to be two families of paraboloids of revolution, with</p>
+</div>

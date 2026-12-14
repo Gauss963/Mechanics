@@ -1,0 +1,43 @@
+<div data-bbox="143 61 171 78" data-label="Page-Header">30</div>
+<div data-bbox="322 61 676 80" data-label="Page-Header">Integration of the Equations of Motion</div>
+<div data-bbox="818 61 858 79" data-label="Page-Header">§14</div>
+<div data-bbox="442 98 553 111" data-label="Section-Header">PROBLEM</div>
+<div data-bbox="140 119 858 148" data-label="Text">
+<p>A system consists of one particle of mass <math>M</math> and <math>n</math> particles with equal masses <math>m</math>. Eliminate the motion of the centre of mass and so reduce the problem to one involving <math>n</math> particles.</p>
+</div>
+<div data-bbox="139 154 858 210" data-label="Text">
+<p>SOLUTION. Let <math>\mathbf{R}</math> be the radius vector of the particle of mass <math>M</math>, and <math>\mathbf{R}_a</math> (<math>a = 1, 2, \dots, n</math>) those of the particles of mass <math>m</math>. We put <math>\mathbf{r}_a \equiv \mathbf{R}_a - \mathbf{R}</math> and take the origin to be at the centre of mass: <math>M\mathbf{R} + m\Sigma\mathbf{R}_a = 0</math>. Hence <math>\mathbf{R} = -(m/\mu)\Sigma\mathbf{r}_a</math>, where <math>\mu \equiv M + nm</math>; <math>\mathbf{R}_a = \mathbf{R} + \mathbf{r}_a</math>. Substitution in the Lagrangian <math>L = \frac{1}{2}M\mathbf{R}^2 + \frac{1}{2}m\Sigma\mathbf{R}_a^2 - U</math> gives</p>
+</div>
+<div data-bbox="270 223 721 262" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2}m \sum_a \mathbf{v}_a^2 - \frac{1}{2}(m^2/\mu) \left( \sum_a \mathbf{v}_a \right)^2 - U, \text{ where } \mathbf{v}_a \equiv \dot{\mathbf{r}}_a.</math>
+</div>
+<div data-bbox="139 274 857 302" data-label="Text">
+<p>The potential energy depends only on the distances between the particles, and so can be written as a function of the <math>\mathbf{r}_a</math>.</p>
+</div>
+<div data-bbox="142 315 463 334" data-label="Section-Header">
+<h3>§14. Motion in a central field</h3>
+</div>
+<div data-bbox="139 337 857 442" data-label="Text">
+<p>On reducing the two-body problem to one of the motion of a single body, we arrive at the problem of determining the motion of a single particle in an external field such that its potential energy depends only on the distance <math>\mathbf{r}</math> from some fixed point. This is called a <i>central field</i>. The force acting on the particle is <math>\mathbf{F} = -\partial U(\mathbf{r})/\partial \mathbf{r} = -(dU/d\mathbf{r})\mathbf{r}/\mathbf{r}</math>; its magnitude is likewise a function of <math>\mathbf{r}</math> only, and its direction is everywhere that of the radius vector.</p>
+</div>
+<div data-bbox="139 442 857 529" data-label="Text">
+<p>As has already been shown in §9, the angular momentum of any system relative to the centre of such a field is conserved. The angular momentum of a single particle is <math>\mathbf{M} = \mathbf{r} \times \mathbf{p}</math>. Since <math>\mathbf{M}</math> is perpendicular to <math>\mathbf{r}</math>, the constancy of <math>\mathbf{M}</math> shows that, throughout the motion, the radius vector of the particle lies in the plane perpendicular to <math>\mathbf{M}</math>.</p>
+</div>
+<div data-bbox="139 529 857 565" data-label="Text">
+<p>Thus the path of a particle in a central field lies in one plane. Using polar co-ordinates <math>r, \phi</math> in that plane, we can write the Lagrangian as</p>
+</div>
+<div data-bbox="378 573 857 593" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2}m(\dot{r}^2 + r^2\phi^2) - U(r); \quad (14.1)</math>
+</div>
+<div data-bbox="139 603 857 727" data-label="Text">
+<p>see (4.5). This function does not involve the co-ordinate <math>\phi</math> explicitly. Any generalised co-ordinate <math>q_i</math> which does not appear explicitly in the Lagrangian is said to be <i>cyclic</i>. For such a co-ordinate we have, by Lagrange's equation, <math>(d/dt) \partial L / \partial \dot{q}_i = \partial L / \partial q_i = 0</math>, so that the corresponding generalised momentum <math>\dot{p}_i = \partial L / \partial \dot{q}_i</math> is an integral of the motion. This leads to a considerable simplification of the problem of integrating the equations of motion when there are cyclic co-ordinates.</p>
+</div>
+<div data-bbox="139 727 857 779" data-label="Text">
+<p>In the present case, the generalised momentum <math>\dot{p}_\phi = mr^2\phi</math> is the same as the angular momentum <math>M_z = M</math> (see (9.6)), and we return to the known law of conservation of angular momentum:</p>
+</div>
+<div data-bbox="386 788 857 808" data-label="Equation-Block">
+<math display="block">M = mr^2\phi = \text{constant.} \quad (14.2)</math>
+</div>
+<div data-bbox="139 819 857 872" data-label="Text">
+<p>This law has a simple geometrical interpretation in the plane motion of a single particle in a central field. The expression <math>\frac{1}{2}r \cdot rd\phi</math> is the area of the sector bounded by two neighbouring radius vectors and an element of the path</p>
+</div>

@@ -1,0 +1,53 @@
+<div data-bbox="138 60 167 76" data-label="Page-Header">40</div>
+<div data-bbox="321 60 680 79" data-label="Page-Header">Integration of the Equations of Motion</div>
+<div data-bbox="816 61 856 79" data-label="Page-Header">§15</div>
+<div data-bbox="138 95 477 110" data-label="Text">
+<p>The parameter <math>\eta</math> varies from <math>-\infty</math> to <math>+\infty</math>.</p>
+</div>
+<div data-bbox="154 116 757 132" data-label="Text">
+<p>PROBLEM 2. Integrate the equations of motion for a particle in a central field</p>
+</div>
+<div data-bbox="399 138 593 154" data-label="Equation-Block">
+<math display="block">U = -\alpha/r^2 \quad (\alpha &gt; 0).</math>
+</div>
+<div data-bbox="154 160 856 177" data-label="Text">
+<p>SOLUTION. From formulae (14.6) and (14.7) we have, if <math>\phi</math> and <math>t</math> are appropriately measured,</p>
+</div>
+<div data-bbox="151 181 738 283" data-label="List-Group">
+<p>(a) for <math>E &gt; 0</math> and <math>M^2/2m &gt; \alpha</math>, <math>\frac{1}{r} = \sqrt{\frac{2mE}{M^2 - 2m\alpha}} \cos\left[\phi \sqrt{\left(1 - \frac{2m\alpha}{M^2}\right)}\right]</math>,<br/>
+  (b) for <math>E &gt; 0</math> and <math>M^2/2m &lt; \alpha</math>, <math>\frac{1}{r} = \sqrt{\frac{2mE}{2m\alpha - M^2}} \sinh\left[\phi \sqrt{\left(\frac{2m\alpha}{M^2} - 1\right)}\right]</math>,<br/>
+  (c) for <math>E &lt; 0</math> and <math>M^2/2m &lt; \alpha</math>, <math>\frac{1}{r} = \sqrt{\frac{2m|E|}{2m\alpha - M^2}} \cosh\left[\phi \sqrt{\left(\frac{2m\alpha}{M^2} - 1\right)}\right]</math>.</p>
+</div>
+<div data-bbox="136 288 273 303" data-label="Text">
+<p>In all three cases</p>
+</div>
+<div data-bbox="362 308 621 339" data-label="Equation-Block">
+<math display="block">t = \frac{1}{E} \sqrt{\left[\frac{1}{2}m\left(Er^2 - \frac{M^2}{2m} + \alpha\right)\right]}.</math>
+</div>
+<div data-bbox="134 345 857 374" data-label="Text">
+<p>In cases (b) and (c) the particle "falls" to the centre along a path which approaches the origin as <math>\phi \rightarrow \infty</math>. The fall from a given value of <math>r</math> takes place in a finite time, namely</p>
+</div>
+<div data-bbox="311 378 682 409" data-label="Equation-Block">
+<math display="block">\frac{1}{E} \sqrt{\left(\frac{1}{2}m\right) \left(\sqrt{\left(\alpha - \frac{M^2}{2m} + Er^2\right)} - \sqrt{\left(\alpha - \frac{M^2}{2m}\right)}\right)}.</math>
+</div>
+<div data-bbox="134 414 857 457" data-label="Text">
+<p>PROBLEM 3. When a small correction <math>\delta U(r)</math> is added to the potential energy <math>U = -\alpha/r</math>, the paths of finite motion are no longer closed, and at each revolution the perihelion is displaced through a small angle <math>\delta\phi</math>. Find <math>\delta\phi</math> when (a) <math>\delta U = \beta/r^2</math>, (b) <math>\delta U = \gamma/r^3</math>.</p>
+</div>
+<div data-bbox="136 463 857 491" data-label="Text">
+<p>SOLUTION. When <math>r</math> varies from <math>r_{\min}</math> to <math>r_{\max}</math> and back, the angle <math>\phi</math> varies by an amount (14.10), which we write as</p>
+</div>
+<div data-bbox="314 508 678 554" data-label="Equation-Block">
+<math display="block">\Delta\phi = -2 \frac{\partial}{\partial M} \int_{r_{\min}}^{r_{\max}} \sqrt{\left[2m(E-U) - \frac{M^2}{r^2}\right]} dr,</math>
+</div>
+<div data-bbox="136 559 859 600" data-label="Text">
+<p>in order to avoid the occurrence of spurious divergences. We put <math>U = -\alpha/r + \delta U</math>, and expand the integrand in powers of <math>\delta U</math>; the zero-order term in the expansion gives <math>2\pi</math>, and the first-order term gives the required change <math>\delta\phi</math>:</p>
+</div>
+<div data-bbox="241 616 860 670" data-label="Equation-Block">
+<math display="block">\delta\phi = \frac{\partial}{\partial M} \int_{r_{\min}}^{r_{\max}} \frac{2m\delta U dr}{\sqrt{\left[2m\left(E + \frac{\alpha}{r}\right) - \frac{M^2}{r^2}\right]}} = \frac{\partial}{\partial M} \left(\frac{2m}{M} \int_0^\pi r^2 \delta U d\phi\right), \quad (1)</math>
+</div>
+<div data-bbox="138 677 860 705" data-label="Text">
+<p>where we have changed from the integration over <math>r</math> to one over <math>\phi</math>, along the path of the "unperturbed" motion.</p>
+</div>
+<div data-bbox="138 702 860 745" data-label="Text">
+<p>In case (a), the integration in (1) is trivial: <math>\delta\phi = -2\pi\beta m/M^2 = -2\pi\beta/\alpha p</math>, where <math>2p</math> (15.4) is the latus rectum of the unperturbed ellipse. In case (b) <math>r^2 \delta U = \gamma/r</math> and, with <math>1/r_1^4</math> given by (15.5), we have <math>\delta\phi = -6\pi\alpha\gamma m^2/M^4 = -6\pi\gamma/\alpha p^2</math>.</p>
+</div>

@@ -1,0 +1,5 @@
+import convert as c,sys
+a,b=map(int,sys.argv[1:])
+with open('tmp/pdfs/part.tex','w') as f:
+ for c.i in range(a,b+1):
+  f.write(f'\n% Source PDF {c.i}\n'+c.page()+'\n')

@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+\foreach \a/\l/\z in {206/X/2,0/Y/6,90/Z/2.3}\draw[axisline](0,0)--(\a:\z)node[above]{$\l$};
+\node[below]at(-.17,0){$O$};
+\draw[track](0,0)--(4.4,.96) (0,0)--(4.4,-.96) (4.4,0)ellipse(.31 and .96);
+\draw[guide](0,0)--(4.4,-.96)node[below]{$A$};
+\draw[ang](206:.83)arc(206:347.7:.83)node[midway,below]{$\theta$};
+\draw[alt](.22,.09)--node[pos=.87,above,inner sep=1pt]{$a$}(2.86,.09);
+\end{tikzpicture}

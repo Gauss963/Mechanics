@@ -1,0 +1,66 @@
+<div data-bbox="139 60 179 77" data-label="Page-Header">142</div>
+<div data-bbox="383 60 614 79" data-label="Page-Header">The Canonical Equations</div>
+<div data-bbox="819 60 859 79" data-label="Page-Header">§44</div>
+<div data-bbox="137 95 321 114" data-label="Text">
+<p>substituting this in</p>
+</div>
+<div data-bbox="370 115 612 155" data-label="Equation-Block">
+<math display="block">\sum_i p_i dq_i = \sum_{i,k} a_{ik} \frac{dq_k}{dt} dq_i,</math>
+</div>
+<div data-bbox="137 164 436 182" data-label="Text">
+<p>we find the abbreviated action:</p>
+</div>
+<div data-bbox="336 191 857 225" data-label="Equation-Block">
+<math display="block">S_0 = \int \sqrt{[2(E-U) \sum_{i,k} a_{ik} dq_i dq_k]}. \quad (44.9)</math>
+</div>
+<div data-bbox="137 229 857 285" data-label="Text">
+<p>In particular, for a single particle the kinetic energy is <math>T = \frac{1}{2} m(dl/dt)^2</math>, where <math>m</math> is the mass of the particle and <math>dl</math> an element of its path; the variational principle which determines the path is</p>
+</div>
+<div data-bbox="374 292 857 319" data-label="Equation-Block">
+<math display="block">\delta \int \sqrt{[2m(E-U)]} dl = 0, \quad (44.10)</math>
+</div>
+<div data-bbox="137 326 857 362" data-label="Text">
+<p>where the integral is taken between two given points in space. This form is due to JACOBI.</p>
+</div>
+<div data-bbox="137 361 857 416" data-label="Text">
+<p>In free motion of the particle, <math>U = 0</math>, and (44.10) gives the trivial result <math>\delta \int dl = 0</math>, i.e. the particle moves along the shortest path between the two given points, i.e. in a straight line.</p>
+</div>
+<div data-bbox="137 414 857 451" data-label="Text">
+<p>Let us return now to the expression (44.3) for the action and vary it with respect to the parameter <math>E</math>. We have</p>
+</div>
+<div data-bbox="349 462 660 500" data-label="Equation-Block">
+<math display="block">\delta S = \frac{\partial S_0}{\partial E} \delta E - (t-t_0) \delta E - E \delta t;</math>
+</div>
+<div data-bbox="137 512 443 531" data-label="Text">
+<p>substituting in (44.2), we obtain</p>
+</div>
+<div data-bbox="423 539 856 559" data-label="Equation-Block">
+<math display="block">\partial S_0 / \partial E = t - t_0. \quad (44.11)</math>
+</div>
+<div data-bbox="137 565 696 585" data-label="Text">
+<p>When the abbreviated action has the form (44.9), this gives</p>
+</div>
+<div data-bbox="314 595 856 623" data-label="Equation-Block">
+<math display="block">\int \sqrt{[\sum a_{ik} dq_i dq_k / 2(E-U)]} = t - t_0, \quad (44.12)</math>
+</div>
+<div data-bbox="137 628 856 665" data-label="Text">
+<p>which is just the integral of equation (44.8). Together with the equation of the path, it entirely determines the motion.</p>
+</div>
+<div data-bbox="438 702 550 717" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="154 724 786 741" data-label="Text">
+<p>Derive the differential equation of the path from the variational principle (44.10).</p>
+</div>
+<div data-bbox="154 746 498 762" data-label="Text">
+<p>SOLUTION. Effecting the variation, we have</p>
+</div>
+<div data-bbox="231 767 755 798" data-label="Equation-Block">
+<math display="block">\delta \int \sqrt{(E-U)} dl = - \int \left\{ \frac{\partial U}{\partial r} \cdot \frac{\delta r}{2\sqrt{(E-U)}} dl - \sqrt{(E-U)} \frac{dr}{dl} \cdot d\delta r \right\}.</math>
+</div>
+<div data-bbox="137 802 856 845" data-label="Text">
+<p>In the second term we have used the fact that <math>dl^2 = dr^2</math> and therefore <math>dl d\delta l = dr \cdot d\delta r</math>. Integrating this term by parts and then equating to zero the coefficient of <math>\delta r</math> in the integrand, we obtain the differential equation of the path:</p>
+</div>
+<div data-bbox="321 850 666 880" data-label="Equation-Block">
+<math display="block">2\sqrt{(E-U)} \frac{d}{dl} \left[ \sqrt{(E-U)} \frac{dr}{dl} \right] = -\partial U / \partial r.</math>
+</div>

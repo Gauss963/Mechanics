@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics]
+\foreach \y/\lab in {0/{},-1.54/{(a)},-2.56/{(b)},-3.58/{(c)}}{
+\draw[track](-2,\y)--(2,\y)node[right=18pt,black]{\lab};
+\foreach \x in {-2,0,2}\node[pt]at(\x,\y){};
+}
+\foreach \x/\k/\a in {-2/3/A,0/2/B,2/1/A}{\node[above]at(\x,0){$\k$};\node[below]at(\x,0){$\a$};}
+\foreach \x in {-1,1}\node[above]at(\x,0){$l$};
+\foreach \x in {-2,2}{
+\draw[vec](\x,-1.54)--++(.49,0);
+\draw[vec](\x,-2.56)--++({.28*\x},0);
+\draw[vec](\x,-3.58)--++(0,-.62);}
+\draw[alt](0,-1.54)--++(-.7,0);
+\draw[alt](0,-3.58)--++(0,.65);
+\end{tikzpicture}

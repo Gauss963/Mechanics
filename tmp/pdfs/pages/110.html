@@ -1,0 +1,48 @@
+<div data-bbox="139 60 177 78" data-label="Page-Header">§27</div>
+<div data-bbox="398 60 596 78" data-label="Page-Header">Parametric resonance</div>
+<div data-bbox="828 60 859 78" data-label="Page-Header">81</div>
+<div data-bbox="136 95 861 131" data-label="Text">
+<p>constants: <math>x_1(t+T) = \mu_1 x_1(t)</math>, <math>x_2(t+T) = \mu_2 x_2(t)</math>. The most general functions having this property are</p>
+</div>
+<div data-bbox="278 140 863 160" data-label="Equation-Block">
+<math display="block">x_1(t) = \mu_1^{t/T} \Pi_1(t), \quad x_2(t) = \mu_2^{t/T} \Pi_2(t), \quad (27.3)</math>
+</div>
+<div data-bbox="138 169 808 189" data-label="Text">
+<p>where <math>\Pi_1(t)</math>, <math>\Pi_2(t)</math> are purely periodic functions of time with period <math>T</math>.</p>
+</div>
+<div data-bbox="136 187 860 242" data-label="Text">
+<p>The constants <math>\mu_1</math> and <math>\mu_2</math> in these functions must be related in a certain way. Multiplying the equations <math>\ddot{x}_1 + \omega^2(t)x_1 = 0</math>, <math>\ddot{x}_2 + \omega^2(t)x_2 = 0</math> by <math>x_2</math> and <math>x_1</math> respectively and subtracting, we have <math>\ddot{x}_1 x_2 - \ddot{x}_2 x_1 = d(\ddot{x}_1 x_2 - x_1 \ddot{x}_2)dt = 0</math>, or</p>
+</div>
+<div data-bbox="387 251 863 269" data-label="Equation-Block">
+<math display="block">\ddot{x}_1 x_2 - x_1 \ddot{x}_2 = \text{constant}. \quad (27.4)</math>
+</div>
+<div data-bbox="136 280 860 335" data-label="Text">
+<p>For any functions <math>x_1(t)</math>, <math>x_2(t)</math> of the form (27.3), the expression on the left-hand side of (27.4) is multiplied by <math>\mu_1 \mu_2</math> when <math>t</math> is replaced by <math>t+T</math>. Hence it is clear that, if equation (27.4) is to hold, we must have</p>
+</div>
+<div data-bbox="447 344 861 362" data-label="Equation-Block">
+<math display="block">\mu_1 \mu_2 = 1. \quad (27.5)</math>
+</div>
+<div data-bbox="136 374 861 497" data-label="Text">
+<p>Further information about the constants <math>\mu_1, \mu_2</math> can be obtained from the fact that the coefficients in equation (27.2) are real. If <math>x(t)</math> is any integral of such an equation, then the complex conjugate function <math>x^*(t)</math> must also be an integral. Hence it follows that <math>\mu_1, \mu_2</math> must be the same as <math>\mu_1^*, \mu_2^*</math>, i.e. either <math>\mu_1 = \mu_2^*</math> or <math>\mu_1</math> and <math>\mu_2</math> are both real. In the former case, (27.5) gives <math>\mu_1 = 1/\mu_1^*</math>, i.e. <math>|\mu_1|^2 = |\mu_2|^2 = 1</math>: the constants <math>\mu_1</math> and <math>\mu_2</math> are of modulus unity.</p>
+</div>
+<div data-bbox="159 496 787 515" data-label="Text">
+<p>In the other case, two independent integrals of equation (27.2) are</p>
+</div>
+<div data-bbox="301 523 863 543" data-label="Equation-Block">
+<math display="block">x_1(t) = \mu^{t/T} \Pi_1(t), \quad x_2(t) = \mu^{-t/T} \Pi_2(t), \quad (27.6)</math>
+</div>
+<div data-bbox="136 554 861 643" data-label="Text">
+<p>with a positive or negative real value of <math>\mu</math> (<math>|\mu| \neq 1</math>). One of these functions (<math>x_1</math> or <math>x_2</math> according as <math>|\mu| &gt; 1</math> or <math>|\mu| &lt; 1</math>) increases exponentially with time. This means that the system at rest in equilibrium (<math>x = 0</math>) is unstable: any deviation from this state, however small, is sufficient to lead to a rapidly increasing displacement <math>x</math>. This is called <i>parametric resonance</i>.</p>
+</div>
+<div data-bbox="136 642 861 711" data-label="Text">
+<p>It should be noticed that, when the initial values of <math>x</math> and <math>\dot{x}</math> are exactly zero, they remain zero, unlike what happens in ordinary resonance (§22), in which the displacement increases with time (proportionally to <math>t</math>) even from initial values of zero.</p>
+</div>
+<div data-bbox="136 711 861 765" data-label="Text">
+<p>Let us determine the conditions for parametric resonance to occur in the important case where the function <math>\omega(t)</math> differs only slightly from a constant value <math>\omega_0</math> and is a simple periodic function:</p>
+</div>
+<div data-bbox="380 776 863 796" data-label="Equation-Block">
+<math display="block">\omega^2(t) = \omega_0^2(1 + h \cos \gamma t), \quad (27.7)</math>
+</div>
+<div data-bbox="136 807 860 878" data-label="Text">
+<p>where the constant <math>h \ll 1</math>; we shall suppose <math>h</math> positive, as may always be done by suitably choosing the origin of time. As we shall see below, parametric resonance is strongest if the frequency of the function <math>\omega(t)</math> is nearly twice <math>\omega_0</math>. Hence we put <math>\gamma = 2\omega_0 + \epsilon</math>, where <math>\epsilon \ll \omega_0</math>.</p>
+</div>

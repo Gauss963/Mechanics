@@ -1,0 +1,36 @@
+<div data-bbox="136 61 176 78" data-label="Page-Header">148</div>
+<div data-bbox="379 61 612 80" data-label="Page-Header">The Canonical Equations</div>
+<div data-bbox="816 61 856 80" data-label="Page-Header">§47</div>
+<div data-bbox="134 96 856 147" data-label="Text">
+<p>Like Lagrange's equations and the canonical equations, the Hamilton-Jacobi equation is the basis of a general method of integrating the equations of motion.</p>
+</div>
+<div data-bbox="134 148 856 255" data-label="Text">
+<p>Before describing this method, we should recall the fact that every first-order partial differential equation has a solution depending on an arbitrary function; such a solution is called the <i>general integral</i> of the equation. In mechanical applications, the general integral of the Hamilton-Jacobi equation is less important than a <i>complete integral</i>, which contains as many independent arbitrary constants as there are independent variables.</p>
+</div>
+<div data-bbox="134 255 856 360" data-label="Text">
+<p>The independent variables in the Hamilton-Jacobi equation are the time and the co-ordinates. For a system with <math>s</math> degrees of freedom, therefore, a complete integral of this equation must contain <math>s+1</math> arbitrary constants. Since the function <math>S</math> enters the equation only through its derivatives, one of these constants is additive, so that a complete integral of the Hamilton-Jacobi equation is</p>
+</div>
+<div data-bbox="333 374 856 393" data-label="Equation-Block">
+<math display="block">S = f(t, q_1, \dots, q_s; \alpha_1, \dots, \alpha_s) + A, \quad (47.2)</math>
+</div>
+<div data-bbox="134 401 589 420" data-label="Text">
+<p>where <math>\alpha_1, \dots, \alpha_s</math> and <math>A</math> are arbitrary constants.†</p>
+</div>
+<div data-bbox="134 419 856 611" data-label="Text">
+<p>Let us now ascertain the relation between a complete integral of the Hamilton-Jacobi equation and the solution of the equations of motion which is of interest. To do this, we effect a canonical transformation from the variables <math>q</math>, <math>p</math> to new variables, taking the function <math>f(t, q; \alpha)</math> as the generating function, and the quantities <math>\alpha_1, \alpha_2, \dots, \alpha_s</math> as the new momenta. Let the new co-ordinates be <math>\beta_1, \beta_2, \dots, \beta_s</math>. Since the generating function depends on the old co-ordinates and the new momenta, we use formulae (45.8): <math>p_t = \partial f / \partial q_t</math>, <math>\beta_t = \partial f / \partial \alpha_t</math>, <math>H' = H + \partial f / \partial t</math>. But since the function <math>f</math> satisfies the Hamilton-Jacobi equation, we see that the new Hamiltonian is zero: <math>H' = H + \partial f / \partial t = H + \partial S / \partial t = 0</math>. Hence the canonical equations in the new variables are <math>\dot{\alpha}_t = 0</math>, <math>\dot{\beta}_t = 0</math>, whence</p>
+</div>
+<div data-bbox="322 625 856 644" data-label="Equation-Block">
+<math display="block">\alpha_t = \text{constant}, \quad \beta_t = \text{constant}. \quad (47.3)</math>
+</div>
+<div data-bbox="134 651 856 705" data-label="Text">
+<p>By means of the <math>s</math> equations <math>\partial f / \partial \alpha_t = \beta_t</math>, the <math>s</math> co-ordinates <math>q</math> can be expressed in terms of the time and the <math>2s</math> constants <math>\alpha</math> and <math>\beta</math>. This gives the general integral of the equations of motion.</p>
+</div>
+<div data-bbox="134 732 856 814" data-label="Footnote">
+<p>† Although the general integral of the Hamilton-Jacobi equation is not needed here, we may show how it can be found from a complete integral. To do this, we regard <math>A</math> as an arbitrary function of the remaining constants: <math>S = f(t, q_1, \dots, q_s; \alpha_1, \dots, \alpha_s) + A(\alpha_1, \dots, \alpha_s)</math>. Replacing the <math>\alpha_t</math> by functions of co-ordinates and time given by the <math>s</math> conditions <math>\partial S / \partial \alpha_t = 0</math>, we obtain the general integral in terms of the arbitrary function <math>A(\alpha_1, \dots, \alpha_s)</math>. For, when the function <math>S</math> is obtained in this manner, we have</p>
+</div>
+<div data-bbox="306 817 668 852" data-label="Equation-Block">
+<math display="block">\frac{\partial S}{\partial q_t} = \left( \frac{\partial S}{\partial q_t} \right)_\alpha + \sum_k \left( \frac{\partial S}{\partial \alpha_k} \right)_q \frac{\partial \alpha_k}{\partial q_t} = \left( \frac{\partial S}{\partial q_t} \right)_\alpha.</math>
+</div>
+<div data-bbox="138 853 859 896" data-label="Footnote">
+<p>The quantities <math>(\partial S / \partial q_t)_\alpha</math> satisfy the Hamilton-Jacobi equation, since the function <math>S(t, q; \alpha)</math> is assumed to be a complete integral of that equation. The quantities <math>\partial S / \partial q_t</math> therefore satisfy the same equation.</p>
+</div>

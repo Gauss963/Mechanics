@@ -1,0 +1,66 @@
+<div data-bbox="138 61 168 78" data-label="Page-Header">76</div>
+<div data-bbox="412 61 583 78" data-label="Page-Header">Small Oscillations</div>
+<div data-bbox="818 61 859 80" data-label="Page-Header">§25</div>
+<div data-bbox="137 96 860 202" data-label="Text">
+<p>If <math>\lambda \ll \omega_0</math>, the amplitude of the damped oscillation is almost unchanged during the period <math>2\pi/\omega</math>. It is then meaningful to consider the mean values (over the period) of the squared co-ordinates and velocities, neglecting the change in <math>\exp(-\lambda t)</math> when taking the mean. These mean squares are evidently proportional to <math>\exp(-2\lambda t)</math>. Hence the mean energy of the system decreases as</p>
+</div>
+<div data-bbox="403 203 862 223" data-label="Equation-Block">
+<math display="block">E = E_0 \exp(-2\lambda t), \quad (25.5)</math>
+</div>
+<div data-bbox="137 229 541 249" data-label="Text">
+<p>where <math>E_0</math> is the initial value of the energy.</p>
+</div>
+<div data-bbox="137 247 859 283" data-label="Text">
+<p>Next, let <math>\lambda &gt; \omega_0</math>. Then the values of <math>r</math> are both real and negative. The general form of the solution is</p>
+</div>
+<div data-bbox="177 288 860 308" data-label="Equation-Block">
+<math display="block">x = c_1 \exp\{-[\lambda - \sqrt{(\lambda^2 - \omega_0^2)}]t\} + c_2 \exp\{-[\lambda + \sqrt{(\lambda^2 - \omega_0^2)}]t\}. \quad (25.6)</math>
+</div>
+<div data-bbox="137 311 860 365" data-label="Text">
+<p>We see that in this case, which occurs when the friction is sufficiently strong, the motion consists of a decrease in <math>|x|</math>, i.e. an asymptotic approach (as <math>t \rightarrow \infty</math>) to the equilibrium position. This type of motion is called <i>aperiodic damping</i>.</p>
+</div>
+<div data-bbox="137 364 860 416" data-label="Text">
+<p>Finally, in the special case where <math>\lambda = \omega_0</math>, the characteristic equation has the double root <math>r = -\lambda</math>. The general solution of the differential equation is then</p>
+</div>
+<div data-bbox="384 422 862 441" data-label="Equation-Block">
+<math display="block">x = (c_1 + c_2 t) \exp(-\lambda t). \quad (25.7)</math>
+</div>
+<div data-bbox="139 448 567 467" data-label="Text">
+<p>This is a special case of aperiodic damping.</p>
+</div>
+<div data-bbox="137 466 862 518" data-label="Text">
+<p>For a system with more than one degree of freedom, the generalised frictional forces corresponding to the co-ordinates <math>x_i</math> are linear functions of the velocities, of the form</p>
+</div>
+<div data-bbox="389 522 863 553" data-label="Equation-Block">
+<math display="block">f_{\text{fr},i} = - \sum_k \alpha_{ik} \dot{x}_k. \quad (25.8)</math>
+</div>
+<div data-bbox="137 559 861 628" data-label="Text">
+<p>From purely mechanical arguments we can draw no conclusions concerning the symmetry properties of the coefficients <math>\alpha_{ik}</math> as regards the suffixes <math>i</math> and <math>k</math>, but the methods of statistical physics† make it possible to demonstrate that in all cases</p>
+</div>
+<div data-bbox="447 630 862 648" data-label="Equation-Block">
+<math display="block">\alpha_{ik} = \alpha_{ki}. \quad (25.9)</math>
+</div>
+<div data-bbox="137 652 724 672" data-label="Text">
+<p>Hence the expressions (25.8) can be written as the derivatives</p>
+</div>
+<div data-bbox="419 679 862 698" data-label="Equation-Block">
+<math display="block">f_{\text{fr},i} = - \partial F / \partial \dot{x}_i \quad (25.10)</math>
+</div>
+<div data-bbox="137 705 347 724" data-label="Text">
+<p>of the quadratic form</p>
+</div>
+<div data-bbox="419 727 862 758" data-label="Equation-Block">
+<math display="block">F = \frac{1}{2} \sum_{i,k} \alpha_{ik} \dot{x}_i \dot{x}_k, \quad (25.11)</math>
+</div>
+<div data-bbox="137 763 503 782" data-label="Text">
+<p>which is called the <i>dissipative function</i>.</p>
+</div>
+<div data-bbox="137 780 862 817" data-label="Text">
+<p>The forces (25.10) must be added to the right-hand side of Lagrange's equations:</p>
+</div>
+<div data-bbox="382 812 862 853" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial L}{\partial \dot{x}_i} \right) = \frac{\partial L}{\partial x_i} - \frac{\partial F}{\partial \dot{x}_i}. \quad (25.12)</math>
+</div>
+<div data-bbox="158 866 694 883" data-label="Footnote">
+<p>† See <i>Statistical Physics</i>, part 1, § 121, Pergamon Press, Oxford 1980.</p>
+</div>

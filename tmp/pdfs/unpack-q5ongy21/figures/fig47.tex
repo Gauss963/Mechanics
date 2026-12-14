@@ -1,0 +1,18 @@
+\begin{tikzpicture}[mechanics]
+% Fixed reference plane and the moving equatorial plane.
+\draw[track](0,0)ellipse(3.32 and 1.81);
+\begin{scope}[rotate=62]
+\draw[guide,fill=FieldTeal!7,fill opacity=.61](0,0)ellipse(3.3 and 1.83);
+\draw[alt](0,0)--(3.3,0)node[above]{$x_2$};
+\end{scope}
+\draw[axisline](0,0)--(0,4.02)node[right]{$Z$}node[pos=.93,left]{$\dot\phi$};
+\draw[axisline](0,0)--(4.23,0)node[right]{$Y$};
+\draw[axisline](0,0)--(-1.43,-1.63)node[left]{$X$};
+\draw[alt](0,0)--(144:3.7)node[left]{$x_3$}node[pos=.92,above]{$\dot\psi$};
+\draw[alt](0,0)--(-11:2.03)node[right]{$x_1$};
+\draw[vec](0,0)--(-55:2.02)node[below]{$N$}node[pos=.65,right]{$\dot\theta$};
+\node[below left]at(0,0){$O$};
+\foreach \a/\b/\s/\r in {90/144/\theta/1.06,229/305/\phi/.77,-55/-11/\psi/1.19}{
+ \draw[ang](\a:\r)arc(\a:\b:\r);
+ \node[AngleInk]at({(\a+\b)/2}:{\r+.27}){$\s$};}
+\end{tikzpicture}

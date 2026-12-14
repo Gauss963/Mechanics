@@ -1,0 +1,48 @@
+<div data-bbox="144 61 182 79" data-label="Page-Header">§47</div>
+<div data-bbox="364 61 645 80" data-label="Page-Header">The Hamilton-Jacobi equation</div>
+<div data-bbox="822 61 863 77" data-label="Page-Header">147</div>
+<div data-bbox="142 96 863 130" data-label="Text">
+<p>in which these repeated quantities are regarded as constant in carrying out the differentiations. Hence</p>
+</div>
+<div data-bbox="232 138 863 180" data-label="Equation-Block">
+<math display="block">D = \left\{ \frac{\partial(Q_1, \dots, Q_s)}{\partial(q_1, \dots, q_s)} \right\}_{P=\text{constant}} / \left\{ \frac{\partial(p_1, \dots, p_s)}{\partial(P_1, \dots, P_s)} \right\}_{q=\text{constant}}. \quad (46.4)</math>
+</div>
+<div data-bbox="141 187 863 328" data-label="Text">
+<p>The Jacobian in the numerator is, by definition, a determinant of order <math>s</math> whose element in the <math>i</math>th row and <math>k</math>th column is <math>\partial Q_i / \partial q_k</math>. Representing the canonical transformation in terms of the generating function <math>\Phi(q, P)</math> as in (45.8), we have <math>\partial Q_i / \partial q_k = \partial^2 \Phi / \partial q_k \partial P_i</math>. In the same way we find that the <math>ik</math>-element of the determinant in the denominator of (46.4) is <math>\partial^2 \Phi / \partial q_i \partial P_k</math>. This means that the two determinants differ only by the interchange of rows and columns; they are therefore equal, so that the ratio (46.4) is equal to unity. This completes the proof.</p>
+</div>
+<div data-bbox="140 327 863 397" data-label="Text">
+<p>Let us now suppose that each point in the region of phase space considered moves in the course of time in accordance with the equations of motion of the mechanical system. The region as a whole therefore moves also, but its volume remains unchanged:</p>
+</div>
+<div data-bbox="417 405 863 432" data-label="Equation-Block">
+<math display="block">\int d\Gamma = \text{constant}. \quad (46.5)</math>
+</div>
+<div data-bbox="140 436 862 506" data-label="Text">
+<p>This result, known as <i>Liouville's theorem</i>, follows at once from the invariance of the volume in phase space under canonical transformations and from the fact that the change in <math>p</math> and <math>q</math> during the motion may, as we showed at the end of §45, be regarded as a canonical transformation.</p>
+</div>
+<div data-bbox="162 506 569 524" data-label="Text">
+<p>In an entirely similar manner the integrals</p>
+</div>
+<div data-bbox="256 532 694 565" data-label="Equation-Block">
+<math display="block">\iint \sum_i dq_i dp_i, \quad \iint \iint \sum_{i \neq k} dq_i dp_i dq_k dp_k, \dots,</math>
+</div>
+<div data-bbox="138 566 860 603" data-label="Text">
+<p>in which the integration is over manifolds of two, four, etc. dimensions in phase space, may be shown to be invariant.</p>
+</div>
+<div data-bbox="140 628 519 646" data-label="Section-Header">
+<h4>§47. The Hamilton-Jacobi equation</h4>
+</div>
+<div data-bbox="138 649 860 703" data-label="Text">
+<p>In §43 the action has been considered as a function of co-ordinates and time, and it has been shown that the partial derivative with respect to time of this function <math>S(q, t)</math> is related to the Hamiltonian by</p>
+</div>
+<div data-bbox="390 711 602 730" data-label="Equation-Block">
+<math display="block">\partial S / \partial t + H(q, p, t) = 0,</math>
+</div>
+<div data-bbox="136 734 857 787" data-label="Text">
+<p>and its partial derivatives with respect to the co-ordinates are the momenta. Accordingly replacing the momenta <math>p</math> in the Hamiltonian by the derivatives <math>\partial S / \partial q</math>, we have the equation</p>
+</div>
+<div data-bbox="302 795 856 836" data-label="Equation-Block">
+<math display="block">\frac{\partial S}{\partial t} + H(q_1, \dots, q_s; \frac{\partial S}{\partial q_1}, \dots, \frac{\partial S}{\partial q_s}; t) = 0 \quad (47.1)</math>
+</div>
+<div data-bbox="135 841 856 877" data-label="Text">
+<p>which must be satisfied by the function <math>S(q, t)</math>. This first-order partial differential equation is called the <i>Hamilton-Jacobi equation</i>.</p>
+</div>

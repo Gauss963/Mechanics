@@ -1,0 +1,5 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](-.55,0)--(6,0)node[right]{$r$};
+\draw[axisline](0,-1.23)--(0,3.9)node[left]{$U_{\rm eff}$};
+\draw[track,domain=.66:5.85,samples=110,smooth]plot(\x,{1.2*(4/\x^2-4/\x)});
+\end{tikzpicture}

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\draw[track,fill=BodyBlue!5](0,0)ellipse(1.97 and .83);
+\draw[guide](0,0)ellipse(.39 and .83) (0,0)ellipse(1.97 and .19) (0,-1.33)--(0,1.6)node[right]{$D$};
+\draw[Guide](-2.72,0)node[above]{$A$}--(2.72,0)node[right=5pt]{$B$}--(2.72,-1.4)--(-2.72,-1.4)--cycle (0,-1.4)node[below left]{$C$}--(0,-2.61);
+\draw[vec](2.46,-.41)arc(-90:206:.17 and .41)node[above,yshift=16pt,xshift=-2pt]{$\dot\phi$};
+\draw[alt](.46,-2.14)arc(0:305:.46 and .17)node[right]{$\dot\theta$};
+\end{tikzpicture}

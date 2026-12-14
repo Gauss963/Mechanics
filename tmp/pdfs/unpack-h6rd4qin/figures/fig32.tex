@@ -1,0 +1,18 @@
+\begin{tikzpicture}[mechanics]
+\foreach \y/\sub/\txt in {0/a/{f\to0},-2.91/b/{f<f_k},-5.82/c/{f>f_k}}{
+ \begin{scope}[yshift=\y cm]
+ \draw[axisline](-3.22,0)--(3.43,0)node[right]{$\epsilon$};
+ \draw[axisline](0,0)--(0,2.5)node[right]{$b$};
+ \node at(-2.78,2.02){(\sub)};
+ \node at(2.54,2.47){$\txt$};
+ \end{scope}}
+\draw[track,domain=-3:3,samples=65,smooth]plot(\x,{2/(1+(\x/1.37)^2)});
+\draw[track](-3,-2.8)..controls(-.78,-2.64)and(.11,-.84)..(1.09,-.84)..controls(2.11,-.84)and(2.22,-2.27)..(3,-2.75);
+\begin{scope}[yshift=-5.82cm]
+\draw[track](-3,.11)..controls(-.26,.34)and(1.21,2.08)..(1.95,2.08)..controls(2.24,2.08)and(2.35,1.88)..(2.35,1.69)node[right]{$C$};
+\draw[FieldTeal,dashed](2.35,1.69)..controls(2.35,1.27)and(1.29,1.19)..(1.29,.8);
+\draw[track](1.29,.8)node[left]{$D$}..controls(1.29,.25)and(2.51,.18)..(3,.15)node[above right,inner sep=1pt]{$F$};
+\draw[guide](1.29,.8)--(1.29,1.85)node[above]{$B$} (2.35,1.69)--(2.35,.24)node[above right,inner sep=1.1pt]{$E$};
+\node[above] at(-1.93,.3){$A$};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[guide](0,0)--(3.4,0)node[right]{$x$} (0,0)--(0,-3.6)node[below]{$y$};
+\draw[track](0,0)circle(1.45);
+\draw[alt](0,0)--node[left]{$a$}(54:1.45);
+\coordinate(A)at(-36:1.45);
+\draw[guide](A)--++(0,-2.3);
+\draw[track](A)--++(-57:3.28)node[pt,label=right:$m$]{};
+\draw[ang]($(A)+(0,-.72)$)arc(-90:-57:.72);
+\node[AngleInk]at($(A)+(-73:1.14)$){$\phi$};
+\end{tikzpicture}

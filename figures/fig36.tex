@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\draw[axisline](-2.8,0)--(2.8,0)node[right]{$x_1$};
+\draw[axisline](0,-1.39)--(0,2.22)node[right]{$x_2$};
+\draw[track](-1.96,-.77)node[pt,label=left:$m_1$]{}--(0,1.19)node[pt,label=right:$m_2$]{}--(1.96,-.77)node[pt,label=right:$m_1$]{}--cycle;
+\draw[dim](-1.96,-1.31)--node[fill=white]{$a$}(1.96,-1.31);
+\draw[dim](-.34,-.77)--node[fill=white,left,inner sep=1pt,pos=.27]{$h$}(-.34,1.18);
+\end{tikzpicture}

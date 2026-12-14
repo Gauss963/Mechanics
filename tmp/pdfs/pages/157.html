@@ -1,0 +1,57 @@
+<div data-bbox="135 60 174 77" data-label="Page-Header">128</div>
+<div data-bbox="382 60 606 79" data-label="Page-Header">Motion of a Rigid Body</div>
+<div data-bbox="813 60 853 79" data-label="Page-Header">§39</div>
+<div data-bbox="134 95 326 111" data-label="Text">
+<p>the total differential</p>
+</div>
+<div data-bbox="295 118 769 208" data-label="Equation-Block">
+<math display="block">\begin{aligned} dL &amp;= mv \cdot dv + mdv \cdot \Omega \times \mathbf{r} + mv \cdot \Omega \times d\mathbf{r} + \\ &amp;\quad + m(\Omega \times \mathbf{r}) \cdot (\Omega \times d\mathbf{r}) - m\mathbf{W} \cdot d\mathbf{r} - (\partial U / \partial \mathbf{r}) \cdot d\mathbf{r} \\ &amp;= mv \cdot dv + mdv \cdot \Omega \times \mathbf{r} + md\mathbf{r} \cdot \mathbf{v} \times \Omega + \\ &amp;\quad + m(\Omega \times \mathbf{r}) \times \Omega \cdot d\mathbf{r} - m\mathbf{W} \cdot d\mathbf{r} - (\partial U / \partial \mathbf{r}) \cdot d\mathbf{r}. \end{aligned}</math>
+</div>
+<div data-bbox="134 213 401 231" data-label="Text">
+<p>The terms in <math>d\mathbf{v}</math> and <math>d\mathbf{r}</math> give</p>
+</div>
+<div data-bbox="269 237 714 278" data-label="Equation-Block">
+<math display="block">\begin{aligned} \partial L / \partial \mathbf{v} &amp;= m\mathbf{v} + m\Omega \times \mathbf{r}, \\ \partial L / \partial \mathbf{r} &amp;= m\mathbf{v} \times \Omega + m(\Omega \times \mathbf{r}) \times \Omega - m\mathbf{W} - \partial U / \partial \mathbf{r}. \end{aligned}</math>
+</div>
+<div data-bbox="134 282 854 317" data-label="Text">
+<p>Substitution of these expressions in (39.2) gives the required equation of motion:</p>
+</div>
+<div data-bbox="197 323 853 343" data-label="Equation-Block">
+<math display="block">md\mathbf{v}/dt = -\partial U / \partial \mathbf{r} - m\mathbf{W} + m\mathbf{r} \times \Omega + 2m\mathbf{v} \times \Omega + m\Omega \times (\mathbf{r} \times \Omega). \quad (39.7)</math>
+</div>
+<div data-bbox="133 350 855 508" data-label="Text">
+<p>We see that the "inertia forces" due to the rotation of the frame consist of three terms. The force <math>m\mathbf{r} \times \Omega</math> is due to the non-uniformity of the rotation, but the other two terms appear even if the rotation is uniform. The force <math>2m\mathbf{v} \times \Omega</math> is called the <i>Coriolis force</i>; unlike any other (non-dissipative) force hitherto considered, it depends on the velocity of the particle. The force <math>m\Omega \times (\mathbf{r} \times \Omega)</math> is called the <i>centrifugal force</i>. It lies in the plane through <math>\mathbf{r}</math> and <math>\Omega</math>, is perpendicular to the axis of rotation (i.e. to <math>\Omega</math>), and is directed away from the axis. The magnitude of this force is <math>m\rho\Omega^2</math>, where <math>\rho</math> is the distance of the particle from the axis of rotation.</p>
+</div>
+<div data-bbox="134 508 854 561" data-label="Text">
+<p>Let us now consider the particular case of a uniformly rotating frame with no translational acceleration. Putting in (39.6) and (39.7) <math>\Omega = \text{constant}</math>, <math>\mathbf{W} = 0</math>, we obtain the Lagrangian</p>
+</div>
+<div data-bbox="308 565 856 585" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2}mv^2 + m\mathbf{v} \cdot \Omega \times \mathbf{r} + \frac{1}{2}m(\Omega \times \mathbf{r})^2 - U \quad (39.8)</math>
+</div>
+<div data-bbox="134 590 397 607" data-label="Text">
+<p>and the equation of motion</p>
+</div>
+<div data-bbox="278 612 856 631" data-label="Equation-Block">
+<math display="block">md\mathbf{v}/dt = -\partial U / \partial \mathbf{r} + 2m\mathbf{v} \times \Omega + m\Omega \times (\mathbf{r} \times \Omega). \quad (39.9)</math>
+</div>
+<div data-bbox="136 639 760 657" data-label="Text">
+<p>The energy of the particle in this case is obtained by substituting</p>
+</div>
+<div data-bbox="364 662 856 681" data-label="Equation-Block">
+<math display="block">\mathbf{p} = \partial L / \partial \mathbf{v} = m\mathbf{v} + m\Omega \times \mathbf{r} \quad (39.10)</math>
+</div>
+<div data-bbox="135 686 414 704" data-label="Text">
+<p>in <math>E = \mathbf{p} \cdot \mathbf{v} - L</math>, which gives</p>
+</div>
+<div data-bbox="364 708 856 728" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2}mv^2 - \frac{1}{2}m(\Omega \times \mathbf{r})^2 + U. \quad (39.11)</math>
+</div>
+<div data-bbox="136 734 858 823" data-label="Text">
+<p>It should be noticed that the energy contains no term linear in the velocity. The rotation of the frame simply adds to the energy a term depending only on the co-ordinates of the particle and proportional to the square of the angular velocity. This additional term <math>-\frac{1}{2}m(\Omega \times \mathbf{r})^2</math> is called the <i>centrifugal potential energy</i>.</p>
+</div>
+<div data-bbox="136 821 858 857" data-label="Text">
+<p>The velocity <math>\mathbf{v}</math> of the particle relative to the uniformly rotating frame of reference is related to its velocity <math>\mathbf{v}_0</math> relative to the inertial frame <math>K_0</math> by</p>
+</div>
+<div data-bbox="422 862 858 881" data-label="Equation-Block">
+<math display="block">\mathbf{v}_0 = \mathbf{v} + \Omega \times \mathbf{r}. \quad (39.12)</math>
+</div>

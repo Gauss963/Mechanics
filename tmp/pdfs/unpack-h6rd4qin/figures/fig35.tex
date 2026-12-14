@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\coordinate(O)at(2.65,2.53);\coordinate(P)at(2.65,3.7);
+\draw[axisline](0,0)--(-1.64,-1.08)node[left]{$X$};
+\draw[axisline](0,0)--(5.73,0)node[right]{$Y$};
+\draw[axisline](0,0)--(0,5.25)node[right]{$Z$};
+\draw[track,fill=BodyBlue!8](1.65,3.47)..controls(1.37,4.42)and(4.24,4.62)..(3.64,2.61)..controls(3.16,1.11)and(1.37,1.08)..(1.56,1.98)..controls(1.71,2.71)and(1.72,2.9)..cycle;
+\foreach \n/\ang in {1/252,2/32,3/116}\draw[axisline](O)--++(\ang:2.16)node[above right]{$x_\n$};
+\draw[vec](0,0)--node[below right]{$\mathbf R$}(O)node[right]{$O$};
+\draw[alt](O)--node[right]{$\mathbf r$}(P)node[above]{$P$};
+\draw[track,->](0,0)--node[above left]{$\mathfrak r$}(P);
+\end{tikzpicture}

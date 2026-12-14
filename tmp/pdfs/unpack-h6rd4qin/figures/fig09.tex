@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics]
+% Apsidal angle 162 degrees.  The sketch is parametrised about the force centre.
+\draw[guide](0,0)circle(3.1) (0,0)circle(.48);
+\foreach \j in {0,...,6}{
+ \draw[track,samples=101,domain=0:1,smooth,variable=\t]
+ plot ({(1.79+1.31*cos(360*\t))*cos(210-36*\j+324*\t)},{(1.79+1.31*cos(360*\t))*sin(210-36*\j+324*\t)});
+\draw[BodyBlue,->,thick,domain=.224:.25,samples=9,variable=\t]
+ plot ({(1.79+1.31*cos(360*\t))*cos(210-36*\j+324*\t)},{(1.79+1.31*cos(360*\t))*sin(210-36*\j+324*\t)});
+}
+\draw[alt](0,0)--node[pos=.84,left,fill=white,inner sep=1pt]{$r_{\max}$}(111:3.1);
+\draw[alt](0,0)--(0:.48);
+\node[font=\scriptsize,FieldTeal] at(0,-.17){$r_{\min}$};
+\draw[ang](174:3.29)arc(174:210:3.29)node[midway,left]{$\Delta\phi$};
+\end{tikzpicture}

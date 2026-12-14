@@ -1,0 +1,39 @@
+<div data-bbox="142 60 171 77" data-label="Page-Header">28</div>
+<div data-bbox="322 60 677 79" data-label="Page-Header">Integration of the Equations of Motion</div>
+<div data-bbox="818 60 860 79" data-label="Page-Header">§12</div>
+<div data-bbox="138 94 860 202" data-label="Text">
+<p>In the integral (11.5) we regard the co-ordinate <math>x</math> as a function of <math>U</math>. The function <math>x(U)</math> is two-valued: each value of the potential energy corresponds to two different values of <math>x</math>. Accordingly, the integral (11.5) must be divided into two parts before replacing <math>dx</math> by <math>(dx/dU) dU</math>: one from <math>x = x_1</math> to <math>x = 0</math> and the other from <math>x = 0</math> to <math>x = x_2</math>. We shall write the function <math>x(U)</math> in these two ranges as <math>x = x_1(U)</math> and <math>x = x_2(U)</math> respectively.</p>
+</div>
+<div data-bbox="139 200 858 235" data-label="Text">
+<p>The limits of integration with respect to <math>U</math> are evidently <math>E</math> and <math>0</math>, so that we have</p>
+</div>
+<div data-bbox="183 242 817 376" data-label="Equation-Block">
+<math display="block">\begin{aligned} T(E) &amp;= \sqrt{(2m)} \int_0^E \frac{dx_2(U)}{dU} \frac{dU}{\sqrt{(E-U)}} + \sqrt{(2m)} \int_E^0 \frac{dx_1(U)}{dU} \frac{dU}{\sqrt{(E-U)}} \\ &amp;= \sqrt{(2m)} \int_0^E \left[ \frac{dx_2}{dU} - \frac{dx_1}{dU} \right] \frac{dU}{\sqrt{(E-U)}}. \end{aligned}</math>
+</div>
+<div data-bbox="136 390 853 428" data-label="Text">
+<p>If both sides of this equation are divided by <math>\sqrt{(\alpha-E)}</math>, where <math>\alpha</math> is a parameter, and integrated with respect to <math>E</math> from <math>0</math> to <math>\alpha</math>, the result is</p>
+</div>
+<div data-bbox="199 438 756 496" data-label="Equation-Block">
+<math display="block">\int_0^\alpha \frac{T(E) dE}{\sqrt{(\alpha-E)}} = \sqrt{(2m)} \int_0^\alpha \int_0^E \left[ \frac{dx_2}{dU} - \frac{dx_1}{dU} \right] \frac{dU dE}{\sqrt{[(\alpha-E)(E-U)]}}</math>
+</div>
+<div data-bbox="134 510 485 529" data-label="Text">
+<p>or, changing the order of integration,</p>
+</div>
+<div data-bbox="177 543 778 598" data-label="Equation-Block">
+<math display="block">\int_0^\alpha \frac{T(E) dE}{\sqrt{(\alpha-E)}} = \sqrt{(2m)} \int_0^\alpha \left[ \frac{dx_2}{dU} - \frac{dx_1}{dU} \right] dU \int_U^\alpha \frac{dE}{\sqrt{[(\alpha-E)(E-U)]}}.</math>
+</div>
+<div data-bbox="134 610 854 648" data-label="Text">
+<p>The integral over <math>E</math> is elementary; its value is <math>\pi</math>. The integral over <math>U</math> is thus trivial, and we have</p>
+</div>
+<div data-bbox="307 659 669 713" data-label="Equation-Block">
+<math display="block">\int_0^\alpha \frac{T(E) dE}{\sqrt{(\alpha-E)}} = \pi \sqrt{(2m)} [x_2(\alpha) - x_1(\alpha)],</math>
+</div>
+<div data-bbox="132 724 843 744" data-label="Text">
+<p>since <math>x_2(0) = x_1(0) = 0</math>. Writing <math>U</math> in place of <math>\alpha</math>, we obtain the final result:</p>
+</div>
+<div data-bbox="308 749 851 806" data-label="Equation-Block">
+<math display="block">x_2(U) - x_1(U) = \frac{1}{\pi \sqrt{(2m)}} \int_0^U \frac{T(E) dE}{\sqrt{(U-E)}}. \quad (12.1)</math>
+</div>
+<div data-bbox="132 820 851 875" data-label="Text">
+<p>Thus the known function <math>T(E)</math> can be used to determine the difference <math>x_2(U) - x_1(U)</math>. The functions <math>x_2(U)</math> and <math>x_1(U)</math> themselves remain indeterminate. This means that there is not one but an infinity of curves <math>U = U(x)</math></p>
+</div>

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide,fill=Guide!4](0,0)--(4.3,2.18)--(7.98,2.18)--(3.68,0)--cycle;
+\draw[Guide,fill=Guide!8](0,0)--(0,3.11)--(4.3,5.29)--(4.3,2.18)--cycle;
+\coordinate(A)at(.81,2.03);\coordinate(B)at(5.69,1.41);
+\coordinate(C)at(.81,.41);\coordinate(D)at(3.17,3.23);
+\draw[track,double,double distance=1.9pt](A)node[left]{$A$}--(B)node[right]{$B$};
+\draw[alt](A)--node[above]{$T_A$}($(A)!.55!(D)$);
+\draw[FieldTeal](A)--(D)node[pt,label=above:$D$]{} (C)node[pt,label=above left:$C$]{}--(B);
+\draw[alt](B)--node[below]{$T_B$}($(B)!.39!(C)$);
+\draw[vec,dashed](A)--++(1.42,0)node[right]{$R_A$};
+\draw[vec,dashed](B)--++(0,1.53)node[right]{$R_B$};
+\draw[vec]($(A)!.5!(B)$)--++(0,-.94)node[right]{$P$};
+\draw[ang]($(C)+(11.58:1.27)$)arc(11.58:26.9:1.27);
+\node[AngleInk]at($(C)+(19:1.65)$){$\beta$};
+\draw[ang]($(B)+(172.76:1.27)$)arc(172.76:191.58:1.27);
+\node[AngleInk]at($(B)+(182:1.63)$){$\alpha$};
+\end{tikzpicture}

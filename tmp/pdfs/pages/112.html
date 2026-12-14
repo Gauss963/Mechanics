@@ -1,0 +1,57 @@
+<div data-bbox="139 60 175 78" data-label="Page-Header">§27</div>
+<div data-bbox="398 60 596 77" data-label="Page-Header">Parametric resonance</div>
+<div data-bbox="827 60 858 77" data-label="Page-Header">83</div>
+<div data-bbox="137 95 857 147" data-label="Text">
+<p>resonance range (region of instability) decreases rapidly with increasing <math>n</math>, however, namely as <math>h^n</math> (see Problem 2, footnote). The amplification coefficient of the oscillations also decreases.</p>
+</div>
+<div data-bbox="137 147 857 290" data-label="Text">
+<p>The phenomenon of parametric resonance is maintained in the presence of slight friction, but the region of instability becomes somewhat narrower. As we have seen in §25, friction results in a damping of the amplitude of oscillations as <math>\exp(-\lambda t)</math>. Hence the amplification of the oscillations in parametric resonance is as <math>\exp[(s-\lambda)t]</math> with the positive <math>s</math> given by the solution for the frictionless case, and the limit of the region of instability is given by the equation <math>s-\lambda = 0</math>. Thus, with <math>s</math> given by (27.10), we have for the resonance range, instead of (27.11),</p>
+</div>
+<div data-bbox="290 298 860 318" data-label="Equation-Block">
+<math display="block">-\sqrt{[(\frac{1}{2}h\omega_0)^2 - 4\lambda^2]} &lt; \epsilon &lt; \sqrt{[(\frac{1}{2}h\omega_0)^2 - 4\lambda^2]}. \quad (27.12)</math>
+</div>
+<div data-bbox="137 324 857 396" data-label="Text">
+<p>It should be noticed that resonance is now possible not for arbitrarily small amplitudes <math>h</math>, but only when <math>h</math> exceeds a ‘‘threshold’’ value <math>h_k</math>. When (27.12) holds, <math>h_k = 4\lambda/\omega_0</math>. It can be shown that, for resonance near the frequency <math>2\omega_0/n</math>, the threshold <math>h_k</math> is proportional to <math>\lambda^{1/n}</math>, i.e. it increases with <math>n</math>.</p>
+</div>
+<div data-bbox="435 421 559 436" data-label="Section-Header">
+<h2>PROBLEMS</h2>
+</div>
+<div data-bbox="137 442 857 472" data-label="Text">
+<p><b>PROBLEM 1.</b> Obtain an expression correct as far as the term in <math>h^2</math> for the limits of the region of instability for resonance near <math>\gamma = 2\omega_0</math>.</p>
+</div>
+<div data-bbox="154 478 653 493" data-label="Text">
+<p><b>SOLUTION.</b> We seek the solution of equation (27.8) in the form</p>
+</div>
+<div data-bbox="199 500 793 516" data-label="Equation-Block">
+<math display="block">x = a_0 \cos(\omega_0 + \frac{1}{2}\epsilon)t + b_0 \sin(\omega_0 + \frac{1}{2}\epsilon)t + a_1 \cos(\omega_0 + \frac{1}{2}\epsilon)t + b_1 \sin(\omega_0 + \frac{1}{2}\epsilon)t,</math>
+</div>
+<div data-bbox="137 522 857 590" data-label="Text">
+<p>which includes terms of one higher order in <math>h</math> than (27.9). Since only the limits of the region of instability are required, we treat the coefficients <math>a_0</math>, <math>b_0</math>, <math>a_1</math>, <math>b_1</math> as constants in accordance with the last footnote. Substituting in (27.8), we convert the products of trigonometrical functions into sums and omit the terms of frequency <math>5(\omega_0 + \frac{1}{2}\epsilon)</math> in this approximation. The result is</p>
+</div>
+<div data-bbox="154 595 610 672" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; [-a_0(\omega_0\epsilon + \frac{1}{2}\epsilon^2) + \frac{1}{2}h\omega_0^2a_0 + \frac{1}{2}h\omega_0^2a_1] \cos(\omega_0 + \frac{1}{2}\epsilon)t + \\ &amp; + [-b_0(\omega_0\epsilon + \frac{1}{2}\epsilon^2) - \frac{1}{2}h\omega_0^2b_0 + \frac{1}{2}h\omega_0^2b_1] \sin(\omega_0 + \frac{1}{2}\epsilon)t + \\ &amp; + [\frac{1}{2}h\omega_0^2a_0 - 8\omega_0^2a_1] \cos(\omega_0 + \frac{1}{2}\epsilon)t + \\ &amp; + [\frac{1}{2}h\omega_0^2b_0 - 8\omega_0^2b_1] \sin(\omega_0 + \frac{1}{2}\epsilon)t = 0. \end{aligned}</math>
+</div>
+<div data-bbox="137 678 857 733" data-label="Text">
+<p>In the terms of frequency <math>\omega_0 + \frac{1}{2}\epsilon</math> we retain terms of the second order of smallness, but in those of frequency <math>3(\omega_0 + \frac{1}{2}\epsilon)</math> only the first-order terms. Each of the expressions in brackets must separately vanish. The last two give <math>a_1 = ha_0/16</math>, <math>b_1 = hb_0/16</math>, and then the first two give <math>\omega_0\epsilon \pm \frac{1}{2}h\omega_0^2 + \frac{1}{2}\epsilon^2 - h^2\omega_0^2/32 = 0</math>.</p>
+</div>
+<div data-bbox="154 730 744 747" data-label="Text">
+<p>Solving this as far as terms of order <math>h^2</math>, we obtain the required limits of <math>\epsilon</math>:</p>
+</div>
+<div data-bbox="406 750 586 766" data-label="Equation-Block">
+<math display="block">\epsilon = \pm \frac{1}{2}h\omega_0 - h^2\omega_0/32.</math>
+</div>
+<div data-bbox="154 772 839 788" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the limits of the region of instability in resonance near <math>\gamma = \omega_0</math>.</p>
+</div>
+<div data-bbox="154 797 671 813" data-label="Text">
+<p><b>SOLUTION.</b> Putting <math>\gamma = \omega_0 + \epsilon</math>, we obtain the equation of motion</p>
+</div>
+<div data-bbox="369 819 623 835" data-label="Equation-Block">
+<math display="block">\ddot{x} + \omega_0^2[1 + h \cos(\omega_0 + \epsilon)t]x = 0.</math>
+</div>
+<div data-bbox="137 842 731 858" data-label="Text">
+<p>Since the required limiting values of <math>\epsilon \sim h^2</math>, we seek a solution in the form</p>
+</div>
+<div data-bbox="203 861 790 877" data-label="Equation-Block">
+<math display="block">x = a_0 \cos(\omega_0 + \epsilon)t + b_0 \sin(\omega_0 + \epsilon)t + a_1 \cos(\omega_0 + \epsilon)t + b_1 \sin(\omega_0 + \epsilon)t + c_1,</math>
+</div>

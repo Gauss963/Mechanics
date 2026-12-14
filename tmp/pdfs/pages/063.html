@@ -1,0 +1,75 @@
+<div data-bbox="138 60 166 76" data-label="Page-Header">34</div>
+<div data-bbox="308 60 662 79" data-label="Page-Header">Integration of the Equations of Motion</div>
+<div data-bbox="816 60 857 79" data-label="Page-Header">§14</div>
+<div data-bbox="136 94 857 124" data-label="Text">
+<p>The co-ordinate <math>\phi</math> is cyclic, and hence the generalised momentum <math>p_\phi</math>, which is the same as the <math>x</math>-component of angular momentum, is conserved:</p>
+</div>
+<div data-bbox="372 127 856 144" data-label="Equation-Block">
+<math display="block">ml^2\phi \sin^2\theta = M_z = \text{constant.} \quad (1)</math>
+</div>
+<div data-bbox="154 147 267 163" data-label="Text">
+<p>The energy is</p>
+</div>
+<div data-bbox="338 166 856 201" data-label="Equation-Block">
+<math display="block">\begin{aligned} E &amp;= \frac{1}{2}ml^2(\dot{\theta}^2 + \dot{\phi}^2 \sin^2\theta) - mgl \cos\theta \\ &amp;= \frac{1}{2}ml^2\dot{\theta}^2 + \frac{1}{2}M_z^2/ml^2 \sin^2\theta - mgl \cos\theta. \end{aligned} \quad (2)</math>
+</div>
+<div data-bbox="136 205 191 220" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="374 222 856 253" data-label="Equation-Block">
+<math display="block">t = \int \frac{d\theta}{\sqrt{2[E - U_{\text{eff}}(\theta)]/ml^2}}, \quad (3)</math>
+</div>
+<div data-bbox="136 258 457 273" data-label="Text">
+<p>where the "effective potential energy" is</p>
+</div>
+<div data-bbox="386 276 672 293" data-label="Equation-Block">
+<math display="block">U_{\text{eff}}(\theta) = \frac{1}{2}M_z^2/ml^2 \sin^2\theta - mgl \cos\theta.</math>
+</div>
+<div data-bbox="136 297 410 313" data-label="Text">
+<p>For the angle <math>\phi</math> we find, using (1),</p>
+</div>
+<div data-bbox="339 312 856 345" data-label="Equation-Block">
+<math display="block">\phi = \frac{M_z}{l\sqrt{(2m)}} \int \frac{d\theta}{\sin^2\theta \sqrt{[E - U_{\text{eff}}(\theta)]}}. \quad (4)</math>
+</div>
+<div data-bbox="136 349 839 365" data-label="Text">
+<p>The integrals (3) and (4) lead to elliptic integrals of the first and third kinds respectively.</p>
+</div>
+<div data-bbox="136 362 856 416" data-label="Text">
+<p>The range of <math>\theta</math> in which the motion takes place is that where <math>E &gt; U_{\text{eff}}</math>, and its limits are given by the equation <math>E = U_{\text{eff}}</math>. This is a cubic equation for <math>\cos\theta</math>, having two roots between <math>-1</math> and <math>+1</math>; these define two circles of latitude on the sphere, between which the path lies.</p>
+</div>
+<div data-bbox="136 423 857 464" data-label="Text">
+<p><b>PROBLEM 2.</b> Integrate the equations of motion for a particle moving on the surface of a cone (of vertical angle <math>2x</math>) placed vertically and with vertex downwards in a gravitational field.</p>
+</div>
+<div data-bbox="136 471 857 513" data-label="Text">
+<p><b>SOLUTION.</b> In spherical co-ordinates, with the origin at the vertex of the cone and the polar axis vertically upwards, the Lagrangian is <math>\frac{1}{2}m(\dot{r}^2 + r^2\phi^2 \sin^2\alpha) - mgr \cos\alpha</math>. The co-ordinate <math>\phi</math> is cyclic, and <math>M_z = mr^2\phi \sin^2\alpha</math> is again conserved. The energy is</p>
+</div>
+<div data-bbox="333 514 650 530" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2}m\dot{r}^2 + \frac{1}{2}M_z^2/mr^2 \sin^2\alpha + mgr \cos\alpha.</math>
+</div>
+<div data-bbox="136 532 497 548" data-label="Text">
+<p>By the same method as in Problem 1, we find</p>
+</div>
+<div data-bbox="336 553 683 653" data-label="Equation-Block">
+<math display="block">\begin{aligned} t &amp;= \int \frac{dr}{\sqrt{2[E - U_{\text{eff}}(r)]/m}}, \\ \phi &amp;= \frac{M_z}{\sqrt{(2m)} \sin^2\alpha} \int \frac{dr}{r^2 \sqrt{[E - U_{\text{eff}}(r)]}}, \\ U_{\text{eff}}(r) &amp;= \frac{M_z^2}{2mr^2 \sin^2\alpha} + mgr \cos\alpha. \end{aligned}</math>
+</div>
+<div data-bbox="136 658 857 687" data-label="Text">
+<p>The condition <math>E = U_{\text{eff}}(r)</math> is (if <math>M_z \neq 0</math>) a cubic equation for <math>r</math>, having two positive roots; these define two horizontal circles on the cone, between which the path lies.</p>
+</div>
+<div data-bbox="136 693 857 735" data-label="Text">
+<p><b>PROBLEM 3.</b> Integrate the equations of motion for a pendulum of mass <math>m_2</math>, with a mass <math>m_1</math> at the point of support which can move on a horizontal line lying in the plane in which <math>m_2</math> moves (Fig. 2, §5).</p>
+</div>
+<div data-bbox="136 741 857 782" data-label="Text">
+<p><b>SOLUTION.</b> In the Lagrangian derived in §5, Problem 2, the co-ordinate <math>x</math> is cyclic. The generalised momentum <math>P_x</math>, which is the horizontal component of the total momentum of the system, is therefore conserved:</p>
+</div>
+<div data-bbox="333 786 857 802" data-label="Equation-Block">
+<math display="block">P_x = (m_1 + m_2)\dot{x} + m_2l\phi \cos\phi = \text{constant.} \quad (1)</math>
+</div>
+<div data-bbox="136 810 857 839" data-label="Text">
+<p>The system may always be taken to be at rest as a whole. Then the constant in (1) is zero and integration gives</p>
+</div>
+<div data-bbox="362 843 857 858" data-label="Equation-Block">
+<math display="block">(m_1 + m_2)x + m_2l \sin\phi = \text{constant,} \quad (2)</math>
+</div>
+<div data-bbox="136 862 857 878" data-label="Text">
+<p>which expresses the fact that the centre of mass of the system does not move horizontally.</p>
+</div>

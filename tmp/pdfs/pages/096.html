@@ -1,0 +1,45 @@
+<div data-bbox="142 60 859 79" data-label="Page-Header">
+<p>§23 <i>Oscillations of systems with more than one degree of freedom</i> 67</p>
+</div>
+<div data-bbox="139 96 857 132" data-label="Text">
+<p>equations (23.5) and cancelling <math>\exp(i\omega t)</math>, we obtain a set of linear homogeneous algebraic equations to be satisfied by the <math>A_k</math>:</p>
+</div>
+<div data-bbox="386 138 861 169" data-label="Equation-Block">
+<math display="block">\sum_k (-\omega^2 m_{ik} + k_{ik}) A_k = 0. \quad (23.7)</math>
+</div>
+<div data-bbox="139 175 859 209" data-label="Text">
+<p>If this system has non-zero solutions, the determinant of the coefficients must vanish:</p>
+</div>
+<div data-bbox="414 212 861 230" data-label="Equation-Block">
+<math display="block">|k_{ik} - \omega^2 m_{ik}| = 0. \quad (23.8)</math>
+</div>
+<div data-bbox="139 237 859 308" data-label="Text">
+<p>This is the <i>characteristic equation</i> and is of degree <math>s</math> in <math>\omega^2</math>. In general, it has <math>s</math> different real positive roots <math>\omega_\alpha^2</math> (<math>\alpha = 1, 2, \dots, s</math>); in particular cases, some of these roots may coincide. The quantities <math>\omega_\alpha</math> thus determined are the <i>characteristic frequencies</i> or <i>eigenfrequencies</i> of the system.</p>
+</div>
+<div data-bbox="139 308 859 413" data-label="Text">
+<p>It is evident from physical arguments that the roots of equation (23.8) are real and positive. For the existence of an imaginary part of <math>\omega</math> would mean the presence, in the time dependence of the co-ordinates <math>x_k</math> (23.6), and so of the velocities <math>\dot{x}_k</math>, of an exponentially decreasing or increasing factor. Such a factor is inadmissible, since it would lead to a time variation of the total energy <math>E = U + T</math> of the system, which would therefore not be conserved.</p>
+</div>
+<div data-bbox="137 412 859 518" data-label="Text">
+<p>The same result may also be derived mathematically. Multiplying equation (23.7) by <math>A_i^*</math> and summing over <math>i</math>, we have <math>\sum (-\omega^2 m_{ik} + k_{ik}) A_i^* A_k = 0</math>, whence <math>\omega^2 = \sum k_{ik} A_i^* A_k / \sum m_{ik} A_i^* A_k</math>. The quadratic forms in the numerator and denominator of this expression are real, since the coefficients <math>k_{ik}</math> and <math>m_{ik}</math> are real and symmetrical: <math>(\sum k_{ik} A_i^* A_k)^* = \sum k_{ik} A_i A_k^* = \sum k_{ki} A_i A_k^* = \sum k_{ik} A_k A_i^*</math>. They are also positive, and therefore <math>\omega^2</math> is positive. †</p>
+</div>
+<div data-bbox="137 517 859 623" data-label="Text">
+<p>The frequencies <math>\omega_\alpha</math> having been found, we substitute each of them in equations (23.7) and find the corresponding coefficients <math>A_k</math>. If all the roots <math>\omega_\alpha</math> of the characteristic equation are different, the coefficients <math>A_k</math> are proportional to the minors of the determinant (23.8) with <math>\omega = \omega_\alpha</math>. Let these minors be <math>\Delta_{k\alpha}</math>. A particular solution of the differential equations (23.5) is therefore <math>x_k = \Delta_{k\alpha} C_\alpha \exp(i\omega_\alpha t)</math>, where <math>C_\alpha</math> is an arbitrary complex constant.</p>
+</div>
+<div data-bbox="137 622 859 657" data-label="Text">
+<p>The general solution is the sum of <math>s</math> particular solutions. Taking the real part, we write</p>
+</div>
+<div data-bbox="297 661 859 700" data-label="Equation-Block">
+<math display="block">x_k = \text{re} \sum_{\alpha=1}^s \Delta_{k\alpha} C_\alpha \exp(i\omega_\alpha t) \equiv \sum_\alpha \Delta_{k\alpha} \Theta_\alpha, \quad (23.9)</math>
+</div>
+<div data-bbox="139 704 201 720" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="387 729 859 749" data-label="Equation-Block">
+<math display="block">\Theta_\alpha = \text{re}[C_\alpha \exp(i\omega_\alpha t)]. \quad (23.10)</math>
+</div>
+<div data-bbox="137 757 859 810" data-label="Text">
+<p>Thus the time variation of each co-ordinate of the system is a superposition of <math>s</math> simple periodic oscillations <math>\Theta_1, \Theta_2, \dots, \Theta_s</math> with arbitrary amplitudes and phases but definite frequencies.</p>
+</div>
+<div data-bbox="137 823 859 879" data-label="Footnote">
+<p>† The fact that a quadratic form with the coefficients <math>k_{ik}</math> is positive definite is seen from their definition (23.2) for real values of the variables. If the complex quantities <math>A_k</math> are written explicitly as <math>a_k + ib_k</math>, we have, again using the symmetry of <math>k_{ik}</math>, <math>\sum k_{ik} A_i^* A_k = \sum k_{ik} (a_i - ib_i) \times x(a_k + ib_k) = \sum k_{ik} a_i a_k + \sum k_{ik} b_i b_k</math>, which is the sum of two positive definite forms.</p>
+</div>

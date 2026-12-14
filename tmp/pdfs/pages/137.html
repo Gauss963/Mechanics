@@ -1,0 +1,51 @@
+<div data-bbox="141 61 179 78" data-label="Page-Header">108</div>
+<div data-bbox="387 61 612 80" data-label="Page-Header">Motion of a Rigid Body</div>
+<div data-bbox="821 61 862 80" data-label="Page-Header">§34</div>
+<div data-bbox="138 96 862 132" data-label="Text">
+<p>force acting on it. In terms of the total momentum of the body <math>\mathbf{P} = \sum \mathbf{p} = \mu \mathbf{V}</math> and total force acting on it <math>\mathbf{F} = \sum \mathbf{f}</math>, we have</p>
+</div>
+<div data-bbox="439 138 862 156" data-label="Equation-Block">
+<math display="block">d\mathbf{P}/dt = \mathbf{F}. \quad (34.1)</math>
+</div>
+<div data-bbox="137 164 861 270" data-label="Text">
+<p>Although <math>\mathbf{F}</math> has been defined as the sum of all the forces <math>\mathbf{f}</math> acting on the various particles, including the forces due to other particles, <math>\mathbf{F}</math> actually includes only external forces: the forces of interaction between the particles composing the body must cancel out, since if there are no external forces the momentum of the body, like that of any closed system, must be conserved, i.e. we must have <math>\mathbf{F} = 0</math>.</p>
+</div>
+<div data-bbox="137 270 861 323" data-label="Text">
+<p>If <math>U</math> is the potential energy of a rigid body in an external field, the force <math>\mathbf{F}</math> is obtained by differentiating <math>U</math> with respect to the co-ordinates of the centre of mass of the body:</p>
+</div>
+<div data-bbox="425 328 862 347" data-label="Equation-Block">
+<math display="block">\mathbf{F} = -\partial U / \partial \mathbf{R}. \quad (34.2)</math>
+</div>
+<div data-bbox="136 352 860 404" data-label="Text">
+<p>For, when the body undergoes a translation through a distance <math>\delta \mathbf{R}</math>, the radius vector <math>\mathbf{r}</math> of every point in the body changes by <math>\delta \mathbf{R}</math>, and so the change in the potential energy is</p>
+</div>
+<div data-bbox="171 411 775 433" data-label="Equation-Block">
+<math display="block">\delta U = \sum (\partial U / \partial \mathbf{r}) \cdot \delta \mathbf{r} = \delta \mathbf{R} \cdot \sum \partial U / \partial \mathbf{r} = -\delta \mathbf{R} \cdot \sum \mathbf{f} = -\mathbf{F} \cdot \delta \mathbf{R}.</math>
+</div>
+<div data-bbox="136 436 859 489" data-label="Text">
+<p>It may be noted that equation (34.1) can also be obtained as Lagrange's equation for the co-ordinates of the centre of mass, <math>(d/dt)\partial L / \partial \mathbf{V} = \partial L / \partial \mathbf{R}</math>, with the Lagrangian (32.4), for which</p>
+</div>
+<div data-bbox="264 497 722 515" data-label="Equation-Block">
+<math display="block">\partial L / \partial \mathbf{V} = \mu \mathbf{V} = \mathbf{P}, \quad \partial L / \partial \mathbf{R} = -\partial U / \partial \mathbf{R} = \mathbf{F}.</math>
+</div>
+<div data-bbox="136 520 859 590" data-label="Text">
+<p>Let us now derive the second equation of motion, which gives the time derivative of the angular momentum <math>\mathbf{M}</math>. To simplify the derivation, it is convenient to choose the "fixed" (inertial) frame of reference in such a way that the centre of mass is at rest in that frame at the instant considered.</p>
+</div>
+<div data-bbox="136 590 859 661" data-label="Text">
+<p>We have <math>\dot{\mathbf{M}} = (d/dt)\sum \mathbf{r} \times \mathbf{p} = \sum \dot{\mathbf{r}} \times \mathbf{p} + \sum \mathbf{r} \times \dot{\mathbf{p}}</math>. Our choice of the frame of reference (with <math>\mathbf{V} = 0</math>) means that the value of <math>\dot{\mathbf{r}}</math> at the instant considered is the same as <math>\mathbf{v} = \dot{\mathbf{t}}</math>. Since the vectors <math>\mathbf{v}</math> and <math>\mathbf{p} = m\mathbf{v}</math> are parallel, <math>\dot{\mathbf{r}} \times \mathbf{p} = 0</math>. Replacing <math>\dot{\mathbf{p}}</math> by the force <math>\mathbf{f}</math>, we have finally</p>
+</div>
+<div data-bbox="429 669 858 687" data-label="Equation-Block">
+<math display="block">d\mathbf{M}/dt = \mathbf{K}, \quad (34.3)</math>
+</div>
+<div data-bbox="136 693 198 709" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="430 718 858 738" data-label="Equation-Block">
+<math display="block">\mathbf{K} = \sum \mathbf{r} \times \mathbf{f}. \quad (34.4)</math>
+</div>
+<div data-bbox="133 742 857 847" data-label="Text">
+<p>Since <math>\mathbf{M}</math> has been defined as the angular momentum about the centre of mass (see the beginning of §33), it is unchanged when we go from one inertial frame to another. This is seen from formula (9.5) with <math>\mathbf{R} = 0</math>. We can therefore deduce that the equation of motion (34.3), though derived for a particular frame of reference, is valid in any other inertial frame, by Galileo's relativity principle.</p>
+</div>
+<div data-bbox="133 846 856 882" data-label="Text">
+<p>The vector <math>\mathbf{r} \times \mathbf{f}</math> is called the <i>moment</i> of the force <math>\mathbf{f}</math>, and so <math>\mathbf{K}</math> is the total <i>torque</i>, i.e. the sum of the moments of all the forces acting on the body. Like</p>
+</div>

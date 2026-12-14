@@ -1,0 +1,363 @@
+% Source PDF 70
+\chapter{Collisions Between Particles}
+\origpage{41}%
+\section{Disintegration of particles}
+
+\lead{In} many cases the laws of conservation of momentum and energy alone can be used to obtain important results concerning the properties of various mechanical processes. It should be noted that these properties are independent of the particular type of interaction between the particles involved.
+
+Let us consider a ``spontaneous'' disintegration (that is, one not due to external forces) of a particle into two ``constituent parts'', i.e.~into two other particles which move independently after the disintegration.
+
+This process is most simply described in a frame of reference in which the particle is at rest before the disintegration. The law of conservation of momentum shows that the sum of the momenta of the two particles formed in the disintegration is then zero; that is, the particles move apart with equal and opposite momenta. The magnitude $p_0$ of either momentum is given by the law of conservation of energy:
+\[E_i = E_{1i} + \frac{p_0^2}{2m_1} + E_{2i} + \frac{p_0^2}{2m_2};\]
+here $m_1$ and $m_2$ are the masses of the particles, $E_{1i}$ and $E_{2i}$ their internal energies, and $E_i$ the internal energy of the original particle. If $\epsilon$ is the ``disintegration energy'', i.e.~the difference
+\[\epsilon = E_i - E_{1i} - E_{2i},\tag{16.1}\]
+which must obviously be positive, then
+\[\epsilon = \frac{1}{2}p_0^2 \left( \frac{1}{m_1} + \frac{1}{m_2} \right) = \frac{p_0^2}{2m},\tag{16.2}\]
+which determines $p_0$; here $m$ is the reduced mass of the two particles. The velocities are $v_{10} = p_0/m_1$, $v_{20} = p_0/m_2$.
+
+Let us now change to a frame of reference in which the primary particle moves with velocity $V$ before the break-up. This frame is usually called the \emph{laboratory system}, or $L$ system, in contradistinction to the \emph{centre-of-mass system}, or $C$ system, in which the total momentum is zero. Let us consider one of the resulting particles, and let $\mathbf{v}$ and $\mathbf{v}_0$ be its velocities in the $L$ and the $C$ system, respectively. Evidently $\mathbf{v} = \mathbf{V} + \mathbf{v}_0$, or $\mathbf{v} - \mathbf{V} = \mathbf{v}_0$, and so
+\[v^2 + V^2 - 2vV \cos \theta = v_0^2,\tag{16.3}\]
+where $\theta$ is the angle at which this particle moves relative to the direction of the velocity $\mathbf{V}$. This equation gives the velocity of the particle as a function
+% Source PDF 71
+\origpage{42}%
+of its direction of motion in the $L$ system. In Fig.~14 the velocity $\mathbf{v}$ is represented by a vector drawn to any point on a circle \fn{More precisely, to any point on a sphere of radius $v_0$, of which Fig.~14 shows a diametral section.} of radius $v_0$ from a point $A$ at a distance $V$ from the centre. The cases $V < v_0$ and $V > v_0$ are shown in Figs.~14a, b respectively. In the former case $\theta$ can have any value, but in the latter case the particle can move only forwards, at an angle $\theta$ which does not exceed $\theta_{\max}$, given by
+\[\sin \theta_{\max} = v_0/V;\tag{16.4}\]
+this is the direction of the tangent from the point $A$ to the circle.
+
+\begin{figure}[H]
+  \centering\input{figures/fig14}
+  \caption{}\label{fig:14}
+\end{figure}
+
+The relation between the angles $\theta$ and $\theta_0$ in the $L$ and $C$ systems is evidently (Fig.~14)
+\[\tan \theta = v_0 \sin \theta_0 / (v_0 \cos \theta_0 + V).\tag{16.5}\]
+If this equation is solved for $\cos \theta_0$, we obtain
+\[\cos \theta_0 = -\frac{V}{v_0} \sin^2 \theta \pm \cos \theta \sqrt{\left(1 - \frac{V^2}{v_0^2} \sin^2 \theta\right)}.\tag{16.6}\]
+For $v_0 > V$ the relation between $\theta_0$ and $\theta$ is one-to-one (Fig.~14a). The plus sign must be taken in (16.6), so that $\theta_0 = 0$ when $\theta = 0$. If $v_0 < V$, however, the relation is not one-to-one: for each value of $\theta$ there are two values of $\theta_0$, which correspond to vectors $\mathbf{v}_0$ drawn from the centre of the circle to the points $B$ and $C$ (Fig.~14b), and are given by the two signs in (16.6).
+
+In physical applications we are usually concerned with the disintegration of not one but many similar particles, and this raises the problem of the distribution of the resulting particles in direction, energy, etc. We shall assume that the primary particles are randomly oriented in space, i.e.~isotropically on average.
+
+% Source PDF 72
+\origpage{43}%
+In the $C$ system, this problem is very easily solved: every resulting particle (of a given kind) has the same energy, and their directions of motion are isotropically distributed. The latter fact depends on the assumption that the primary particles are randomly oriented, and can be expressed by saying that the fraction of particles entering a solid angle element $\dd o_0$ is proportional to $\dd o_0$, i.e.~equal to $\dd o_0/4\pi$. The distribution with respect to the angle $\theta_0$ is obtained by putting $\dd o_0 = 2\pi \sin \theta_0 \dd \theta_0$, i.e.~the corresponding fraction is
+\[\frac{1}{2} \sin \theta_0 \dd \theta_0.\tag{16.7}\]
+The corresponding distributions in the $L$ system are obtained by an appropriate transformation. For example, let us calculate the kinetic energy distribution in the $L$ system. Squaring the equation $\mathbf{v} = \mathbf{v}_0 + \mathbf{V}$, we have $v^2 = v_0^2 + V^2 + 2v_0V \cos \theta_0$, whence $\dd (\cos \theta_0) = \dd (v^2)/2v_0V$. Using the kinetic energy $T = \frac{1}{2}mv^2$, where $m$ is $m_1$ or $m_2$ depending on which kind of particle is under consideration, and substituting in (16.7), we find the required distribution:
+\[(1/2mv_0V) \dd T.\tag{16.8}\]
+The kinetic energy can take values between $T_{\min} = \frac{1}{2}m(v_0 - V)^2$ and $T_{\max} = \frac{1}{2}m(v_0 + V)^2$. The particles are, according to (16.8), distributed uniformly over this range.
+
+When a particle disintegrates into more than two parts, the laws of conservation of energy and momentum naturally allow considerably more freedom as regards the velocities and directions of motion of the resulting particles. In particular, the energies of these particles in the $C$ system do not have determinate values. There is, however, an upper limit to the kinetic energy of any one of the resulting particles. To determine the limit, we consider the system formed by all these particles except the one concerned (whose mass is $m_1$, say), and denote the ``internal energy'' of that system by $E_i'$. Then the kinetic energy of the particle $m_1$ is, by (16.1) and (16.2), $T_{10} = p_0^2/2m_1 = (M - m_1)(E_i - E_{1i} - E_i')/M$, where $M$ is the mass of the primary particle. It is evident that $T_{10}$ has its greatest possible value when $E_i'$ is least. For this to be so, all the resulting particles except $m_1$ must be moving with the same velocity. Then $E_i'$ is simply the sum of their internal energies, and the difference $E_i - E_{1i} - E_i'$ is the disintegration energy $\epsilon$. Thus
+\[T_{10,\max} = (M - m_1)\epsilon/M.\tag{16.9}\]
+\problems
+
+\problem Find the relation between the angles $\theta_1$, $\theta_2$ (in the $L$ system) after a disintegration into two particles.
+
+\solution In the $C$ system, the corresponding angles are related by $\theta_{10} = \pi - \theta_{20}$. Calling $\theta_{10}$ simply $\theta_0$ and using formula (16.5) for each of the two particles, we can put $V + v_{10} \cos \theta_0 = v_{10} \sin \theta_0 \cdot \cot \theta_1$, $V - v_{20} \cos \theta_0 = v_{20} \sin \theta_0 \cdot \cot \theta_2$. From these two equations we must eliminate $\theta_0$. To do so, we first solve for $\cos \theta_0$ and $\sin \theta_0$, and then
+% Source PDF 73
+\origpage{44}%
+form the sum of their squares, which is unity. Since $v_{10}/v_{20} = m_2/m_1$, we have finally, using (16.2),
+\[\begin{aligned} & (m_2/m_1) \sin^2 \theta_2 + (m_1/m_2) \sin^2 \theta_1 - 2 \sin \theta_1 \sin \theta_2 \cos(\theta_1 + \theta_2) \\ & = \frac{2\epsilon}{(m_1 + m_2)V^2} \sin^2(\theta_1 + \theta_2). \end{aligned}\]
+\problem Find the angular distribution of the resulting particles in the $L$ system.
+
+\solution When $v_0 > V$, we substitute (16.6), with the plus sign of the radical, in (16.7), obtaining
+\[\frac{1}{2} \sin \theta \dd \theta \left[ 2 \frac{V}{v_0} \cos \theta + \frac{1 + (V^2/v_0^2) \cos 2\theta}{\sqrt{1 - (V^2/v_0^2) \sin^2 \theta}} \right] \quad (0 \leq \theta \leq \pi).\]
+When $v_0 < V$, both possible relations between $\theta_0$ and $\theta$ must be taken into account. Since, when $\theta$ increases, one value of $\theta_0$ increases and the other decreases, the difference (not the sum) of the expressions $\dd  \cos \theta_0$ with the two signs of the radical in (16.6) must be taken. The result is
+\[\sin \theta \dd \theta \frac{1 + (V^2/v_0^2) \cos 2\theta}{\sqrt{1 - (V^2/v_0^2) \sin^2 \theta}} \quad (0 \leq \theta \leq \theta_{\max}).\]
+\problem Determine the range of possible values of the angle $\theta$ between the directions of motion of the two resulting particles in the $L$ system.
+
+\solution The angle $\theta = \theta_1 + \theta_2$, where $\theta_1$ and $\theta_2$ are the angles defined by formula (16.5) (see Problem 1), and it is simplest to calculate the tangent of $\theta$. A consideration of the extrema of the resulting expression gives the following ranges of $\theta$, depending on the relative magnitudes of $V$, $v_{10}$ and $v_{20}$ (for definiteness, we assume $v_{20} > v_{10}$): $0 < \theta < \pi$ if $v_{10} < V < v_{20}$, $\pi - \theta_0 < \theta < \pi$ if $V < v_{10}$, $0 < \theta < \theta_0$ if $V > v_{20}$. The value of $\theta_0$ is given by
+\[\sin \theta_0 = V(v_{10} + v_{20})/(V^2 + v_{10}v_{20}).\]
+\section{Elastic collisions}
+
+A collision between two particles is said to be \emph{elastic} if it involves no change in their internal state. Accordingly, when the law of conservation of energy is applied to such a collision, the internal energy of the particles may be neglected.
+
+The collision is most simply described in a frame of reference in which the centre of mass of the two particles is at rest (the $C$ system). As in \S{}16, we distinguish by the suffix 0 the values of quantities in that system. The velocities of the particles before the collision are related to their velocities $\mathbf{v}_1$ and $\mathbf{v}_2$ in the laboratory system by $\mathbf{v}_{10} = m_2 \mathbf{v}/(m_1 + m_2)$, $\mathbf{v}_{20} = -m_1 \mathbf{v}/(m_1 + m_2)$, where $\mathbf{v} = \mathbf{v}_1 - \mathbf{v}_2$; see (13.2).
+
+Because of the law of conservation of momentum, the momenta of the two particles remain equal and opposite after the collision, and are also unchanged in magnitude, by the law of conservation of energy. Thus, in the $C$ system the collision simply rotates the velocities, which remain opposite in direction and unchanged in magnitude. If we denote by $\mathbf{n}_0$ a unit vector in the direction of the velocity of the particle $m_1$ after the collision, then the velocities of the two particles after the collision (distinguished by primes) are
+\[\mathbf{v}_{10}' = m_2 v \mathbf{n}_0/(m_1 + m_2), \quad \mathbf{v}_{20}' = -m_1 v \mathbf{n}_0/(m_1 + m_2).\tag{17.1}\]
+% Source PDF 74
+\origpage{45}%
+In order to return to the $L$ system, we must add to these expressions the velocity $\mathbf{V}$ of the centre of mass. The velocities in the $L$ system after the collision are therefore
+\[\begin{aligned}\mathbf{v}_1' &= m_2 v \mathbf{n}_0 / (m_1 + m_2) + (m_1 \mathbf{v}_1 + m_2 \mathbf{v}_2) / (m_1 + m_2), \\ \mathbf{v}_2' &= -m_1 v \mathbf{n}_0 / (m_1 + m_2) + (m_1 \mathbf{v}_1 + m_2 \mathbf{v}_2) / (m_1 + m_2).\end{aligned}\tag{17.2}\]
+No further information about the collision can be obtained from the laws of conservation of momentum and energy. The direction of the vector $\mathbf{n}_0$ depends on the law of interaction of the particles and on their relative position during the collision.
+
+The results obtained above may be interpreted geometrically. Here it is more convenient to use momenta instead of velocities. Multiplying equations (17.2) by $m_1$ and $m_2$ respectively, we obtain
+\[\begin{aligned}\mathbf{p}_1' &= mv \mathbf{n}_0 + m_1(\mathbf{p}_1 + \mathbf{p}_2) / (m_1 + m_2), \\ \mathbf{p}_2' &= -mv \mathbf{n}_0 + m_2(\mathbf{p}_1 + \mathbf{p}_2) / (m_1 + m_2),\end{aligned}\tag{17.3}\]
+where $m = m_1 m_2 / (m_1 + m_2)$ is the reduced mass. We draw a circle of radius $mv$ and use the construction shown in Fig.~15. If the unit vector $\mathbf{n}_0$ is along $OC$, the vectors $AC$ and $CB$ give the momenta $\mathbf{p}_1'$ and $\mathbf{p}_2'$ respectively. When $\mathbf{p}_1$ and $\mathbf{p}_2$ are given, the radius of the circle and the points $A$ and $B$ are fixed, but the point $C$ may be anywhere on the circle.
+
+\begin{figure}[H]
+  \centering\input{figures/fig15}
+  \caption{}\label{fig:15}
+\end{figure}
+
+Let us consider in more detail the case where one of the particles ($m_2$, say) is at rest before the collision. In that case the distance $OB = m_2 p_1 / (m_1 + m_2) = mv$ is equal to the radius, i.e.~$B$ lies on the circle. The vector $AB$ is equal to the momentum $\mathbf{p}_1$ of the particle $m_1$ before the collision. The point $A$ lies inside or outside the circle, according as $m_1 < m_2$ or $m_1 > m_2$. The corresponding
+% Source PDF 75
+\origpage{46}%
+diagrams are shown in Figs.~16a, b. The angles $\theta_1$ and $\theta_2$ in these diagrams are the angles between the directions of motion after the collision and the direction of impact (i.e.~of $\mathbf{p}_1$). The angle at the centre, denoted by $\chi$, which gives the direction of $\mathbf{n}_0$, is the angle through which the direction of motion of $\mathbf{m}_1$ is turned in the $C$ system. It is evident from the figure that $\theta_1$ and $\theta_2$ can be expressed in terms of $\chi$ by
+\[\tan \theta_1 = \frac{m_2 \sin \chi}{m_1 + m_2 \cos \chi}, \quad \theta_2 = \frac{1}{2}(\pi - \chi).\tag{17.4}\]
+\begin{figure}[H]
+  \centering\input{figures/fig16}
+  \caption{}\label{fig:16}
+\end{figure}
+
+We may give also the formulae for the magnitudes of the velocities of the two particles after the collision, likewise expressed in terms of $\chi$:
+\[v_1' = \frac{\sqrt{(m_1^2 + m_2^2 + 2m_1m_2 \cos \chi)}}{m_1 + m_2} v, \quad v_2' = \frac{2m_1 v}{m_1 + m_2} \sin \frac{1}{2} \chi.\tag{17.5}\]
+The sum $\theta_1 + \theta_2$ is the angle between the directions of motion of the particles after the collision. Evidently $\theta_1 + \theta_2 > \frac{1}{2}\pi$ if $m_1 < m_2$, and $\theta_1 + \theta_2 < \frac{1}{2}\pi$ if $m_1 > m_2$.
+
+When the two particles are moving afterwards in the same or in opposite directions (head-on collision), we have $\chi = \pi$, i.e.~the point $C$ lies on the diameter through $A$, and is on $OA$ (Fig.~16b; $\mathbf{p}_1'$ and $\mathbf{p}_2'$ in the same direction) or on $OA$ produced (Fig.~16a; $\mathbf{p}_1'$ and $\mathbf{p}_2'$ in opposite directions).
+
+In this case the velocities after the collision are
+\[\mathbf{v}_1' = \frac{m_1 - m_2}{m_1 + m_2} \mathbf{v}, \quad \mathbf{v}_2' = \frac{2m_1}{m_1 + m_2} \mathbf{v}.\tag{17.6}\]
+This value of $\mathbf{v}_2'$ has the greatest possible magnitude, and the maximum
+% Source PDF 76
+\origpage{47}%
+energy which can be acquired in the collision by a particle originally at rest is therefore
+\[E'_{2,\max} = \frac{1}{2}m_2(v'_{2,\max})^2 = \frac{4m_1m_2}{(m_1+m_2)^2}E_1,\tag{17.7}\]
+where $E_1 = \frac{1}{2}m_1v_1^2$ is the initial energy of the incident particle.
+
+If $m_1 < m_2$, the velocity of $m_1$ after the collision can have any direction. If $m_1 > m_2$, however, this particle can be deflected only through an angle not exceeding $\theta_{\max}$ from its original direction; this maximum value of $\theta_1$ corresponds to the position of $C$ for which $AC$ is a tangent to the circle (Fig.~16b). Evidently
+\[\sin \theta_{\max} = OC/OA = m_2/m_1.\tag{17.8}\]
+The collision of two particles of equal mass, of which one is initially at rest, is especially simple. In this case both $B$ and $A$ lie on the circle (Fig.~17).
+
+\begin{figure}[H]
+  \centering\input{figures/fig17}
+  \caption{}\label{fig:17}
+\end{figure}
+
+Then
+\[\theta_1 = \frac{1}{2}\chi, \quad \theta_2 = \frac{1}{2}(\pi - \chi),\tag{17.9}\]
+\[v_1' = v \cos \frac{1}{2}\chi, \quad v_2' = v \sin \frac{1}{2}\chi.\tag{17.10}\]
+After the collision the particles move at right angles to each other.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Express the velocity of each particle after a collision between a moving particle ($m_1$) and another at rest ($m_2$) in terms of their directions of motion in the $L$ system.
+
+\solution From Fig.~16 we have $p_2' = 2OB \cos \theta_2$ or $v_2' = 2v(m/m_2) \cos \theta_2$. The momentum $p_1' = AC$ is given by $OC^2 = AO^2 + p_1'^2 - 2AO \cdot p_1' \cos \theta_1$ or
+\[\left(\frac{v_1'}{v}\right)^2 - \frac{2m}{m_2} \frac{v_1'}{v} \cos \theta_1 + \frac{m_1 - m_2}{m_1 + m_2} = 0.\]
+Hence
+\[\frac{v_1'}{v} = \frac{m_1}{m_1 + m_2} \cos \theta_1 \pm \frac{1}{m_1 + m_2} \sqrt{(m_2^2 - m_1^2 \sin^2 \theta_1)};\]
+for $m_1 > m_2$ the radical may have either sign, but for $m_2 > m_1$ it must be taken positive.
+
+% Source PDF 77
+\origpage{48}%
+\section{Scattering}
+
+As already mentioned in \S{}17, a complete calculation of the result of a collision between two particles (i.e.~the determination of the angle $\chi$) requires the solution of the equations of motion for the particular law of interaction involved.
+
+We shall first consider the equivalent problem of the deflection of a single particle of mass $m$ moving in a field $U(r)$ whose centre is at rest (and is at the centre of mass of the two particles in the original problem).
+
+As has been shown in \S{}14, the path of a particle in a central field is symmetrical about a line from the centre to the nearest point in the orbit ($O.A$ in Fig.~18). Hence the two asymptotes to the orbit make equal angles ($\phi_0$, say) with this line. The angle $\chi$ through which the particle is deflected as it passes the centre is seen from Fig.~18 to be
+\[\chi = |\pi - 2\phi_0|.\tag{18.1}\]
+\begin{figure}[H]
+  \centering\input{figures/fig18}
+  \caption{}\label{fig:18}
+\end{figure}
+
+The angle $\phi_0$ itself is given, according to (14.7), by
+\[\phi_0 = \int_{r_{\min}}^{\infty} \frac{(M/r^2) \dd r}{\sqrt{2m[E - U(r)] - M^2/r^2}},\tag{18.2}\]
+taken between the nearest approach to the centre and infinity. It should be recalled that $r_{\min}$ is a zero of the radicand.
+
+For an infinite motion, such as that considered here, it is convenient to use instead of the constants $E$ and $M$ the velocity $v_{\infty}$ of the particle at infinity and the \emph{impact parameter} $\rho$. The latter is the length of the perpendicular from the centre $O$ to the direction of $v_{\infty}$, i.e.~the distance at which the particle would pass the centre if there were no field of force (Fig.~18). The energy and the angular momentum are given in terms of these quantities by
+\[E = \frac{1}{2}mv_{\infty}^2, \quad M = m\rho v_{\infty},\tag{18.3}\]
+% Source PDF 78
+\origpage{49}%
+and formula (18.2) becomes
+\[\phi_0 = \int_{r_{\min}}^{\infty} \frac{(\rho/r^2) \dd r}{\sqrt{[1 - (\rho^2/r^2) - (2U/mv_{\infty}^2)]}}\tag{18.4}\]
+Together with (18.1), this gives $\chi$ as a function of $\rho$.
+
+In physical applications we are usually concerned not with the deflection of a single particle but with the \emph{scattering} of a beam of identical particles incident with uniform velocity $v_{\infty}$ on the scattering centre. The different particles in the beam have different impact parameters and are therefore scattered through different angles $\chi$. Let $\dd N$ be the number of particles scattered per unit time through angles between $\chi$ and $\chi + \dd \chi$. This number itself is not suitable for describing the scattering process, since it is proportional to the density of the incident beam. We therefore use the ratio
+\[\dd \sigma = \dd N/n,\tag{18.5}\]
+where $n$ is the number of particles passing in unit time through unit area of the beam cross-section (the beam being assumed uniform over its cross-section). This ratio has the dimensions of area and is called the \emph{effective scattering cross-section}. It is entirely determined by the form of the scattering field and is the most important characteristic of the scattering process.
+
+We shall suppose that the relation between $\chi$ and $\rho$ is one-to-one; this is so if the angle of scattering is a monotonically decreasing function of the impact parameter. In that case, only those particles whose impact parameters lie between $\rho(\chi)$ and $\rho(\chi) + \dd \rho(\chi)$ are scattered at angles between $\chi$ and $\chi + \dd \chi$. The number of such particles is equal to the product of $n$ and the area between two circles of radii $\rho$ and $\rho + \dd \rho$, i.e.~$\dd N = 2\pi\rho \dd \rho \cdot n$. The effective cross-section is therefore
+\[\dd \sigma = 2\pi\rho \dd \rho.\tag{18.6}\]
+In order to find the dependence of $\dd \sigma$ on the angle of scattering, we need only rewrite (18.6) as
+\[\dd \sigma = 2\pi\rho(\chi)|\dd \rho(\chi)/\dd \chi| \dd \chi.\tag{18.7}\]
+Here we use the modulus of the derivative $\dd \rho/\dd \chi$, since the derivative may be (and usually is) negative.\fn{If the function $\rho(\chi)$ is many-valued, we must obviously take the sum of such expressions as (18.7) over all the branches of this function.} Often $\dd \sigma$ is referred to the solid angle element $\dd o$ instead of the plane angle element $\dd \chi$. The solid angle between cones with vertical angles $\chi$ and $\chi + \dd \chi$ is $\dd o = 2\pi \sin\chi \dd \chi$. Hence we have from (18.7)
+\[\dd \sigma = \frac{\rho(\chi)|\dd \rho|}{\sin\chi|\dd \chi|} \dd o.\tag{18.8}\]
+% Source PDF 79
+\origpage{50}%
+Returning now to the problem of the scattering of a beam of particles, not by a fixed centre of force, but by other particles initially at rest, we can say that (18.7) gives the effective cross-section as a function of the angle of scattering in the centre-of-mass system. To find the corresponding expression as a function of the scattering angle $\theta$ in the laboratory system, we must express $\chi$ in (18.7) in terms of $\theta$ by means of formulae (17.4). This gives expressions for both the scattering cross-section for the incident beam of particles ($\chi$ in terms of $\theta_1$) and that for the particles initially at rest ($\chi$ in terms of $\theta_2$).
+
+\problems
+
+\problem Determine the effective cross-section for scattering of particles from a perfectly rigid sphere of radius $a$ (i.e.~when the interaction is such that $U = \infty$ for $r < a$ and $U = 0$ for $r > a$).
+
+\solution Since a particle moves freely outside the sphere and cannot penetrate into it, the path consists of two straight lines symmetrical about the radius to the point where the particle strikes the sphere (Fig.~19). It is evident from Fig.~19 that
+\[\rho = a \sin \phi_0 = a \sin \frac{1}{2}(\pi - \chi) = a \cos \frac{1}{2}\chi.\]
+\begin{figure}[H]
+  \centering\input{figures/fig19}
+  \caption{}\label{fig:19}
+\end{figure}
+
+Substituting in (18.7) or (18.8), we have
+\[\dd \sigma = \frac{1}{2}\pi a^2 \sin \chi \dd \chi = \frac14 a^2 \dd o,\tag{1}\]
+i.e.~the scattering is isotropic in the $C$ system. On integrating $\dd \sigma$ over all angles, we find that the total cross-section $\sigma = \pi a^2$, in accordance with the fact that the `impact area' which the particle must strike in order to be scattered is simply the cross-sectional area of the sphere.
+
+In order to change to the $L$ system, $\chi$ must be expressed in terms of $\theta_1$ by (17.4). The calculations are entirely similar to those of \S{}16, Problem 2, on account of the formal resemblance between formulae (17.4) and (16.5). For $m_1 < m_2$ (where $m_1$ is the mass of the particle and $m_2$ that of the sphere) we have
+\[\dd \sigma_1 = \frac14 a^2 \left[ 2(m_1/m_2) \cos \theta_1 + \frac{1 + (m_1/m_2)^2 \cos 2\theta_1}{\sqrt{[1 - (m_1/m_2)^2 \sin^2 \theta_1]}} \right] \dd o_1,\]
+where $\dd o_1 = 2\pi \sin \theta_1 \dd \theta_1$. If, on the other hand, $m_2 < m_1$, then
+\[\dd \sigma_1 = \frac{1}{2}a^2 \frac{1 + (m_1/m_2)^2 \cos 2\theta_1}{\sqrt{[1 - (m_1/m_2)^2 \sin^2 \theta_1]}} \dd o_1.\]
+For $m_1 = m_2$, we have $\dd \sigma_1 = a^2|\cos \theta_1| \dd o_1$, which can also be obtained directly by substituting $\chi = 2\theta_1$ from (17.9) in (1).
+
+% Source PDF 80
+\origpage{51}%
+For a sphere originally at rest, $\chi = \pi - 2\theta_2$ in all cases, and substitution in (1) gives
+\[\dd \sigma_2 = a^2|\cos \theta_2| \dd o_2.\]
+\problem Express the effective cross-section (Problem 1) as a function of the energy $\epsilon$ lost by a scattered particle.
+
+\solution The energy lost by a particle of mass $m_1$ is equal to that gained by the sphere of mass $m_2$. From (17.5) and (17.7), $\epsilon = E_2' = [2m_1^2m_2/(m_1+m_2)^2] v_\infty^2 \sin^2\frac{1}{2}\chi = \epsilon_{\max} \sin^2\frac{1}{2}\chi$, whence $\dd \epsilon = \frac{1}{2}\epsilon_{\max} \sin \chi \dd \chi$; substituting in (1), Problem 1, we have $\dd \sigma = \pi a^2 \dd \epsilon / \epsilon_{\max}$. The scattered particles are uniformly distributed with respect to $\epsilon$ in the range from zero to $\epsilon_{\max}$.
+
+\problem Find the effective cross-section as a function of the velocity $v_\infty$ for particles scattered in a field $U \sim r^{-n}$.
+
+\solution According to (10.3), if the potential energy is a homogeneous function of order $k = -n$, then similar paths are such that $\rho \sim v^{-2/n}$, or $\rho = v_\infty^{-2/n}f(\chi)$, the angles of deflection $\chi$ being equal for similar paths. Substitution in (18.6) gives $\dd \sigma \sim v_\infty^{-4/n} \dd o$.
+
+\problem Determine the effective cross-section for a particle to ``fall'' to the centre of a field $U = -\alpha/r^2$.
+
+\solution The particles which ``fall'' to the centre are those for which $2\alpha > m\rho^2v_\infty^2$ (see (14.11)), i.e.~for which the impact parameter does not exceed $\rho_{\max} = \sqrt{2\alpha/mv_\infty^2}$. The effective cross-section is therefore $\sigma = \pi\rho_{\max}^2 = 2\pi\alpha/mv_\infty^2$.
+
+\problem The same as Problem 4, but for a field $U = -\alpha/r^n$ ($n > 2, \alpha > 0$).
+
+\solution The effective potential energy $U_{\mathrm{eff}} = m\rho^2v_\infty^2/2r^2 - \alpha/r^n$ depends on $r$ in the manner shown in Fig.~20. Its maximum value is
+\[U_{\mathrm{eff}, \max} \equiv U_0 = \frac{1}{2}(n-2)\alpha(m\rho^2v_\infty^2/\alpha n)^{n/(n-2)}.\]
+\begin{figure}[H]
+  \centering\input{figures/fig20}
+  \caption{}\label{fig:20}
+\end{figure}
+
+The particles which ``fall'' to the centre are those for which $U_0 < E$. The condition $U_0 = E$ gives $\rho_{\max}$, whence
+\[\sigma = \pi n(n-2)^{(2-n)/n}(\alpha/mv_\infty^2)^{2/n}.\]
+\problem Determine the effective cross-section for particles of mass $m_1$ to strike a sphere of mass $m_2$ and radius $R$ to which they are attracted in accordance with Newton's law.
+
+\solution The condition for a particle to reach the sphere is that $r_{\min} < R$, where $r_{\min}$ is the point on the path which is nearest to the centre of the sphere. The greatest possible value of $\rho$ is given by $r_{\min} = R$; this is equivalent to $U_{\mathrm{eff}}(R) = E$ or $\frac{1}{2}m_1v_\infty^2\rho_{\max}^2/R^2 - \alpha/R = \frac{1}{2}m_1v_\infty^2$, where $\alpha = \gamma m_1 m_2$ ($\gamma$ being the gravitational constant) and we have put $m \approx m_1$ on the assumption that $m_2 \gg m_1$. Solving for $\rho_{\max}^2$, we finally obtain $\sigma = \pi R^2(1+2\gamma m_2/Rv_\infty^2)$.
+
+% Source PDF 81
+\origpage{52}%
+When $v_\infty \rightarrow \infty$ the effective cross-section tends, of course, to the geometrical cross-section of the sphere.
+
+\problem Deduce the form of a scattering field $U(r)$, given the effective cross-section as a function of the angle of scattering for a given energy $E$. It is assumed that $U(r)$ decreases monotonically with $r$ (a repulsive field), with $U(0) > E$ and $U(\infty) = 0$ (O. B. Firsov 1953).
+
+\solution Integration of $\dd \sigma$ with respect to the scattering angle gives, according to the formula
+\[\int_\chi^\pi (\dd \sigma/\dd \chi) \dd \chi = \pi \rho^2,\tag{1}\]
+the square of the impact parameter, so that $\rho(\chi)$ (and therefore $\chi(\rho)$) is known.
+
+We put
+\[s = 1/r, \quad x = 1/\rho^2, \quad w = \sqrt{1 - (U/E)}.\tag{2}\]
+Then formulae (18.1), (18.2) become
+\[\frac{1}{2}[\pi - \chi(x)] = \int_0^{s_0} \frac{\dd s}{\sqrt{(xw^2 - s^2)}},\tag{3}\]
+where $s_0(x)$ is the root of the equation $xw^2(s_0) - s_0^2 = 0$.
+
+Equation (3) is an integral equation for the function $w(s)$, and may be solved by a method similar to that used in \S{}12. Dividing both sides of (3) by $\sqrt{(\alpha - x)}$ and integrating with respect to $x$ from zero to $\alpha$, we find
+\[\begin{aligned} \int_0^\alpha \frac{\pi - \chi(x)}{2} \cdot \frac{\dd x}{\sqrt{(\alpha - x)}} &= \int_0^\alpha \int_0^{s_0(x)} \frac{\dd s\,\dd x}{\sqrt{[(xw^2 - s^2)(\alpha - x)]}} \\ &= \int_0^{s_0(\alpha)} \int_{x(s_0)}^\alpha \frac{\dd x \dd s}{\sqrt{[(xw^2 - s^2)(\alpha - x)]}} \\ &= \pi \int_0^{s_0(\alpha)} \frac{\dd s}{w}, \end{aligned}\]
+or, integrating by parts on the left-hand side,
+\[\pi \sqrt{\alpha} - \int_0^\alpha \sqrt{(\alpha - x)} \frac{\dd\chi}{\dd x} \dd x = \pi \int_0^{s_0(\alpha)} \frac{\dd s}{w}.\]
+This relation is differentiated with respect to $\alpha$, and then $s_0(\alpha)$ is replaced by $s$ simply; accordingly $\alpha$ is replaced by $s^2/w^2$, and the result is, in differential form,
+\[\pi \dd (s/w) - \frac{1}{2} \dd (s^2/w^2) \int_0^{s^2/w^2} \frac{\chi'(x) \dd x}{\sqrt{[(s^2/w^2) - x]}} = (\pi/w) \dd s\]
+or
+\[-\pi \dd  \log w = \dd (s/w) \int_0^{s^2/w^2} \frac{\chi'(x) \dd x}{\sqrt{[(s^2/w^2) - x]}}.\]
+This equation can be integrated immediately if the order of integration on the right-hand side is inverted. Since for $s = 0$ (i.e.~$r \rightarrow \infty$) we must have $w = 1$ (i.e.~$U = 0$), we have,
+% Source PDF 82
+\origpage{53}%
+on returning to the original variables $r$ and $\rho$, the following two equivalent forms of the final result:
+\[\begin{aligned} w &= \exp\left\{\frac{1}{\pi} \int_{rw}^{\infty} \cosh^{-1}(\rho/rw) (\dd \chi/\dd \rho) \dd \rho\right\} \\ &= \exp\left\{-\frac{1}{\pi} \int_{rw}^{\infty} \frac{\chi(\rho) \dd \rho}{\sqrt{(\rho^2 - r^2 w^2)}}\right\}. \end{aligned}\tag{4}\]
+This formula determines implicitly the function $w(r)$ (and therefore $U(r)$) for all $r > r_{\min}$, i.e.~in the range of $r$ which can be reached by a scattered particle of given energy $E$.
+
+\section{Rutherford's formula}
+
+One of the most important applications of the formulae derived above is to the scattering of charged particles in a Coulomb field. Putting in (18.4) $U = \alpha/r$ and effecting the elementary integration, we obtain
+\[\phi_0 = \cos^{-1} \frac{\alpha/mv_{\infty}^2 \rho}{\sqrt{[1 + (\alpha/mv_{\infty}^2 \rho)^2]}},\]
+whence $\rho^2 = (\alpha^2/m^2 v_{\infty}^4) \tan^2 \phi_0$, or, putting $\phi_0 = \frac{1}{2}(\pi - \chi)$ from (18.1),
+\[\rho^2 = (\alpha^2/m^2 v_{\infty}^4) \cot^2 \frac{1}{2} \chi.\tag{19.1}\]
+Differentiating this expression with respect to $\chi$ and substituting in (18.7) or (18.8) gives
+\[\dd \sigma = \pi(\alpha/mv_{\infty}^2)^2 \cos \frac{1}{2} \chi \dd \chi/\sin^3 \frac{1}{2} \chi\tag{19.2}\]
+or
+\[\dd \sigma = (\alpha/2mv_{\infty}^2)^2 \dd o/\sin^4 \frac{1}{2} \chi.\tag{19.3}\]
+This is \emph{Rutherford's formula}. It may be noted that the effective cross-section is independent of the sign of $\alpha$, so that the result is equally valid for repulsive and attractive Coulomb fields.
+
+Formula (19.3) gives the effective cross-section in the frame of reference in which the centre of mass of the colliding particles is at rest. The transformation to the laboratory system is effected by means of formulae (17.4). For particles initially at rest we substitute $\chi = \pi - 2\theta_2$ in (19.2) and obtain
+\[\begin{aligned} \dd \sigma_2 &= 2\pi(\alpha/mv_{\infty}^2)^2 \sin \theta_2 \dd \theta_2/\cos^3 \theta_2 \\ &= (\alpha/mv_{\infty}^2)^2 \dd o_2/\cos^3 \theta_2. \end{aligned}\tag{19.4}\]
+The same transformation for the incident particles leads, in general, to a very complex formula, and we shall merely note two particular cases.
+
+If the mass $m_2$ of the scattering particle is large compared with the mass $m_1$ of the scattered particle, then $\chi \approx \theta_1$ and $m \approx m_1$, so that
+\[\dd \sigma_1 = (\alpha/4E_1)^2 \dd o_1/\sin^4 \frac{1}{2} \theta_1,\tag{19.5}\]
+where $E_1 = \frac{1}{2}m_1v_{\infty}^2$ is the energy of the incident particle.
+
+% Source PDF 83
+\origpage{54}%
+If the masses of the two particles are equal ($m_1 = m_2$, $m = \frac{1}{2}m_1$), then by (17.9) $\chi = 2\theta_1$, and substitution in (19.2) gives
+\[\begin{aligned} \dd \sigma_1 &= 2\pi(\alpha/E_1)^2 \cos \theta_1 \dd \theta_1/\sin^3 \theta_1 \\ &= (\alpha/E_1)^2 \cos \theta_1 \dd o_1 / \sin^4 \theta_1. \end{aligned}\tag{19.6}\]
+If the particles are entirely identical, that which was initially at rest cannot be distinguished after the collision. The total effective cross-section for all particles is obtained by adding $\dd \sigma_1$ and $\dd \sigma_2$, and replacing $\theta_1$ and $\theta_2$ by their common value $\theta$:
+\[\dd \sigma = (\alpha/E_1)^2 \left( \frac{1}{\sin^4 \theta} + \frac{1}{\cos^4 \theta} \right) \cos \theta \dd o.\tag{19.7}\]
+Let us return to the general formula (19.2) and use it to determine the distribution of the scattered particles with respect to the energy lost in the collision. When the masses of the scattered ($m_1$) and scattering ($m_2$) particles are arbitrary, the velocity acquired by the latter is given in terms of the angle of scattering in the $C$ system by $v_2' = [2m_1/(m_1 + m_2)]v_\infty \sin \frac{1}{2}\chi$; see (17.5). The energy acquired by $m_2$ and lost by $m_1$ is therefore $\epsilon = \frac{1}{2}m_2v_2'^2 = (2m^2/m_2)v_\infty^2 \sin^2 \frac{1}{2}\chi$. Expressing $\sin \frac{1}{2}\chi$ in terms of $\epsilon$ and substituting in (19.2), we obtain
+\[\dd \sigma = 2\pi(\alpha^2/m_2v_\infty^2) \dd \epsilon / \epsilon^2.\tag{19.8}\]
+This is the required formula: it gives the effective cross-section as a function of the energy loss $\epsilon$, which takes values from zero to $\epsilon_{\max} = 2m^2v_\infty^2/m_2$.
+
+\problems
+
+\problem Find the effective cross-section for scattering in a field $U = \alpha/r^2$ ($\alpha > 0$).
+
+\solution The angle of deflection is
+\[\chi = \pi \left[ 1 - \frac{1}{\sqrt{\{1 + 2\alpha/m\rho^2v_\infty^2\}}} \right].\]
+The effective cross-section is
+\[\dd \sigma = \frac{2\pi^2\alpha}{mv_\infty^2} \cdot \frac{\pi - \chi}{\chi^2(2\pi - \chi)^2} \cdot \frac{\dd o}{\sin \chi}.\]
+\problem Find the effective cross-section for scattering by a spherical ``potential well'' of radius $a$ and ``depth'' $U_0$ (i.e.~a field with $U = 0$ for $r > a$ and $U = -U_0$ for $r < a$).
+
+\solution The particle moves in a straight line which is ``refracted'' on entering and leaving the well. According to \S{}7, Problem, the angle of incidence $\alpha$ and the angle of refraction $\beta$ (Fig.~21) are such that $\sin \alpha / \sin \beta = n$, where $n = \sqrt{(1 + 2U_0/mv_\infty^2)}$. The angle of deflection is $\chi = 2(\alpha - \beta)$. Hence
+\[\frac{\sin(\alpha - \frac{1}{2}\chi)}{\sin \alpha} = \cos \frac{1}{2}\chi - \cot \alpha \sin \frac{1}{2}\chi = \frac{1}{n}.\]
+Eliminating $\alpha$ from this equation and the relation $a \sin \alpha = \rho$, which is evident from the diagram, we find the relation between $\rho$ and $\chi$:
+\[\rho^2 = a^2 \frac{n^2 \sin^2 \frac{1}{2}\chi}{n^2 + 1 - 2n \cos \frac{1}{2}\chi}.\]
+
+% Source PDF 84
+\origpage{55}%
+Finally, differentiating, we have the effective cross-section:
+\[\dd \sigma = \frac{a^2 n^2}{4 \cos \frac{1}{2} \chi} \frac{(n \cos \frac{1}{2} \chi - 1)(n - \cos \frac{1}{2} \chi)}{(n^2 + 1 - 2n \cos \frac{1}{2} \chi)^2} \dd o.\]
+The angle $\chi$ varies from zero (for $\rho = 0$) to $\chi_{\max}$ (for $\rho = a$), where $\cos \frac{1}{2} \chi_{\max} = 1/n$.
+
+The total effective cross-section, obtained by integrating $\dd \sigma$ over all angles within the cone $\chi < \chi_{\max}$, is, of course, equal to the geometrical cross-section $\pi a^2$.
+
+\begin{figure}[H]
+  \centering\input{figures/fig21}
+  \caption{}\label{fig:21}
+\end{figure}
+
+\section{Small-angle scattering}
+
+The calculation of the effective cross-section is much simplified if only those collisions are considered for which the impact parameter is large, so that the field $U$ is weak and the angles of deflection are small. The calculation can be carried out in the laboratory system, and the centre-of-mass system need not be used.
+
+We take the $x$-axis in the direction of the initial momentum of the scattered particle $m_1$, and the $xy$-plane in the plane of scattering. Denoting by $\mathbf{p}_1'$ the momentum of the particle after scattering, we evidently have $\sin \theta_1 = p'_{1y}/p_1'$. For small deflections, $\sin \theta_1$ may be approximately replaced by $\theta_1$, and $p_1'$ in the denominator by the initial momentum $p_1 = m_1 v_\infty$:
+\[\theta_1 \approx p'_{1y}/m_1 v_\infty.\tag{20.1}\]
+Next, since $\dot{p}_y = F_y$, the total increment of momentum in the $y$-direction is
+\[p'_{1y} = \int_{-\infty}^{\infty} F_y \dd t.\tag{20.2}\]
+The force $F_y = -\partial U/\partial y = -(\dd U/\dd r)\partial r/\partial y = -(\dd U/\dd r)y/r$.
+
+Since the integral (20.2) already contains the small quantity $U$, it can be calculated, in the same approximation, by assuming that the particle is not deflected at all from its initial path, i.e.~that it moves in a straight line $y = \rho$ with uniform velocity $v_\infty$. Thus we put in (20.2) $F_y = -(\dd U/\dd r)\rho/r$, $\dd t = \dd x/v_\infty$. The result is
+\[p'_{1y} = -\frac{\rho}{v_\infty} \int_{-\infty}^{\infty} \frac{\dd U}{\dd r} \frac{\dd x}{r}.\]
+
+% Source PDF 85
+\origpage{56}%
+Finally, we change the integration over $x$ to one over $r$. Since, for a straight path, $r^2 = x^2 + \rho^2$, when $x$ varies from $-\infty$ to $+\infty$, $r$ varies from $\infty$ to $\rho$ and back. The integral over $x$ therefore becomes twice the integral over $r$ from $\rho$ to $\infty$, and $\dd x = r \, \dd r/\sqrt{(r^2 - \rho^2)}$. The angle of scattering $\theta_1$ is thus given by \fn{If the above derivation is applied in the $C$ system, the expression obtained for $\chi$ is the same with $m$ in place of $m_1$, in accordance with the fact that the small angles $\theta_1$ and $\chi$ are related by (see (17.4)) $\theta_1 = m_2\chi/(m_1 + m_2)$.}
+\[\theta_1 = -\frac{2\rho}{m_1 v_\infty^2} \int_{\rho}^{\infty} \frac{\dd U}{\dd r} \frac{\dd r}{\sqrt{(r^2 - \rho^2)}},\tag{20.3}\]
+and this is the form of the function $\theta_1(\rho)$ for small deflections. The effective cross-section for scattering (in the $L$ system) is obtained from (18.8) with $\theta_1$ instead of $\chi$, where $\sin \theta_1$ may now be replaced by $\theta_1$:
+\[\dd \sigma = \left| \frac{\dd \rho}{\dd \theta_1} \right| \frac{\rho(\theta_1)}{\theta_1} \dd o_1.\tag{20.4}\]
+\problems
+
+\problem Derive formula (20.3) from (18.4).
+
+\solution In order to avoid spurious divergences, we write (18.4) in the form
+\[\phi_0 = -\frac{\partial}{\partial \rho} \int_{r_{\min}}^R \sqrt{\left[ 1 - \frac{\rho^2}{r^2} - \frac{2U}{mv_\infty^2} \right]} \dd r,\]
+and take as the upper limit some large finite quantity $R$, afterwards taking the value as $R \rightarrow \infty$. Since $U$ is small, we expand the square root in powers of $U$, and approximately replace $r_{\min}$ by $\rho$:
+\[\phi_0 = \int_{\rho}^R \frac{\rho \, \dd r}{r^2 \sqrt{(1 - \rho^2/r^2)}} + \frac{\partial}{\partial \rho} \int_{\rho}^{\infty} \frac{U(r) \, \dd r}{mv_\infty^2 \sqrt{(1 - \rho^2/r^2)}}.\]
+The first integral tends to $\frac{1}{2}\pi$ as $R \rightarrow \infty$. The second integral is integrated by parts, giving
+\[\begin{aligned} \chi &= \pi - 2\phi_0 = 2 \frac{\partial}{\partial \rho} \int_{\rho}^{\infty} \frac{\sqrt{(r^2 - \rho^2)}}{mv_\infty^2} \frac{\dd U}{\dd r} \dd r \\ &= - \frac{2\rho}{mv_\infty^2} \int_{\rho}^{\infty} \frac{\dd U}{\dd r} \frac{\dd r}{\sqrt{(r^2 - \rho^2)}}. \end{aligned}\]
+This is equivalent to (20.3).
+
+\problem Determine the effective cross-section for small-angle scattering in a field $U = \alpha/r^n$ ($n > 0$).
+
+% Source PDF 86
+\origpage{57}%
+\solution From (20.3) we have
+\[\theta_1 = \frac{2\rho\alpha n}{m_1 v_\infty^2} \int_\rho^\infty \frac{\dd r}{r^{n+1} \sqrt{(r^2 - \rho^2)}}.\]
+The substitution $\rho^2/r^2 = u$ converts the integral to a beta function, which can be expressed in terms of gamma functions:
+\[\theta_1 = \frac{2\alpha\sqrt{\pi}}{m_1 v_\infty^2 \rho^n} \cdot \frac{\Gamma(\frac{1}{2}n + \frac{1}{2})}{\Gamma(\frac{1}{2}n)}.\]
+Expressing $\rho$ in terms of $\theta_1$ and substituting in (20.4), we obtain
+\[\dd \sigma = \frac{1}{n} \left[ \frac{2\sqrt{\pi} \Gamma(\frac{1}{2}n + \frac{1}{2})}{\Gamma(\frac{1}{2}n)} \cdot \frac{\alpha}{m_1 v_\infty^2} \right]^{2/n} \theta_1^{-2-2/n} \dd o_1.\]
